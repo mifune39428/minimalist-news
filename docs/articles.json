@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T05:08:13.286921+09:00",
+ "updated_at": "2026-11-30T15:59:55.578910+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,41 +27,44 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-11-30T05:10:24.945715+09:00",
+  "generated_at": "2026-11-30T16:01:49.238000+09:00",
   "days": 3,
   "period": "11月28日〜11月30日",
   "count": 45,
-  "reduce_count": 26,
-  "own_count": 19,
-  "overview": "11月28日から30日までの45件の記事では、カードゲームや高価なホームジム、観葉植物などの具体的な手放し方や、寝袋やタイニーハウスを活用した身の回りのコンパクトな暮らしの実例が多数語られています。",
-  "reduce": "カードゲームやホームジムの処分基準のほか、1ヶ月封印実験や3ヶ月の片づけ習慣など、不要な物を手放して生活空間を最適化する工夫が語られています。",
-  "own": "寝袋や冬の11着のカプセルワードローブ、土鍋や多機能なガジェットなど、厳選した持ち物で冬の暮らしや作業を快適にする工夫が語られています。",
+  "reduce_count": 25,
+  "own_count": 20,
+  "overview": "不用品を手放す具体的な判断基準や、タイニーハウスなどのコンパクトな暮らしを実践する事例が多数語られています。また、限られたアイテムや収納グッズを活用して日常を快適に整える工夫も注目されています。",
+  "reduce": "売る前の残額試算や1ヶ月封印実験による手放し方、家電の買い替え見直しなど、無理なく物を減らして暮らしに余白を作る方法が語られています。",
+  "own": "裏アルミ素材の防寒セットや総額3900円の冬服コーデ、ハンガーや回転式トレーを使った収納術など、身の回りをすっきりと保つ実例が紹介されています。",
   "points": [
    {
-    "title": "手放す判断基準",
-    "body": "カードゲームのカードや約10万円のホームジムなど、使わなくなった物を定期的な基準を設けて手放す整理術や体験談が語られています。また、1ヶ月の封印実験や3ヶ月の片づけ習慣を通じて不要品を減らす工夫も紹介されています。"
+    "title": "不用品の整理基準",
+    "body": "不用品を手放す際、送料や手数料を引いた実際の残額を事前に試算し、利益が少ないものは棚に戻すという判断基準が紹介されています。"
    },
    {
-    "title": "タイニーハウス",
-    "body": "生活の規模を縮小し、タイニーハウスを活用したシンプルな田舎暮らしの実例や、テキサス州に広がるタイニーハウスコミュニティを紹介するガイド記事など、住まいをコンパクトにまとめる選択肢が示されています。"
+    "title": "タイニーハウスの活用",
+    "body": "生活の規模を縮小し、タイニーハウスやコミュニティを活用して自然に囲まれたシンプルな暮らしを実践する事例が複数取り上げられています。"
    },
    {
-    "title": "冬の衣食住の工夫",
-    "body": "厳選した11着の服で冬を過ごすカプセルワードローブのほか、寝袋を使った睡眠スタイル、月1.5万円の食費で続けるシンプルなメニュー、フタがお椀になる土鍋など、冬の暮らしを快適にする実例が取り上げられています。"
+    "title": "少額・少量の冬服コーデ",
+    "body": "セカンドストリートで選んだ冬服4着を総額3900円で揃え、少ないアイテムでおしゃれなコーディネートを完成させた事例が注目されています。"
+   },
+   {
+    "title": "浮かせる収納とハンガー",
+    "body": "山崎実業のハンガーや浮かせる本棚を導入し、リュックの放置や床スペースの占有を防いで片付けのハードルを下げる工夫が語られています。"
    }
   ],
   "keywords": [
-   "タイニーハウス",
    "手放す",
-   "土鍋",
-   "カプセルワードローブ",
-   "ホームジム"
+   "収納",
+   "タイニーハウス",
+   "ミニマリスト"
   ]
  },
  "things": [
   {
    "name": "服",
-   "count": 14
+   "count": 13
   },
   {
    "name": "タイニーハウス",
@@ -88,6 +91,14 @@
    "count": 4
   },
   {
+   "name": "リュック",
+   "count": 4
+  },
+  {
+   "name": "充電器",
+   "count": 4
+  },
+  {
    "name": "腕時計",
    "count": 4
   },
@@ -104,23 +115,7 @@
    "count": 3
   },
   {
-   "name": "リュック",
-   "count": 3
-  },
-  {
-   "name": "充電器",
-   "count": 3
-  },
-  {
    "name": "収納ボックス",
-   "count": 3
-  },
-  {
-   "name": "掃除機",
-   "count": 3
-  },
-  {
-   "name": "食器",
    "count": 3
   },
   {
@@ -184,11 +179,11 @@
    "count": 2
   },
   {
-   "name": "掛け布団",
+   "name": "掃除機",
    "count": 2
   },
   {
-   "name": "洋服",
+   "name": "掛け布団",
    "count": 2
   },
   {
@@ -209,6 +204,10 @@
   },
   {
    "name": "靴下",
+   "count": 2
+  },
+  {
+   "name": "食器",
    "count": 2
   }
  ],
@@ -240,11 +239,9 @@
   "Ideal Home",
   "Infoseek",
   "JIJICO",
-  "JournalArta",
   "LIMO | くらしとお金の経済メディア",
   "LMFM",
   "Luxurious Magazine",
-  "Mashable",
   "Money Crashers",
   "MonoMax",
   "NBC Connecticut",
@@ -302,6 +299,7 @@
   "やましたひでこ断捨離",
   "ウチコミ！",
   "オリコンニュース",
+  "ニコニコニュース",
   "ミニマリスト Nozomi",
   "ミニマリストK",
   "ミニマリストsin",
@@ -320,6 +318,204 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "47db377ec000bc9e",
+   "url": "https://www.roomie.jp/2026/11/1942849",
+   "title_original": "お札を折らずに持てるのに、バッグでかさばりにくい長財布",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/carcru1.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-11-30T06:45:41+00:00",
+   "title_ja": "かさばらない長財布『carcru』の特徴",
+   "summary_ja": "レジで財布を開くときのカード探し時間を減らす、扇形カードホルダーを備えたcarcruの長財布は、お札を折らずに入れられ、バッグの中でもかさばらないコンパクトさが魅力です。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "carcru 長財布"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "ca722b88a7a76e0b",
+   "url": "https://note.com/pengin_aa96/n/nd0e804c87461",
+   "title_original": "大掃除で出てきた不用品、売る前に「いくら残るか」だけ試算しておく話",
+   "source": "note #断捨離",
+   "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/5437997028fa6f006b8f8d64008302e4a9e9ee65.png",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-11-30T06:41:03+00:00",
+   "title_ja": "売る前に残額を試算する不用品整理法",
+   "summary_ja": "大掃除で出た不用品を出品する際、送料や手数料を差し引いた後の実際の残額を先に試算し、利益が少ないものは手放さずに棚に戻すという判断基準を紹介しています。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "e3b044c4b48864ae",
+   "url": "https://note.com/mikina/n/n6486d68602ed",
+   "title_original": "庭付き一戸建ても高級車も、なくていい。幸せになるために、本当に必要なものを考えてみた。",
+   "source": "note #ミニマリスト",
+   "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/7d731e58af13b8b5e7758f56ed9acce161d1ca36.png",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-11-30T06:33:43+00:00",
+   "title_ja": "庭付き住宅や高級車は本当に必要か考える",
+   "summary_ja": "都内に庭付き一戸建てや血統種の大型犬、ピアノ、外車などを持つ環境で育った筆者が、これらが幸福に必須かどうかを見直し、必要最低限のものだけで生きる価値を語ります。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [
+    "庭付き一戸建て",
+    "高級車",
+    "大型犬",
+    "ピアノ"
+   ],
+   "importance": 5
+  },
+  {
+   "id": "be7b67989a2ba8a7",
+   "url": "https://monomax.jp/archives/374978",
+   "title_original": "ワークマン「上下6,980円の暖かさ抜群セットアップ」裏アルミEXが体温を逃がさない着るサウナ、ファミマ“売り切れ続出”コンビニエンスウェア…ほか【コスパ最強ブランドの注目服の人気記事ランキングベスト3】（2026年10月版）",
+   "source": "MonoMax",
+   "image": "https://monomax.jp/official/wp-content/uploads/2026/11/IMG_4185_result.webp",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-11-30T06:00:54+00:00",
+   "title_ja": "6,980円で暖かさ抜群のワークマンセットアップ",
+   "summary_ja": "ワークマンの裏アルミEX素材上下セットは、体温を逃がさず着るサウナ感覚の防寒ができ、上下合わせて6,980円というコストパフォーマンスの高さが評価されています。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "ワークマン セットアップ",
+    "裏アルミEX"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "2585a54cc7921e98",
+   "url": "https://www.roomie.jp/2026/11/1939922",
+   "title_original": "リビングに放置される家族のリュック…。山崎実業のハンガーで片付けのハードルが下がったよ",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/389f343d697dbb941dff37eea7bb01b1-1.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-11-30T06:00:28+00:00",
+   "title_ja": "リュックをハンガーで片付けた体験",
+   "summary_ja": "50歳のhacoさんは、山崎実業のハンガーを使い、リビングに放置されていた家族のリュックを整理。ハンガー導入で片付けのハードルが下がり、すっきりした暮らしを実感した。",
+   "category": "部屋・収納",
+   "axis": "reduce",
+   "things": [
+    "山崎実業のハンガー",
+    "リュック"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "8fab039007f7076b",
+   "url": "https://www.roomie.jp/2026/11/1942303",
+   "title_original": "山崎実業の「浮かせる本棚」で、日記・読書が続けられるようになった！",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/11070_main_image4-1.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-11-30T05:00:55+00:00",
+   "title_ja": "浮かせる本棚で読書習慣が続く",
+   "summary_ja": "シンプリストのライターが山崎実業の浮かせる本棚を導入。床スペースを取らず本や日記を整理でき、テレワークと子育ての合間に読書が続けやすくなった。",
+   "category": "部屋・収納",
+   "axis": "own",
+   "things": [
+    "山崎実業の浮かせる本棚"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "117d46afafb0e4af",
+   "url": "https://note.com/kikumari_design/n/ne2ce006f5d04",
+   "title_original": "#85｜クリスマスツリーを手放す理由",
+   "source": "note #持たない暮らし",
+   "image": "https://assets.st-note.com/production/uploads/images/342280325/rectangle_large_type_2_63abb59e8ab120f6a96c776e3336b001.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-11-30T04:11:53+00:00",
+   "title_ja": "クリスマスツリーを手放した理由と暮らしの工夫",
+   "summary_ja": "筆者は季節のオーナメントを全て手放し、クリスマスツリー・雛人形・兜を置かない生活に。欲しいものだけを選ぶ基準とスペース設計を語る。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "クリスマスツリー",
+    "雛人形",
+    "兜"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "b9a4fa625f9a2a0c",
+   "url": "https://news.nicovideo.jp/watch/nw20045866?news_ref=60_60",
+   "title_original": "セカストで冬服“4着”を買った30代女性→コーデを見ると…… 総額3900円と思えぬ姿に「凄すぎる」「真似したいです」",
+   "source": "ニコニコニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-11-30T01:45:31+00:00",
+   "title_ja": "30代女性が冬服4着で総額3900円のコーデを披露",
+   "summary_ja": "30代女性がセカストで選んだ冬服4着は総額3900円。見た目は高級感があり、少ないアイテムでコーデを完成させた点が話題に。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "379a86fe936c0398",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kODNmRFZTVXcwUklvVWFYNXViZlZ2VGs1S25rNjk0ekRxLVlhT3l6bUdLSkxya0xKX3NFaE1CMWtMSlhNbmZIMjFuN2pfdlZtWkdxUDNKeEdEREl0X1U1cDVGRdIBY0FVX3lxTE9kODNmRFZTVXcwUklvVWFYNXViZlZ2VGs1S25rNjk0ekRxLVlhT3l6bUdLSkxya0xKX3NFaE1CMWtMSlhNbmZIMjFuN2pfdlZtWkdxUDNKeEdEREl0X1U1cDVGRQ?oc=5",
+   "title_original": "冬服“4着”の30代女性→総額3900円と思えぬコーデに「凄すぎる」「真似したいです」（1/3） | 女性 ねとらぼ",
+   "source": "ねとらぼ",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-11-30T01:45:00+00:00",
+   "title_ja": "冬服4着で3900円コーデ（1/3）— ねとらぼが紹介",
+   "summary_ja": "ねとらぼは、同じ30代女性が選んだ冬服4着・総額3900円のコーデを写真付きで紹介。シンプルながらもおしゃれな組み合わせが注目を集めている。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "3cd20e137f461cd5",
+   "url": "https://www.southernliving.com/organizing-habits-causing-clutter-12287367",
+   "title_original": "7 Organizing Habits That Are Actually Making Your Home More Cluttered",
+   "source": "Southern Living",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-11-30T01:35:00+00:00",
+   "title_ja": "家の中がかえって散らかる、7つの片づけ習慣",
+   "summary_ja": "よかれと思って続けている片づけや整理の習慣が、実はかえって家の中を散らかしてしまう原因になっている事例について紹介しています。日々のルーティンや収納のやり方を見直すためのヒントが得られます。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "812766d8d261d967",
+   "url": "https://www.newsbreak.com/decluttering-mom-311255187/5037312861371-professional-organizer-says-her-favorite-product-costs-1-then-packs-photos-snacks-a-first-aid-kit-and-chargers-into-it-because-the-amount-of-things-i-store-in-this-will-blow-your-mind",
+   "title_original": "Professional Organizer Says Her Favorite Product Costs $1 Then Packs Photos, Snacks, A First Aid Kit And Chargers Into It Because The Amount Of Things I Store In This Will Blow Your Mind",
+   "source": "NewsBreak: Local News & Alerts",
+   "image": "https://img.particlenews.com/img/id/0qcvmY_1HZiH6Bu00",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-11-30T00:18:07+00:00",
+   "title_ja": "プロの整理士が愛用する、1ドルの収納アイテム",
+   "summary_ja": "プロの整理収納アドバイザーが愛用している、わずか1ドルの便利な収納グッズを紹介しています。写真やスナック、救急セット、充電器などをまとめてコンパクトに収める具体的な活用法がわかります。",
+   "category": "部屋・収納",
+   "axis": "own",
+   "things": [
+    "救急セット",
+    "充電器"
+   ],
+   "importance": 3
+  },
   {
    "id": "6137c344abe42ae9",
    "url": "https://note.com/clever_whale2939/n/n55e8f308583b",
@@ -476,6 +672,26 @@
    "category": "キッチン・食",
    "axis": "reduce",
    "things": [],
+   "importance": 3
+  },
+  {
+   "id": "ce016f0687a4bc49",
+   "url": "https://tinyhousetalk.com/south-florida-tiny-homes-miami-fort-lauderdale-palm-beach",
+   "title_original": "South Florida Tiny Homes: Where to Look In and Near Miami, Fort Lauderdale, and Palm Beach",
+   "source": "Tiny House Talk",
+   "image": "https://tinyhousetalk.com/wp-content/uploads/2026/11/tiny-is-big-foundation-tiny-home-deerfield-beach.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-11-29T12:30:00+00:00",
+   "title_ja": "南フロリダでタイニーハウスが住めるエリア紹介",
+   "summary_ja": "マイアミ・フォートローダーデール・パームビーチ周辺で、湖畔公園のタイニーハウスや裏庭ADU、自治体のADU規則に基づく建築例など、実際に住める場所と条件を詳しくまとめたガイドです。",
+   "category": "暮らしの実例",
+   "axis": "reduce",
+   "things": [
+    "タイニーハウス",
+    "ADU",
+    "Lake Okeechobee"
+   ],
    "importance": 3
   },
   {
@@ -3034,6 +3250,22 @@
    "axis": "reduce",
    "things": [],
    "importance": 4
+  },
+  {
+   "id": "1314425052dae929",
+   "url": "https://balancethroughsimplicity.com/one-hour-cleaning-method",
+   "title_original": "The One-Hour Cleaning Method: How to Clean Your Home When You’re Short on Time",
+   "source": "Balance Through Simplicity",
+   "image": "https://balancethroughsimplicity.com/wp-content/uploads/2026/08/The-One-Hour-Cleaning-Method-4-683x1024.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-11-23T15:29:12+00:00",
+   "title_ja": "時間が無い時に実践できる1時間の短期掃除術",
+   "summary_ja": "まとまった時間が取れないときに、家をすっきりと見せるための1時間掃除の方法です。すべてをきれいにしようとせず、人の集まる場所や効果の高い作業に絞って効率よく片付けるアプローチを紹介しています。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
   },
   {
    "id": "bdaa787e1309d31b",
@@ -6171,40 +6403,6 @@
    "importance": 4
   },
   {
-   "id": "b43ab299efdd2b09",
-   "url": "https://note.com/megcelavie/n/nf5c1bee9b96a",
-   "title_original": "洋服選びに迷わない。少ない服でおしゃれを楽しむ方法",
-   "source": "note #少ない服で暮らす",
-   "image": "https://assets.st-note.com/production/uploads/images/337546474/rectangle_large_type_2_51c466c6dd4e581ed8b18cd97a308bc7.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-18T03:11:55+00:00",
-   "title_ja": "少ない服でおしゃれを楽しむ方法と実践例",
-   "summary_ja": "クローゼットに服が溢れ朝の選択に時間がかかる問題を、所有する服の上限を決め本当に好きな数点だけを残す方法で解決し、シンプルでもおしゃれを楽しむ実例を紹介している。",
-   "category": "服・ファッション",
-   "axis": "reduce",
-   "things": [
-    "服"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "0bcf7ce94767ed94",
-   "url": "https://note.com/minimal_jinsei/n/n20959aced85e",
-   "title_original": "イナバウアーで取れと？",
-   "source": "note #ミニマリスト",
-   "image": "https://assets.st-note.com/production/uploads/images/336021085/rectangle_large_type_2_49a2a41e5939ddb69b2d97c4d5ef9faf.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-18T00:41:34+00:00",
-   "title_ja": "少しだけ残すのをやめる、中途半端な手放しの話",
-   "summary_ja": "「あると見せかけて少しだけ残す」ような中途半端な物の持ち方をやめてほしいという、片付けに関する気づきをつづった文章。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 2
-  },
-  {
    "id": "daf1b3d2b2a21b63",
    "url": "https://minimalist-fudeko.com/live-lighter-with-less",
    "title_original": "断捨離すると何がいいの？ ものを減らして身軽になるとは、こういうこと",
@@ -6310,24 +6508,6 @@
    "axis": "reduce",
    "things": [],
    "importance": 3
-  },
-  {
-   "id": "4b682a0415b628fd",
-   "url": "https://note.com/ank33/n/n8925954be5d0",
-   "title_original": "10年以上のミニマリスト生活で気づいたこと ものを減らして見つけた、自分らしい暮らし",
-   "source": "note #持たない暮らし",
-   "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/0fd9c9d08533b83095ef2a92c5fb2926b139e404.png",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-17T16:00:05+00:00",
-   "title_ja": "10年のミニマリスト生活でたどり着いた心の変化",
-   "summary_ja": "10年以上ミニマリズムを続ける女性が、過去の大量の服の購入を振り返り、今では既存の持ち物に満足できるようになった経験を語っています。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [
-    "洋服"
-   ],
-   "importance": 4
   },
   {
    "id": "25f979594fc4ed09",
@@ -7184,183 +7364,6 @@
     "RV"
    ],
    "importance": 3
-  },
-  {
-   "id": "1d7d74d59e3a2c83",
-   "url": "https://tinyhousetalk.com/peaceful-meadows-tiny-life-village-franklin-nc",
-   "title_original": "Peaceful Meadows: A Gated Park Model Village Near Franklin, NC",
-   "source": "Tiny House Talk",
-   "image": "https://tinyhousetalk.com/wp-content/uploads/2026/11/peaceful-meadows-franklin-nc-aerial-village-roads-blue-ridge.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-15T12:15:00+00:00",
-   "title_ja": "ノースカロライナ州のタイニーハウス村",
-   "summary_ja": "自然豊かな約29エーカーの敷地に作られた、区画と家を購入して暮らすことができるプライベートなタイニーハウス村。",
-   "category": "暮らしの実例",
-   "axis": "reduce",
-   "things": [
-    "タイニーハウス"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "b3034489f58fbd11",
-   "url": "https://www.roomie.jp/2026/11/1926436",
-   "title_original": "コントローラーに掃除機も！ 巻くだけで「浮かせる収納」になる山崎実業のバンドが万能すぎる…",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/261111_yamajitsuband_00-scaled.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-15T11:30:28+00:00",
-   "title_ja": "山崎実業のバンドでコントローラーや掃除機を浮かせる",
-   "summary_ja": "シリコンブレスレットのような見た目をした山崎実業のバンドを活用し、コントローラーや掃除機などを巻いて浮かせる収納を実現している実例。",
-   "category": "部屋・収納",
-   "axis": "own",
-   "things": [
-    "山崎実業のバンド",
-    "コントローラー",
-    "掃除機"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "51dd46a849bf368a",
-   "url": "https://www.roomie.jp/2026/11/1929121",
-   "title_original": "乗るだけで難しいバランスボール、半円型なら足を置くところから始められた",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/71nSuegGOD.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-15T11:15:18+00:00",
-   "title_ja": "初めてでも使いやすいWIDENの半円バランスボール",
-   "summary_ja": "通常のバランスボールとは異なり、半円型で足を置きやすい形状をしたWIDENのアイテム。自宅で無理なく体幹を鍛えるための道具として紹介されている。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "WIDEN 半円バランスボール"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "4f2659b0140b39fc",
-   "url": "https://nlab.itmedia.co.jp/cont/articles/4068938/2",
-   "title_original": "5人家族ミニマリストママの“減らしすぎない”食器 使いやすい選び方と収納に「シンプルでおしゃれ」「めっちゃスッキリ」",
-   "source": "ねとらぼ",
-   "image": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/10/1793717217_46e2564ec4fb5aec5af500570d0ed8f0.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-11-15T11:15:00+00:00",
-   "title_ja": "5人家族ミニマリストママの減らしすぎない食器選び",
-   "summary_ja": "5人家族で暮らすミニマリストの母親が、食器を減らしすぎずに使いやすさを重視して選ぶ方法や収納の工夫を紹介し、すっきりした暮らしを実践している。",
-   "category": "キッチン・食",
-   "axis": "reduce",
-   "things": [
-    "食器"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "8d560f1c6391610e",
-   "url": "https://www.roomie.jp/2026/11/1922005",
-   "title_original": "砂だらけだった網戸が水だけでピカピカになった。年末を待たずに大掃除して大正解！",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/20261115_azuma_top.png?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-15T11:00:19+00:00",
-   "title_ja": "水だけで網戸をピカピカにする掃除法",
-   "summary_ja": "フリーライターのmioさんは、砂だらけだった網戸を水だけで洗い、年末前に大掃除を完了した。特別な洗剤を使わず水だけでピカピカにでき、手間を減らすシンプルな暮らしの実例として紹介されている。",
-   "category": "暮らしの実例",
-   "axis": "own",
-   "things": [
-    "網戸"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "fbdd69267879e84d",
-   "url": "https://www.youtube.com/shorts/tkdODUgDPvA",
-   "title_original": "【断捨離】捨てられない理由 #断捨離 #片づけ #やましたひでこ",
-   "source": "やましたひでこ断捨離",
-   "image": "https://i1.ytimg.com/vi/tkdODUgDPvA/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-11-15T11:00:12+00:00",
-   "title_ja": "捨てられない理由と断捨離のヒント",
-   "summary_ja": "やましたひでこさんが、物を捨てられない心理や片付け下手のタイプを解説し、具体的な断捨離の進め方を紹介する動画。オンラインサロンや書籍情報も併せて提供。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "7c7c8f6a27aa9b21",
-   "url": "https://journalarta.com/en/2026/11/15/emma-beagley-ashamed-hoarding-couldnt-move-on",
-   "title_original": "Emma Beagley Was Ashamed of Hoarding and Couldn’t Move On",
-   "source": "JournalArta",
-   "image": "https://journalarta.com/wp-content/uploads/2026/11/event-anna-davies-1794733692-ja-discover-1200x675.jpg",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-15T10:10:49+00:00",
-   "title_ja": "溜め込み癖に恥ずかしさを感じ悩んでいた女性の話",
-   "summary_ja": "物を過剰に溜め込んでしまう状態を恥じ、前へ進めずにいた女性の葛藤を描いた記事。手放せない悩みや片づけに対する心理的な障壁について伝えている。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "074e739670e8a255",
-   "url": "https://www.youtube.com/watch?v=5UXOX7qITYk",
-   "title_original": "【Room Tour】ミニマリスト引退？！ 夫婦2人暮らしのリアルームツアー",
-   "source": "ミニマリストK",
-   "image": "https://i2.ytimg.com/vi/5UXOX7qITYk/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-11-15T10:00:20+00:00",
-   "title_ja": "ミニマリスト夫婦の部屋ツアー",
-   "summary_ja": "夫婦2人暮らしの部屋を紹介し、歯ブラシホルダーや2in1充電器、撥水スプレー、軽量タンス、サウナハットなど、実際に使っているミニマルなアイテムを映し出す様子を動画で確認できます。",
-   "category": "部屋・収納",
-   "axis": "own",
-   "things": [
-    "歯ブラシホルダー",
-    "2in1充電器",
-    "撥水スプレー",
-    "軽タンス"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "c2117ddd3403feee",
-   "url": "https://mashable.com/article/digital-minimalism-cal-newport-guide-attention-economy",
-   "title_original": "What is digital minimalism and how can it help you reclaim your time",
-   "source": "Mashable",
-   "image": "https://helios-i.mashable.com/imagery/articles/04YgXjIaS3fXzobBfiZOExm/hero-image.fill.size_1200x675.v1655324045.jpg",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-15T10:00:00+00:00",
-   "title_ja": "デジタルミニマリズムで自分の時間を取り戻す方法",
-   "summary_ja": "デジタル機器や情報との付き合い方を見直し、デジタルミニマリズムを取り入れることで、日々の生活の中で自分の時間を取り戻すための考え方について解説しています。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "335a48d18935b8eb",
-   "url": "https://balancethroughsimplicity.com/7-things-you-dont-need-in-your-closet",
-   "title_original": "7 Things You Don’t Need in Your Closet",
-   "source": "Balance Through Simplicity",
-   "image": "https://balancethroughsimplicity.com/wp-content/uploads/2026/04/Simplify-Your-Wardrobe-inside-2.0.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-15T07:33:48+00:00",
-   "title_ja": "クローゼットから手放すべき7つのアイテム",
-   "summary_ja": "着る服がないと感じるときに見直したい、クローゼットに不要な7つのアイテムと、毎日の身支度を楽にするためのシンプルな方法を紹介。",
-   "category": "服・ファッション",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
   }
  ]
 }
