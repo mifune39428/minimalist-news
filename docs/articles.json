@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T15:59:55.578910+09:00",
+ "updated_at": "2026-12-01T10:27:02.757682+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,67 +27,68 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-11-30T16:01:49.238000+09:00",
+  "generated_at": "2026-12-01T10:28:08.861395+09:00",
   "days": 3,
-  "period": "11月28日〜11月30日",
+  "period": "11月29日〜12月1日",
   "count": 45,
-  "reduce_count": 25,
-  "own_count": 20,
-  "overview": "不用品を手放す具体的な判断基準や、タイニーハウスなどのコンパクトな暮らしを実践する事例が多数語られています。また、限られたアイテムや収納グッズを活用して日常を快適に整える工夫も注目されています。",
-  "reduce": "売る前の残額試算や1ヶ月封印実験による手放し方、家電の買い替え見直しなど、無理なく物を減らして暮らしに余白を作る方法が語られています。",
-  "own": "裏アルミ素材の防寒セットや総額3900円の冬服コーデ、ハンガーや回転式トレーを使った収納術など、身の回りをすっきりと保つ実例が紹介されています。",
+  "reduce_count": 29,
+  "own_count": 16,
+  "overview": "年末に向けた片付けや不要品の整理術、持ち物の定位置化や少数精鋭のワードローブといった、心と空間を整える実践的な工夫が多方面から語られています。",
+  "reduce": "年末の大掃除やクリスマス前に向けた不要品の手放し方や、固定費・日常習慣の見直しによる暮らしの縮小術が多数提案されています。",
+  "own": "定位置を作って迷いをなくすバッグや財布、最小限の服で工夫する冬のコーディネート、タイニーハウスでの暮らしなどが紹介されています。",
   "points": [
    {
-    "title": "不用品の整理基準",
-    "body": "不用品を手放す際、送料や手数料を引いた実際の残額を事前に試算し、利益が少ないものは棚に戻すという判断基準が紹介されています。"
+    "title": "手放す判断と基準",
+    "body": "売る前の残額試算や、1ヶ月の封印実験、ご祝儀袋の分解など、捨てにくい物を手放すための具体的な手順や基準が紹介されています。"
    },
    {
-    "title": "タイニーハウスの活用",
-    "body": "生活の規模を縮小し、タイニーハウスやコミュニティを活用して自然に囲まれたシンプルな暮らしを実践する事例が複数取り上げられています。"
+    "title": "定位置管理と収納",
+    "body": "鍵や財布、リュックやガジェットなどの持ち物に定位置を作り、ハンガーや帆布バッグを活用してスムーズに出し入れする仕組みが提案されています。"
    },
    {
-    "title": "少額・少量の冬服コーデ",
-    "body": "セカンドストリートで選んだ冬服4着を総額3900円で揃え、少ないアイテムでおしゃれなコーディネートを完成させた事例が注目されています。"
-   },
-   {
-    "title": "浮かせる収納とハンガー",
-    "body": "山崎実業のハンガーや浮かせる本棚を導入し、リュックの放置や床スペースの占有を防いで片付けのハードルを下げる工夫が語られています。"
+    "title": "少額・少数での工夫",
+    "body": "冬服4着で3900円のコーディネートや食費月1.5万円の生活など、少ないアイテムやコストで豊かに暮らす工夫が話題になっています。"
    }
   ],
   "keywords": [
    "手放す",
+   "片付け",
    "収納",
-   "タイニーハウス",
-   "ミニマリスト"
+   "冬服",
+   "タイニーハウス"
   ]
  },
  "things": [
   {
    "name": "服",
-   "count": 13
+   "count": 14
   },
   {
    "name": "タイニーハウス",
-   "count": 9
+   "count": 8
+  },
+  {
+   "name": "スマホ",
+   "count": 5
+  },
+  {
+   "name": "バックパック",
+   "count": 5
   },
   {
    "name": "本",
    "count": 5
   },
   {
-   "name": "スマホ",
-   "count": 4
-  },
-  {
    "name": "スーツケース",
    "count": 4
   },
   {
-   "name": "バックパック",
+   "name": "バッグ",
    "count": 4
   },
   {
-   "name": "バッグ",
+   "name": "ポーチ",
    "count": 4
   },
   {
@@ -103,6 +104,10 @@
    "count": 4
   },
   {
+   "name": "カードケース",
+   "count": 3
+  },
+  {
    "name": "キッチン",
    "count": 3
   },
@@ -111,23 +116,15 @@
    "count": 3
   },
   {
-   "name": "ポーチ",
-   "count": 3
-  },
-  {
    "name": "収納ボックス",
    "count": 3
   },
   {
-   "name": "カードケース",
+   "name": "イヤホン",
    "count": 2
   },
   {
    "name": "カーボン製ミニテーブル",
-   "count": 2
-  },
-  {
-   "name": "キーボード",
    "count": 2
   },
   {
@@ -140,6 +137,10 @@
   },
   {
    "name": "チェア",
+   "count": 2
+  },
+  {
+   "name": "ノートPC",
    "count": 2
   },
   {
@@ -199,10 +200,6 @@
    "count": 2
   },
   {
-   "name": "靴",
-   "count": 2
-  },
-  {
    "name": "靴下",
    "count": 2
   },
@@ -222,11 +219,11 @@
   "Business Insider",
   "CNA",
   "CTV News",
-  "CairoScene",
   "Carryology",
   "Countercurrents",
   "Country Living Magazine",
   "Cowboy State Daily",
+  "FOX21 News Colorado",
   "FUDGE.jp",
   "Facebook",
   "Fast Company（働き方）",
@@ -242,6 +239,7 @@
   "LIMO | くらしとお金の経済メディア",
   "LMFM",
   "Luxurious Magazine",
+  "Matt D'Avella",
   "Money Crashers",
   "MonoMax",
   "NBC Connecticut",
@@ -274,7 +272,6 @@
   "The Spruce",
   "The Times of India",
   "Tiny House Talk",
-  "Unisba Media",
   "Vogue Scandinavia",
   "WBOC TV",
   "Who What Wear",
@@ -292,6 +289,7 @@
   "note #持たない暮らし",
   "note #断捨離",
   "openPR.com",
+  "veranda.com",
   "うにのゆるシンプルな暮らし",
   "ねとらぼ",
   "ぴあエンタメ情報",
@@ -318,6 +316,225 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "0766025b986293a8",
+   "url": "https://note.com/deft_boar91/n/n09d686262add",
+   "title_original": "出かける直前に「あれ、どこだっけ」とならないために。忘れ物をなくす持ち物の仕組み｜定位置とチェックのマニュアル",
+   "source": "note #ミニマリスト",
+   "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/6bfdbf7cf1a5788c481c46417c49ec33810e1f8e.png",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-01T01:22:12+00:00",
+   "title_ja": "鍵や財布の忘れ物を防ぐ持ち物の定位置管理と仕組みづくり",
+   "summary_ja": "出かける直前に鍵や財布などを探すトラブルを防ぐための工夫。時間や気持ちを奪う忘れ物をなくすために、持ち物の定位置決めとチェックマニュアルを活用してスマートに管理する仕組みを提案している。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [
+    "鍵",
+    "財布",
+    "定期"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "5656b9552ae25f5a",
+   "url": "https://www.lifehacker.jp/article/2611-costorypo-beaknote-review1-1612477266",
+   "title_original": "ノートPCを開いた瞬間にスタンドも立ち上がる。指先0.5秒の折りたたみギア",
+   "source": "ライフハッカー・ジャパン",
+   "image": "https://media.loom-app.com/loom/2026/11/23/2c48d2a2-c65b-4d01-9eeb-331bcee4573f/original.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-01T01:00:00+00:00",
+   "title_ja": "PCに貼って0.5秒で立ち上がる薄型スタンド「beak note」",
+   "summary_ja": "厚さ3mm・重さ76gの貼り付け型ノートPCスタンド「beak note」を紹介。PCを開くと同時に立ち上がり、持ち歩き時も邪魔にならない。スマホを片手で使いやすくする「beak mag 2」と合わせて紹介されている。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "beak note",
+    "beak mag 2",
+    "ノートPC",
+    "スマホ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "b2ea399b8a47e88d",
+   "url": "https://www.roomie.jp/2026/12/1941309",
+   "title_original": "約700gで15ポケット。使い込むほどなじむ帆布ショルダーで、毎日の持ち物がすっと定位置に収まる",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/15pocketscanvasbag3.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-01T00:45:09+00:00",
+   "title_ja": "15ポケットで持ち物の定位置が決まる帆布ショルダーバッグ",
+   "summary_ja": "小物を個別ポーチに入れず整理できるWOODYBELLYの帆布ショルダーバッグを紹介。重さ約700gで3層15個のポケットを備えており、毎日の持ち物に定位置を作ってスムーズに出し入れできる。",
+   "category": "旅・持ち歩き",
+   "axis": "own",
+   "things": [
+    "WOODYBELLYのショルダーバッグ",
+    "カードケース",
+    "イヤホン",
+    "ポーチ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "72d814ce483c96e5",
+   "url": "https://minimalist-fudeko.com/getting-rid-of-envelopes",
+   "title_original": "ご祝儀袋の捨て方。外袋・中袋・水引にばらせば、いつもの分別で出せる",
+   "source": "筆子ジャーナル",
+   "image": "https://minimalist-fudeko.com/wp-content/uploads/2020/12/shugi-bukuro.jpg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-01T00:10:59+00:00",
+   "title_ja": "ご祝儀袋を分解して普通ゴミとして手放す手順の解説",
+   "summary_ja": "押し入れの奥に保管したままになりがちなご祝儀袋を処分する手順を解説した記事。水引がついた袋を手放しにくいと感じる人に向けて、外袋・中袋・水引に分解することで、自治体の通常のゴミ分別に従ってスムーズに捨てられる方法を提案している。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "ご祝儀袋",
+    "外袋",
+    "中袋",
+    "水引"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "d9011370e1247345",
+   "url": "https://bemorewithless.com/simple-holidays/?adt_ei=%7B%7B+subscriber.email_address+%7D%7D",
+   "title_original": "How to Enjoy the Holidays: 10 Tips for Reducing Stress and Increasing Joy",
+   "source": "Be More with Less",
+   "image": "https://bemorewithless.com/wp-content/uploads/2023/10/simple-holidays-image.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-11-30T23:30:00+00:00",
+   "title_ja": "ホリデーシーズンのストレスを減らし喜びを増やす10のコツ",
+   "summary_ja": "ホリデーシーズンのプレッシャーを取り除き、心から楽しむための10個のヒントを紹介する。負担を減らして穏やかに過ごすための考え方を学べる。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "ca6243a6839aebce",
+   "url": "https://news.livedoor.com/article/detail/32944227",
+   "title_original": "【好きな服しかない暮らし】ライフさん、60歳からのくらしを快適にする「服を手放す」5つのコツ",
+   "source": "ライブドアニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-11-30T22:20:00+00:00",
+   "title_ja": "60歳からの服手放し5つのコツ",
+   "summary_ja": "60代向けに、好きな服だけを残すための手放し方を5つ紹介し、判断基準や実践例を示してクローゼットをシンプルにする方法を提案しています。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "服"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "9e5c1b73fbb52c5b",
+   "url": "https://www.youtube.com/watch?v=B67GXKN-ivA",
+   "title_original": "Do the bare minimum",
+   "source": "Matt D'Avella",
+   "image": "https://i3.ytimg.com/vi/B67GXKN-ivA/hqdefault.jpg",
+   "media": "youtube",
+   "region": "海外",
+   "published": "2026-11-30T21:55:43+00:00",
+   "title_ja": "最低限だけで生きる方法",
+   "summary_ja": "マット・ダベラは『Do the bare minimum』で、生活や仕事で必要最低限の行動に絞る考え方を提示し、実践に役立つTo‑DoリストアプリTeuxDeuxやウェブツールを紹介しています。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [
+    "TeuxDeux",
+    "Squarespace"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "62fd2e993fc86325",
+   "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/cotopaxi-travel-backpack-cyber-monday-sale",
+   "title_original": "I faced my fear of suitcase-free travel with this versatile backpack, on sale for Cyber Monday",
+   "source": "The Guardian（暮らし）",
+   "image": "https://i.guim.co.uk/img/media/c41ebe4786ea2fc91d0493f436790b4fa5390f13/0_0_1899_1520/master/1899.jpg?width=140&quality=85&auto=format&fit=max&s=335f5045eb505940815434d5a2dcae67",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-11-30T21:53:59+00:00",
+   "title_ja": "スーツケース不要の旅行はCotopaxi Allpa 42Lで実現",
+   "summary_ja": "著者はCotopaxiのAllpa 42Lバックパックを使い、スーツケースを持たずに長期旅行を実現した体験を語ります。容量と携帯性を両立させ、荷物を最小限に抑える方法を示しています。",
+   "category": "旅・持ち歩き",
+   "axis": "own",
+   "things": [
+    "Cotopaxi Allpa 42L",
+    "バックパック"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "2a07780ef61671d4",
+   "url": "https://www.southernliving.com/things-you-should-declutter-every-december-12278339",
+   "title_original": "17 Things Experts Say You Should Declutter Every December",
+   "source": "Southern Living",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-11-30T21:00:00+00:00",
+   "title_ja": "12月に専門家が片づけを勧める17の物",
+   "summary_ja": "年末の12月に、家のなかを見直して片づけるべき17のアイテムについて専門家が解説している記事です。定期的な整理整頓のヒントになります。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "b15e55dbb4b100f5",
+   "url": "https://www.bhg.com/reverse-advent-calendar-decluttering-12274469",
+   "title_original": "Declutter Before Christmas with the Reverse Advent Calendar Method",
+   "source": "Better Homes & Gardens",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-11-30T20:08:00+00:00",
+   "title_ja": "クリスマス前に実践できる逆アドベントカレンダーの手法",
+   "summary_ja": "クリスマス前の時期を活用し、日々の片付けや整理整頓を進めていくためのアイデアについての記事。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "6c678b3cbaf2b6ab",
+   "url": "https://www.veranda.com/decorating-ideas/advice-from-designers/a74415250/best-things-to-get-rid-of-declutter-december-2026",
+   "title_original": "7 Things Professional Organizers Want You to Get Rid of Before the New Year",
+   "source": "veranda.com",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/tug-rice-holiday-cocktail-party-living-room-6705787e934eb.jpg?crop=1xw:0.624xh;0xw,0.311xh&resize=1200:*",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-11-30T19:16:08+00:00",
+   "title_ja": "プロが教える年末に手放すべき7つのアイテム",
+   "summary_ja": "プロの整理収納アドバイザーが、新年を迎える前に家から処分することを勧めている7つの物についての解説。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "9b009ac68bd2f2a0",
+   "url": "https://www.fox21news.com/living-local/organization-tips-from-the-simple-sort",
+   "title_original": "Organization tips from The Simple Sort",
+   "source": "FOX21 News Colorado",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-11-30T18:56:26+00:00",
+   "title_ja": "専門家が教える部屋の整理整頓と片付けのコツ",
+   "summary_ja": "専門家による、日々の生活空間をすっきりと整えるための具体的な整理整頓のヒント。",
+   "category": "部屋・収納",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
   {
    "id": "47db377ec000bc9e",
    "url": "https://www.roomie.jp/2026/11/1942849",
@@ -467,10 +684,10 @@
   },
   {
    "id": "379a86fe936c0398",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kODNmRFZTVXcwUklvVWFYNXViZlZ2VGs1S25rNjk0ekRxLVlhT3l6bUdLSkxya0xKX3NFaE1CMWtMSlhNbmZIMjFuN2pfdlZtWkdxUDNKeEdEREl0X1U1cDVGRdIBY0FVX3lxTE9kODNmRFZTVXcwUklvVWFYNXViZlZ2VGs1S25rNjk0ekRxLVlhT3l6bUdLSkxya0xKX3NFaE1CMWtMSlhNbmZIMjFuN2pfdlZtWkdxUDNKeEdEREl0X1U1cDVGRQ?oc=5",
+   "url": "https://nlab.itmedia.co.jp/cont/articles/4113774/amp",
    "title_original": "冬服“4着”の30代女性→総額3900円と思えぬコーデに「凄すぎる」「真似したいです」（1/3） | 女性 ねとらぼ",
    "source": "ねとらぼ",
-   "image": "",
+   "image": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/11/1795647781_resized_image.jpg",
    "media": "news",
    "region": "国内",
    "published": "2026-11-30T01:45:00+00:00",
@@ -6187,22 +6404,6 @@
    "importance": 3
   },
   {
-   "id": "5b89cef9c69f6d31",
-   "url": "https://note.com/hakusant/n/nabdd287959a5",
-   "title_original": "お金が無限にあったら、明日、何をやめますか？",
-   "source": "note #ミニマリスト",
-   "image": "https://assets.st-note.com/production/uploads/images/337774290/rectangle_large_type_2_2fac41ac613a4a1d3a73d27a78b23ce6.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-18T13:48:49+00:00",
-   "title_ja": "お金が無限にあったら何をやめるか考える",
-   "summary_ja": "「お金が無限にあったら、明日、何をやめますか？」という仮定の問いを自分に投げかけ、暮らしや行動を見つめ直す記事です。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
    "id": "2834a35eb5648c8b",
    "url": "https://www.pentictonherald.ca/spare_news/article_27940a49-1242-5000-bea0-ad582e7bb64c.html",
    "title_original": "Free Tay Valley Workshop Offers Practical Decluttering Tips and Strategies for Seniors on Nov. 26",
@@ -7171,197 +7372,6 @@
    "things": [
     "本革POKEショルダー",
     "iPad"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "dd689eff914377c4",
-   "url": "https://minimalist-fudeko.com/add-more-play-to-life",
-   "title_original": "効率ばかり考えて疲れたら、暮らしに遊びを足してみる（TED）",
-   "source": "筆子ジャーナル",
-   "image": "https://minimalist-fudeko.com/wp-content/uploads/2026/11/doodling.jpg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-16T00:10:39+00:00",
-   "title_ja": "効率重視で疲れた暮らしに「遊び」を取り入れる考え方",
-   "summary_ja": "効率ばかりを追い求めて余裕をなくし、疲れを感じている人に向けて「遊び」の効用を解説するTEDトークを紹介。暮らしの中に遊び要素を取り入れることで、創造性や心の回復力を高める思考法を提案している。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "e0bd78648c7200d6",
-   "url": "https://www.roomie.jp/2026/11/1929401",
-   "title_original": "お金も時間もないけど、旅行したい！近所のホテルに「お手頃価格な万能プロジェクター」を持ち込んだら最高だった",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/IMG_9651.1-scaled-1.jpeg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-15T23:30:01+00:00",
-   "title_ja": "近所のホテルにプロジェクターを持ち込んで楽しむ方法",
-   "summary_ja": "お金や時間がなくても旅行気分を味わうため、近所のホテルに手頃なプロジェクターを持ち込んで快適に過ごした実例。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "プロジェクター"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "7dd7049e71aa141e",
-   "url": "https://news.livedoor.com/topics/detail/32826692/?_clicked=echoes_list",
-   "title_original": "炊飯器の小型化から靴選びまで！ライフさん、60代からの身軽な「暮らしの見直し術」",
-   "source": "ライブドアニュース",
-   "image": "https://image.news.livedoor.com/newsimage/stf/0/8/08142_1845_8cc321a9_e875195e.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-11-15T22:17:00+00:00",
-   "title_ja": "60代からの身軽な暮らしの見直しと工夫",
-   "summary_ja": "炊飯器の小型化や靴選びなど、60代から実践できる身軽な暮らしの見直し術を紹介。日々の生活をコンパクトにするための具体的な工夫が学べる内容。",
-   "category": "暮らしの実例",
-   "axis": "reduce",
-   "things": [
-    "炊飯器",
-    "靴"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "db7ac377248ba4c3",
-   "url": "https://monomax.jp/archives/370925",
-   "title_original": "【幅約10.8cmのシリーズ最薄モデル】深澤直人氏デザインの「ネスカフェ ゴールドブレンド バリスタ コトネ」を愛飲家編集長が絶賛！最高レベルの静音＆洗うのは3パーツだけ",
-   "source": "MonoMax",
-   "image": "https://monomax.jp/official/wp-content/uploads/2026/11/img46-1.jpg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-15T22:00:41+00:00",
-   "title_ja": "深澤直人デザインの薄型ネスカフェバリスタ",
-   "summary_ja": "幅約10.8cmのシリーズ最薄モデルであるネスカフェのコーヒーメーカーを紹介。最高レベルの静音性と、洗うパーツが3つだけという手入れのしやすさが特徴。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "ネスカフェ ゴールドブレンド バリスタ コトネ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "23efc66c739c0012",
-   "url": "https://media.unisba.ac.id/e7ff9456/4a5e03c6_EIkGkkvD5o/?share=telegram&nb=1",
-   "title_original": "#180【収納家具がない家①】念願のマイホームが不安だらけ！散らからない暮らしを夢見るフルタイムママの片付けレシピ English Subtitles Mj (BMoXq7izUj)",
-   "source": "Unisba Media",
-   "image": "",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-11-15T18:42:32+00:00",
-   "title_ja": "収納家具がない家で散らからない暮らしを目指す片付け",
-   "summary_ja": "収納家具のないマイホームで、フルタイムで働く母親が散らからない暮らしを実現するための片付けの工夫と実践。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "39b46db485ac8ef2",
-   "url": "https://cairoscene.com/Society/Sarah-Abouelkhair-s-The-Wardrobe-Method-Makes-Shopping-Into-a-Game",
-   "title_original": "Sarah Abouelkhair’s ‘The Wardrobe Method’ Makes Shopping Into a Game",
-   "source": "CairoScene",
-   "image": "https://cairoscene.com/Content/Admin/Uploads/Articles/ArticlesMainPhoto/1339896/c41aaa48-588b-4102-b377-630ed40274ba.jpg",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-15T16:17:47+00:00",
-   "title_ja": "買い物ゲーム化するワードローブメソッドの仕組み",
-   "summary_ja": "ワードローブの管理や買い物をゲーム感覚で行うことで、服の持ち方や選び方を見直す手法を紹介している。",
-   "category": "服・ファッション",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "94d7df08242b07a1",
-   "url": "https://thesimplicityhabit.com/ways-embrace-slow-living-through-the-holiday-season",
-   "title_original": "5 Ways to Embrace Simple Slow Living Through the Holiday Season",
-   "source": "The Simplicity Habit",
-   "image": "https://thesimplicityhabit.com/wp-content/uploads/2023/11/holidays-winter-cozy-1200-x-800-px-3-1024x683.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-15T15:22:58+00:00",
-   "title_ja": "ホリデーシーズンをシンプルにスローライフで過ごす方法",
-   "summary_ja": "ストレスや過剰なものを手放し、大切な人との時間を楽しむための5つの方法を紹介しています。ホリデーシーズンをシンプルに過ごすための心構えを解説。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "568980b1731d34de",
-   "url": "https://www.realsimple.com/the-two-touch-decluttering-rule-12244914",
-   "title_original": "The “Two-Touch Rule” Is the Simple Organizing Trick That Makes Your Home Easier to Keep Tidy",
-   "source": "Real Simple",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-15T14:00:00+00:00",
-   "title_ja": "家を片付けやすくするツータッチルールの紹介",
-   "summary_ja": "家をすっきりと保つためのシンプルな片づけのコツとして、ツータッチルールを紹介している海外のライフスタイル記事です。具体的な手放し方や整理整頓の考え方に役立ちます。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "a4545bdeec7058a5",
-   "url": "https://www.lifehacker.jp/article/machi-ya-pixelsling-additional2-973420",
-   "title_original": "口がガバッと開いて、奥まで見渡せる。中で仕分けやすいスリングバッグ",
-   "source": "ライフハッカー・ジャパン",
-   "image": "https://media.loom-app.com/loom/2026/11/11/173b6b2a-f670-4a0e-b14b-96988ed50386/original.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-15T12:45:00+00:00",
-   "title_ja": "奥まで見渡せるスリングバッグの使い勝手",
-   "summary_ja": "口が大きく開く設計で内部が見やすく、仕分けがしやすいスリングバッグを紹介。旅行や日常の持ち歩きに便利な点を解説している。",
-   "category": "旅・持ち歩き",
-   "axis": "own",
-   "things": [
-    "スリングバッグ"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "a5e976bfecea9c0d",
-   "url": "https://www.roomie.jp/2026/11/1897972",
-   "title_original": "キーボード＋マウスで場所を取りすぎ問題。ロジクールの「1台2役のキーボード」で机に余白ができた",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/hanawa261110_main.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-15T12:30:10+00:00",
-   "title_ja": "ロジクールの1台2役キーボードで机のスペースを確保した話",
-   "summary_ja": "キーボードとマウスで狭くなりがちだったデスクまわり。ロジクールの1台2役のキーボードを導入することで、机の上のスペースに余白を作ることができたという愛用品の紹介。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "キーボード",
-    "マウス"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "5063346bc59e4e37",
-   "url": "https://tinyhousetalk.com/cozy-acre-tiny-home-community-poolville-texas",
-   "title_original": "Cozy Acre Tiny Home Community: Shaded Lots, a Dog Park and Free Laundry in Poolville, Texas",
-   "source": "Tiny House Talk",
-   "image": "https://tinyhousetalk.com/wp-content/uploads/2026/11/cozy-acre-tiny-home-community-poolville-texas-entrance.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-15T12:30:00+00:00",
-   "title_ja": "テキサス州にあるタイニーハウスコミュニティ",
-   "summary_ja": "木陰のある区画やドッグラン、無料の屋内洗濯設備を備えた、タイニーハウスやRVを持ち込めるコミュニティの紹介。",
-   "category": "暮らしの実例",
-   "axis": "reduce",
-   "things": [
-    "タイニーハウス",
-    "RV"
    ],
    "importance": 3
   }
