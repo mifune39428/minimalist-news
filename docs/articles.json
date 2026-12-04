@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T16:38:52.363095+09:00",
+ "updated_at": "2026-12-05T05:31:08.917963+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,42 +27,41 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-12-04T16:40:14.465327+09:00",
+  "generated_at": "2026-12-05T05:32:02.065536+09:00",
   "days": 3,
-  "period": "12月2日〜12月4日",
+  "period": "12月3日〜12月5日",
   "count": 45,
-  "reduce_count": 31,
-  "own_count": 14,
-  "overview": "12月上旬のミニマリストニュースでは、年末に向けた断捨離や大掃除のコツ、負担を減らす手放し術についての記事が多く集まりました。また、日々の暮らしを快適にするガジェットや収納アイテムの紹介も目立っています。",
-  "reduce": "年末の大掃除やホリデーシーズンを前に、不要な物やスケジュールを見直して負担を減らす断捨離や片付けの具体的なテクニックが多数語られています。",
-  "own": "重さを抑えた充電器や薄型財布、メガネホルダーなど、荷物をコンパクトにまとめて日常の移動や作業を快適にする工夫が紹介されています。",
+  "reduce_count": 28,
+  "own_count": 17,
+  "overview": "年末に向けた大掃除や不要な物の手放し方、暮らしの負担を減らす心構えのほか、持ち物をコンパクトにする便利なガジェットの活用法が語られています。",
+  "reduce": "年末の大掃除やホリデーシーズンを前に、不要な物や予定を計画的に手放して暮らしの負担を減らす具体的な習慣や片付け術が多く紹介されています。",
+  "own": "スマホやPC周辺機器、バッグ、キッチン用品など、荷物をすっきりとコンパクトにまとめて日常を快適にするための便利な道具選びが紹介されています。",
   "points": [
    {
-    "title": "年末に向けた手放し術",
-    "body": "12月の忙しい時期を迎える前に、家の中の不用品やホリデーデコレーションを早めに処分し、掃除の負担を軽減する具体的なチェックリストや片付けのコツが紹介されています。"
+    "title": "年末の片付けと手放し術",
+    "body": "年末の大掃除やクリスマスなどのホリデーシーズンを前に、慌てずに心地よい空間を作るための手放しリストやチェックリストが多数紹介されています。日々の小さな手放しや大掃除を楽にする工夫が語られています。"
    },
    {
-    "title": "ガジェットによる効率化",
-    "body": "ソーラー充電式の紛失防止タグやキーホルダー型の超小型充電器など、荷物を減らして管理の手間を省く便利なアイテムの導入事例が多数取り上げられています。"
+    "title": "欲や習慣の見直し",
+    "body": "消費社会における所有への執着や、「もっと」という尽きない欲のループに気づくことの大切さが語られています。住まいを通じて「十分な豊かさ」や心の持ちようを見直すヒントが提案されています。"
    },
    {
-    "title": "収納より引き算を優先",
-    "body": "複雑な収納グッズやテクニックに頼る前に、まずは不要な物を減らす「引き算」から始めることの大切さや、持ち物をしっかり見直す手順が解説されています。"
+    "title": "コンパクトなガジェット",
+    "body": "充電ステーションや超小型のワイヤレス充電器、巻取り式ケーブルなど、複数の道具を減らしたりデスク周りをすっきりと整えたりするための便利なアイテムが紹介されています。"
    }
   ],
   "keywords": [
-   "年末",
-   "断捨離",
    "大掃除",
-   "収納",
-   "片付け",
-   "手放す"
+   "手放し",
+   "年末",
+   "ガジェット",
+   "収納"
   ]
  },
  "things": [
   {
    "name": "服",
-   "count": 14
+   "count": 13
   },
   {
    "name": "タイニーハウス",
@@ -73,15 +72,15 @@
    "count": 6
   },
   {
+   "name": "バックパック",
+   "count": 5
+  },
+  {
    "name": "充電器",
    "count": 5
   },
   {
    "name": "ポーチ",
-   "count": 4
-  },
-  {
-   "name": "本",
    "count": 4
   },
   {
@@ -101,15 +100,15 @@
    "count": 3
   },
   {
-   "name": "バックパック",
-   "count": 3
-  },
-  {
    "name": "バッグ",
    "count": 3
   },
   {
    "name": "リュック",
+   "count": 3
+  },
+  {
+   "name": "本",
    "count": 3
   },
   {
@@ -137,7 +136,15 @@
    "count": 2
   },
   {
+   "name": "ダウン",
+   "count": 2
+  },
+  {
    "name": "チェア",
+   "count": 2
+  },
+  {
+   "name": "トートバッグ",
    "count": 2
   },
   {
@@ -169,10 +176,6 @@
    "count": 2
   },
   {
-   "name": "ベスト",
-   "count": 2
-  },
-  {
    "name": "ベッド",
    "count": 2
   },
@@ -186,6 +189,10 @@
   },
   {
    "name": "土鍋",
+   "count": 2
+  },
+  {
+   "name": "家",
    "count": 2
   },
   {
@@ -203,6 +210,10 @@
   {
    "name": "薪ストーブ",
    "count": 2
+  },
+  {
+   "name": "車",
+   "count": 2
   }
  ],
  "sources": [
@@ -219,16 +230,15 @@
   "Broadsheet",
   "Business Insider",
   "CNA",
-  "CTV News",
   "Carroll County Mirror-Democrat",
   "Carryology",
   "Countercurrents",
+  "Country Living Magazine",
   "Cowboy State Daily",
   "FOX 5 DC",
   "FOX21 News Colorado",
   "FUDGE.jp",
   "Fast Company（働き方）",
-  "Gadget Review",
   "Glamour",
   "Good Housekeeping",
   "House Beautiful",
@@ -246,13 +256,13 @@
   "MonoMax",
   "NBC Connecticut",
   "NZ Herald",
+  "News18",
   "News9live",
   "NewsBreak: Local News & Alerts",
   "Newsroom",
   "No Sidebar",
   "Open Magazine",
   "Parade Magazine",
-  "Penticton Herald",
   "Popbee",
   "ROOMIE",
   "RTE.ie",
@@ -261,12 +271,11 @@
   "Seattle Weekly",
   "Simple Lionheart Life",
   "Southern Living",
+  "T3",
   "TVer",
-  "The Cut",
   "The Des Moines Register",
   "The Guardian（住まい）",
   "The Guardian（暮らし）",
-  "The Hans India",
   "The Minimal Mom",
   "The Minimalists",
   "The Simplicity Habit",
@@ -274,6 +283,7 @@
   "The Times of India",
   "Tiny House Talk",
   "Travel + Leisure",
+  "Treeline Review",
   "WBOC TV",
   "Who What Wear",
   "Woman & Home",
@@ -285,6 +295,8 @@
   "archiweb.cz",
   "autoevolution",
   "freeyork",
+  "lovemoney.com",
+  "mai minimalism",
   "note #ミニマリスト",
   "note #少ない服で暮らす",
   "note #持たない暮らし",
@@ -317,6 +329,269 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "ca2852e15173614c",
+   "url": "https://www.youtube.com/watch?v=qr4GtsMm26k",
+   "title_original": "4 Things I Do Every Night to Reset My House",
+   "source": "The Minimal Mom",
+   "image": "https://i2.ytimg.com/vi/qr4GtsMm26k/hqdefault.jpg",
+   "media": "youtube",
+   "region": "海外",
+   "published": "2026-12-04T19:29:09+00:00",
+   "title_ja": "夜に家をリセットするためにしている4つの習慣",
+   "summary_ja": "夜の間に家の中を整えてすっきりとリセットするための習慣について語っています。翌朝を気持ちよく迎えるための片づけの工夫が分かります。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "6e8b7c11d98cef74",
+   "url": "https://www.youtube.com/shorts/_QSyF8zYpR4",
+   "title_original": "Gold Leash of Consumerism",
+   "source": "The Minimalists",
+   "image": "https://i4.ytimg.com/vi/_QSyF8zYpR4/hqdefault.jpg",
+   "media": "youtube",
+   "region": "海外",
+   "published": "2026-12-04T17:20:17+00:00",
+   "title_ja": "消費主義という名のゴールドのリードについて",
+   "summary_ja": "物にあふれた現代の消費社会や、過剰な買い物を求める風潮について考える内容です。所有への執着を見直すきっかけになります。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "e500244abb133da3",
+   "url": "https://www.yahoo.com/lifestyle/food-drink/articles/8-things-declutter-every-saturday-154000161.html",
+   "title_original": "8 Things To Declutter Every Saturday For A Less Stressful Week",
+   "source": "Yahoo",
+   "image": "https://s.yimg.com/lo/mysterio/api/03e92933cc6f8a315e371ae5048bef92d7e074f01788ab32f84a2aab73dd4b3b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsouthern_living_806%2Fe1f9e3d3b1af1b8046ccd119ae3e4b72.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-04T15:40:00+00:00",
+   "title_ja": "週末にすっきり暮らすための8つの手放し習慣",
+   "summary_ja": "ストレスのない1週間のために、毎週土曜日に家の中の不要な物を片付ける方法を紹介しています。少しずつ継続して物を減らすことで、心地よい空間を保つ暮らしの整え方が分かります。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "2a025732e38cabb7",
+   "url": "https://www.lifehacker.jp/article/2612-amazon-anker-nanochargingstation7-in-1-rrk",
+   "title_original": "ケーブルは巻取り式。Ankerのこれで7台充電可能でデスクまわりスッキリ",
+   "source": "ライフハッカー・ジャパン",
+   "image": "https://media.loom-app.com/loom/2025/09/11/8aa6e663-5f5e-4bd2-bc09-650692b29452/original.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-04T14:15:00+00:00",
+   "title_ja": "Ankerの巻取り式7ポート充電ステーションでデスクをすっきり",
+   "summary_ja": "Anker Nano Charging StationはUSB‑C巻取りケーブル付きの7ポート電源タップで、最大100Wの出力でスマホやPCなど7台を同時に充電でき、コンセントが少ない環境でもデスク周りのケーブルをまとめてすっきりさせることができる。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "USB-C巻取りケーブル",
+    "電源タップ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "a73dc2bdb5404212",
+   "url": "https://www.realsimple.com/home-stager-says-resetting-these-spots-every-sunday-will-make-home-feel-new-12275779",
+   "title_original": "A Home Stager Says Resetting These 4 Spots Every Sunday Will Make Your Entire Home Feel Brand New",
+   "source": "Real Simple",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-04T14:15:00+00:00",
+   "title_ja": "日曜日に整えると家が生まれ変わる4つのスポット",
+   "summary_ja": "ホームステージャーが教える、毎週日曜日にリセットすべき家の中の4つの場所について解説しています。短い時間で住まいを心地よい状態に整えるための具体的な片づけのヒントが得られます。",
+   "category": "部屋・収納",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "9c71f00c35ef6cd8",
+   "url": "https://www.roomie.jp/2026/12/1948734",
+   "title_original": "大掃除のチートアイテム「どこでも使えるケルヒャー」。ベランダ・網戸掃除から洗車まで大活躍するよ",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/karcher12043-1.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-04T14:08:43+00:00",
+   "title_ja": "ケルヒャーのマルチクリーナーでベランダから洗車まで一台で対応",
+   "summary_ja": "ケルヒャーの『どこでも使えるクリーナー』は、ベランダや網戸の掃除、洗車まで幅広く活用できる多機能クリーナーで、複数の掃除道具を減らしたい人に最適なアイテムとなっている。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "ケルヒャー マルチクリーナー",
+    "クリーナー"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "6ad8cf58794e298d",
+   "url": "https://www.youtube.com/watch?v=piv-PWQBvHc",
+   "title_original": "Our New KITCHEN! day as a mom of 5 living in a trailer",
+   "source": "Sarah Therese",
+   "image": "https://i1.ytimg.com/vi/piv-PWQBvHc/hqdefault.jpg",
+   "media": "youtube",
+   "region": "海外",
+   "published": "2026-12-04T14:00:37+00:00",
+   "title_ja": "トレーラーハウスのキッチンで活用するパン機械とレシピ",
+   "summary_ja": "5人の子どもを持つママがトレーラー暮らしの新キッチンを紹介。自宅でパン作りができる機械を使い、手作りレシピで食事をシンプルに楽しんでいる様子が映し出されている。",
+   "category": "キッチン・食",
+   "axis": "own",
+   "things": [
+    "パン機械"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "3e4b7a10e05fc506",
+   "url": "https://news.yahoo.co.jp/profile/expert/comments/43833e3c-edc2-43b7-b8d1-0527dac6743e",
+   "title_original": "【やっぱり戻した】金額でもゴミ問題でもない、台所スポンジをやめた一番の理由(整理収納アドバイザー渡部夏代)へのコメント",
+   "source": "Yahoo!ニュース",
+   "image": "https://s.yimg.jp/images/news-web/versions/20261204-cfd3c3b/all/images/ogp_user_commentPerma.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-04T14:00:30+00:00",
+   "title_ja": "台所スポンジをやめた理由は価格やゴミ問題ではなかった",
+   "summary_ja": "整理収納アドバイザーの渡部夏代氏は、台所スポンジを使用しなくなった理由が価格や廃棄の問題ではなく、別の生活上の理由にあるとコメントし、ミニマリスト的な視点での道具の見直しを示唆した。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "台所スポンジ"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "6e89690f6e09b1be",
+   "url": "https://note.com/uma_unofficial_2/n/ne093aa2f3a2c",
+   "title_original": "【短文】クルマ一台で引っ越す夢を見るのも悪くない。",
+   "source": "note #持たない暮らし",
+   "image": "https://assets.st-note.com/production/uploads/images/344532433/rectangle_large_type_2_a597317e438d6d429ab99d40beef0983.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-04T13:10:05+00:00",
+   "title_ja": "クルマ一台で引っ越す夢を見た話",
+   "summary_ja": "車一台分の荷物だけで引っ越しをする生活や、持ち物を最小限にして暮らすことへの思いをつづった短文。",
+   "category": "暮らしの実例",
+   "axis": "reduce",
+   "things": [
+    "車"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "174cc80e5452b809",
+   "url": "https://www.countryliving.com/uk/homes-interiors/interiors/a69642726/household-items-to-declutter-before-2027",
+   "title_original": "13 Household Items To Declutter Before 2027 For A Calmer Home",
+   "source": "Country Living Magazine",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/694fdcc8-31e8-4e44-9633-3ce056bedb16.jpg?crop=1.00xw:0.502xh;0,0.220xh&resize=1200:*",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-04T12:42:49+00:00",
+   "title_ja": "より穏やかな家にするための手放しリスト",
+   "summary_ja": "2027年に向けて、より落ち着いた家を作るために見直すべき13の家庭用品についての提案。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "dfb0c6fa04a49e27",
+   "url": "https://www.t3.com/luxury/style/i-tested-5-of-the-best-high-end-edc-backpacks-for-techies-heres-how-they-stacked-up",
+   "title_original": "I tested 7 of the best high-end EDC backpacks for techies – here's how they stacked up",
+   "source": "T3",
+   "image": "https://cdn.mos.cms.futurecdn.net/hxHK3NAx2ygu7WRnUDisiN-1920-80.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-04T12:02:20+00:00",
+   "title_ja": "ハイエンドなEDCバックパック7選の使い心地",
+   "summary_ja": "ガジェット愛好家向けの高級EDCバックパック7種類を実際にテストし、それぞれの使い勝手を比較検証した内容を紹介しています。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "バックパック"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "a8781b113f4e5ad5",
+   "url": "https://monomax.jp/archives/374793",
+   "title_original": "ワークマンで「2個買いもアリ」な2,990円バッグを発見！仕事も推し活もこなす“大人の二刀流トート”、PC＆うちわが入る収納力をマニアが解説",
+   "source": "MonoMax",
+   "image": "https://monomax.jp/official/wp-content/uploads/2026/11/7DSC05208-1-scaled.jpg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-04T11:30:28+00:00",
+   "title_ja": "ワークマンで見つけた仕事と推し活に使えるバッグ",
+   "summary_ja": "ワークマンで発見した2,990円のトートバッグについて紹介しています。パソコンやうちわが入り、仕事と推し活の両方で活躍する収納力が特徴です。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "トートバッグ",
+    "PC"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "68acc833d5f1d48c",
+   "url": "https://www.youtube.com/watch?v=y_xKkjKB1S0",
+   "title_original": "【年末の大掃除】新年を気持ちよく迎えるために家中をリセット",
+   "source": "mai minimalism",
+   "image": "https://i2.ytimg.com/vi/y_xKkjKB1S0/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-04T11:00:38+00:00",
+   "title_ja": "新年を気持ちよく迎えるための年末の家中リセット",
+   "summary_ja": "新年を快適に迎えるために、年末の大掃除を通して家の中をすっきりとリセットした時の様子や、心地よい暮らしのアイデアを共有しています。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "6d45f6e938e63bcf",
+   "url": "https://www.news18.com/photogallery/business/markets/inside-warren-buffetts-simple-lifestyle-five-bedroom-house-to-mcdonalds-breakfast-ws-l-10449729.html",
+   "title_original": "Inside Warren Buffett's Simple Lifestyle: Five-Bedroom House To McDonald's Breakfast",
+   "source": "News18",
+   "image": "https://images.news18.com/ibnlive/uploads/2026/12/Warren-Buffett-2026-12-60f908871ede57a99fce00991903b91a-1200x675.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-04T10:26:07+00:00",
+   "title_ja": "ウォーレン・バフェットのシンプルライフ",
+   "summary_ja": "5つの寝室を持つ家での暮らしやマクドナルドの朝食など、ウォーレン・バフェットの質素なライフスタイルを紹介する。",
+   "category": "暮らしの実例",
+   "axis": "own",
+   "things": [
+    "家"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "7073ab4678483707",
+   "url": "https://monomax.jp/archives/375753",
+   "title_original": "「ユニクロの1万円以下ダウンが暖かい」フィルパワー750+で許容最低温度約−15℃！その実力をスタイリスト解説、極暖タートル＆パンツにも注目",
+   "source": "MonoMax",
+   "image": "https://monomax.jp/official/wp-content/uploads/2027/12/07a238eb06865fb5cb6f1f9c3790ee78.jpeg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-04T09:00:33+00:00",
+   "title_ja": "ユニクロの1万円以下で暖かいダウン",
+   "summary_ja": "1万円以下で購入でき、フィルパワー750+で防寒性に優れるユニクロのダウンや極暖タートル、パンツの実力を紹介する。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "ダウン",
+    "極暖タートル",
+    "パンツ"
+   ],
+   "importance": 3
+  },
   {
    "id": "ca8a74c8c5aff037",
    "url": "https://www.roomie.jp/2026/12/1946518",
@@ -367,6 +642,22 @@
    "things": [
     "充電器"
    ],
+   "importance": 3
+  },
+  {
+   "id": "57cc146159bd085c",
+   "url": "https://www.lovemoney.com/news/578921/stop-believing-these-13-decluttering-myths-to-finally-reclaim-your-space",
+   "title_original": "Stop believing these 13 decluttering myths to finally reclaim your space | lovemoney.com",
+   "source": "lovemoney.com",
+   "image": "https://loveincorporated.blob.core.windows.net/contentimages/main/f0fb4044-d545-4001-a85b-6711c0bae4af-decluttering-mythsshutterstock2221048977.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-04T07:07:12+00:00",
+   "title_ja": "片付けにまつわる誤解を解いて空間を取り戻す",
+   "summary_ja": "スペースを取り戻すために、片付けや手放しに関してありがちな誤解を見直し、適切なアプローチを考えるための記事。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
    "importance": 3
   },
   {
@@ -538,6 +829,24 @@
    "category": "手放す・捨て方",
    "axis": "reduce",
    "things": [],
+   "importance": 3
+  },
+  {
+   "id": "abd1a1bfee44b89a",
+   "url": "https://www.treelinereview.com/gearreviews/peak-design-travel-backpack-2-in-1-review",
+   "title_original": "Peak Design Travel Backpack 2-in-1 Travel Pack Review",
+   "source": "Treeline Review",
+   "image": "http://static1.squarespace.com/static/5b4544e485ede17941bc95fc/t/6b0fc9932b3ce74d31fffc0e/1796196755710/peak-design-2-in-1-travel-pack-temple-japan.jpg?format=1500w",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-03T20:42:20+00:00",
+   "title_ja": "ピークデザインの2-in-1トラベルバックパックのレビュー",
+   "summary_ja": "旅行や移動で活躍するトラベルバックパックの仕様や使い勝手を検証したレビュー記事。",
+   "category": "旅・持ち歩き",
+   "axis": "own",
+   "things": [
+    "バックパック"
+   ],
    "importance": 3
   },
   {
@@ -7049,302 +7358,6 @@
     "掃除用品",
     "靴下",
     "洗濯物"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "5888badcfa2f9348",
-   "url": "https://www.thehansindia.com/hans/opinion/news-analysis/everyone-should-swear-by-simple-living-and-high-thinking-1143389",
-   "title_original": "Everyone should swear by simple living and high thinking",
-   "source": "The Hans India",
-   "image": "https://assets.thehansindia.com/h-upload/2026/11/18/1726025-na.jpg",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-18T20:22:46+00:00",
-   "title_ja": "シンプルな暮らしと高い志を掲げるべきだと主張",
-   "summary_ja": "The Hans Indiaは、シンプルな生活を実践し高い思考を持つことが幸福につながると主張し、ミニマリズム的な暮らし方の重要性を説く記事を掲載した。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "58fd23a76ea7b8fa",
-   "url": "https://www.bhg.com/questions-before-donating-household-items-12250965",
-   "title_original": "4 Questions to Consider Before Donating Household Items, According to an Organizing Expert",
-   "source": "Better Homes & Gardens",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-18T20:10:00+00:00",
-   "title_ja": "整理の専門家が教える、不要品を寄付する前に考える4つの質問",
-   "summary_ja": "整理整頓の専門家が、家庭の不要品を寄付する際に検討すべきポイントを4つの質問で提示し、無駄を減らしながら適切に手放す方法を解説している。",
-   "category": "その他",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "5f8bed083a8bcf46",
-   "url": "https://www.yahoo.com/lifestyle/videos/hgtv-star-hilary-farrs-tips-194500621.html",
-   "title_original": "HGTV Star Hilary Farr's Tips For Decluttering Your Home",
-   "source": "Yahoo",
-   "image": "https://s.yimg.com/lo/mysterio/api/70bd3fbce8b0b63806d6e5e22349aa13f6e0de4f660f876fc43f7a3f3c733fa0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhouse_digest_videos_949%2Fd2f62f1720db4531946bf72a78e17696.jpg",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-18T18:45:00+00:00",
-   "title_ja": "HGTVのスター、ヒラリー・ファー氏が語る自宅の片づけ術",
-   "summary_ja": "テレビ番組の出演者が自宅の不用品を整理するための具体的なコツや考え方を語っている。部屋をすっきりと整えたい人に役立つ内容。",
-   "category": "暮らしの実例",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "c2d0aea497a37917",
-   "url": "https://www.gadgetreview.com/travel-essentials-you-should-bring-on-every-excursion",
-   "title_original": "18 Travel Essentials You Should Bring on Every Excursion",
-   "source": "Gadget Review",
-   "image": "https://www.gadgetreview.com/wp-content/uploads/Travel-Essentials-You-Should-Bring-on-Every-Excursion-scaled.png",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-18T18:15:00+00:00",
-   "title_ja": "旅行や外出時に持っていくべき18の旅の必需品",
-   "summary_ja": "旅行やちょっとしたお出かけの際に携帯しておきたい、おすすめの必需品18選を紹介する記事。移動や滞在をより快適かつスマートに過ごすために、旅先へ持参すべき厳選されたアイテムリストを提案している。",
-   "category": "旅・持ち歩き",
-   "axis": "own",
-   "things": [],
-   "importance": 2
-  },
-  {
-   "id": "3154849c48175fce",
-   "url": "https://www.sanyonews.jp/article/2011886?rct=oricon_geino&kw=%E7%A6%8F%E7%A5%88",
-   "title_original": "元おニャン子・渡辺美奈代、スタイリッシュな自宅バスルームの整理術を公開 “整理収納アドバイザーの神ワザ”に絶賛の声",
-   "source": "山陽新聞",
-   "image": "https://static.sanyonews.jp/image/article/size1/7/4/d/4/74d4d5df0a4d50b5508859f981c465e5_1.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-11-18T17:31:01+00:00",
-   "title_ja": "渡辺美奈代のバスルーム整理術を公開",
-   "summary_ja": "元おニャン子の渡辺美奈代さんが、自宅バスルームをすっきり整理する手順と不要品の手放し基準を公開。収納アイテムの選び方や見た目を保つコツも紹介され、実践的なミニマリズムのヒントが得られます。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "2965c2121b5a7ef1",
-   "url": "https://www.theguardian.com/commentisfree/2026/nov/18/instant-gratification-is-ruining-our-lives-and-for-me-it-started-with-my-cd-players-shuffle-button",
-   "title_original": "Instant gratification is ruining our lives – and for me it started with my CD player’s shuffle button | Adrian Chiles",
-   "source": "The Guardian（暮らし）",
-   "image": "https://i.guim.co.uk/img/media/abc956028c53b7754566ee75fefc97de060f2932/19_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f42b4ee4a2937ebd237cf2fc1449c2aa",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-18T16:35:47+00:00",
-   "title_ja": "現代人の散らばった注意力を振り返る人の話",
-   "summary_ja": "スマホや音楽プレーヤーのシャッフル機能など、便利な機能が原因で集中力が削がれてきた体験を語る。かつてのように本や映画、音楽にじっくり向き合えなくなった暮らしを振り返る。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [
-    "CDプレーヤー",
-    "携帯電話"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "81c22b1acfeb898b",
-   "url": "https://www.youtube.com/shorts/99VGB9Jzf5c",
-   "title_original": "The hardest part of decluttering.",
-   "source": "The Minimalists",
-   "image": "https://i2.ytimg.com/vi/99VGB9Jzf5c/hqdefault.jpg",
-   "media": "youtube",
-   "region": "海外",
-   "published": "2026-11-18T16:20:39+00:00",
-   "title_ja": "片づけの最も難しい部分について語る動画",
-   "summary_ja": "物置や家の中をすっきりさせる片づけの過程において、何が最も困難であるかについて語る。具体的な持ち物の削減や手放す基準についての解説が深掘りされている内容。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "54e8cd31036acf49",
-   "url": "https://www.ctvnews.ca/vancouver/video/2026/11/18/get-your-home-holiday-ready-declutter-before-december",
-   "title_original": "Get your home holiday-ready: declutter before December",
-   "source": "CTV News",
-   "image": "https://www.ctvnews.ca/resizer/v2/https%3A%2F%2Fd3g70guqh4mw9g.cloudfront.net%2F11-18-2026%2Ft_3919dc1d45a7428a83c97f3b9e762468_name_BCEX1118_IGOTJUNK06_frame_496.jpeg?smart=true&auth=c58a382ee189e795db4a207562cd50ee7d242a468c0fc90d64dd504bc57c6a57&width=1200&height=630",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-18T14:57:41+00:00",
-   "title_ja": "年末に向けて家の中をすっきりさせる片づけのコツ",
-   "summary_ja": "ホリデーシーズンを迎える12月を前に、家の中の不要な物を整理して整えるためのヒントを紹介する。早めの段階で持ち物を見直し、快適な空間を作るための心構えを伝える。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "2834a35eb5648c8b",
-   "url": "https://www.pentictonherald.ca/spare_news/article_27940a49-1242-5000-bea0-ad582e7bb64c.html",
-   "title_original": "Free Tay Valley Workshop Offers Practical Decluttering Tips and Strategies for Seniors on Nov. 26",
-   "source": "Penticton Herald",
-   "image": "https://bloximages.newyork1.vip.townnews.com/pentictonherald.ca/content/tncms/assets/v3/editorial/0/e9/0e95b333-76f4-5d29-93c5-68bb41bf1247/6afdafa628be9.image.jpg?crop=492%2C492%2C0%2C73&resize=200%2C200&order=crop%2Cresize",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-18T13:41:19+00:00",
-   "title_ja": "高齢者向けの片づけワークショップ",
-   "summary_ja": "実践的な片づけのコツや戦略を学べる、高齢者向けのワークショップの開催に関するお知らせです。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 2
-  },
-  {
-   "id": "b66dc83c1b702a56",
-   "url": "https://www.roomie.jp/2026/11/1930166",
-   "title_original": "リップクリームがチャームに変身。ポーチの中で迷子にならないし、こまめに塗り直せるようになりました",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/IMG_3525.png?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-18T12:30:45+00:00",
-   "title_ja": "ポーチで迷子にならないリップホルダー",
-   "summary_ja": "ポーチの中で迷子になりがちだったリップクリームをチャームとして持ち歩けるようにしたホルダーの紹介。こまめに塗り直せるようになった愛用品の工夫。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "リップクリーム",
-    "リップバームホルダー"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "4f7a377ea93c1257",
-   "url": "https://news.yahoo.co.jp/articles/9350c31c88982c8c8198c9f85c78935974fee597/images/000",
-   "title_original": "衣装ケースは最低限、収納は余白を重視。「ラクに戻せる」を基準にしたら片付けがスムーズに (ESSE-online)",
-   "source": "Yahoo!ニュース",
-   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26hJwthSJsGaYLRPpHTt8FxqhyEnXLe74vTWg3CqfWx9j2afo4slxXiQceyG3BuGyoNoFyN11iNrOwAQPf2z_lZZ7spkiPdFCga4588qKcETi",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-11-18T12:19:46+00:00",
-   "title_ja": "衣装ケースを減らし「ラクに戻す」収納の工夫",
-   "summary_ja": "衣装ケースを最低限にして余白を重視し、戻しやすさを基準に片付けをスムーズにした人の話。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [
-    "衣装ケース"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "6d1b54cdefd06ca0",
-   "url": "https://www.thecut.com/article/ivy-rockmore-and-carla-rockmore-talk-personal-style.html",
-   "title_original": "The Joys of Wearing Your Mother’s Clothes",
-   "source": "The Cut",
-   "image": "https://pyxis.nymag.com/v1/imgs/80a/608/c8749ddf61242ca47449e1c82b89573887-shopping-feelings-after-transition.2x.rsocial.w600.jpg",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-18T12:00:03+00:00",
-   "title_ja": "母親の服を着て楽しむ人たちのエピソード",
-   "summary_ja": "母親から受け継いだ洋服を着用して楽しんでいる様子を取り上げた海外記事。家族の服を日常着として活かす独自のスタイルを紹介している。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "服"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "2ad39e06c89bbef3",
-   "url": "https://www.roomie.jp/2026/11/1911526",
-   "title_original": "デスクに出しっぱなしにしたくなるキーボード。レトロな見た目と心地いい打鍵感で、毎日の仕事がちょっと楽しくなった",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/10/2611_koidesayaka_lofree_keyboard_8.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-18T11:00:41+00:00",
-   "title_ja": "レトロデザインのキーボードで仕事が楽しくなる",
-   "summary_ja": "都内のリモートワーカーが、デザイン性と打鍵感を重視し、長く使えるレトロなキーボードを選び、デスクに常置しています。購入の基準は見た目だけでなく耐久性とブランド背景で、実際に使ってみて指の疲れが少ないと実感しています。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "キーボード"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "f9892e6f58f2776e",
-   "url": "https://www.youtube.com/shorts/PrfE7JTAOWw",
-   "title_original": "【断捨離】本の断捨離はしなくていい！？ #断捨離 #やましたひでこ #本",
-   "source": "やましたひでこ断捨離",
-   "image": "https://i1.ytimg.com/vi/PrfE7JTAOWw/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-11-18T11:00:31+00:00",
-   "title_ja": "本の断捨離は必要なし？やましたひでこの考え方",
-   "summary_ja": "やましたひでこ氏が、書籍は必ずしも手放す必要はなく、必要な本だけを残す方法を解説。断捨離の本質と実践ポイントを紹介し、部屋と心をスッキリさせるヒントを提供しています。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "本"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "505a0488d74cb495",
-   "url": "https://monomax.jp/archives/371208",
-   "title_original": "【一生モノの鯖江眼鏡】極太テンプルと特製チタンパッドが存在感抜群！アイヴァン 7285の実力。職人の手作業と最新機械が融合した1本に迫る",
-   "source": "MonoMax",
-   "image": "https://monomax.jp/official/wp-content/uploads/2027/11/260904-159317_11zon-scaled.jpeg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-18T11:00:01+00:00",
-   "title_ja": "一生モノの鯖江眼鏡 アイヴァン7285の魅力",
-   "summary_ja": "職人の手作業と最新機械で作られた鯖江のアイヴァン7285は、極太テンプルとチタンパッドが特徴の長く使える一生モノ眼鏡として紹介されています。デザイン性と耐久性を兼ね備えたアイテムです。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "鯖江眼鏡",
-    "アイヴァン7285"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "efb23ce580a5aa09",
-   "url": "https://monomax.jp/archives/372778",
-   "title_original": "G-SHOCK「高級感すごいのに3万円台」ラグスポ感漂う新顔、ビームス×タイメックスの傑作…ほか【腕時計の人気記事ランキングベスト3】（2026年10月版）",
-   "source": "MonoMax",
-   "image": "https://monomax.jp/official/wp-content/uploads/2026/11/21505b.webp",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-18T10:00:39+00:00",
-   "title_ja": "G‑SHOCKの高級感とラグジュアリーモデルを紹介",
-   "summary_ja": "3万円台で高級感を実現したG‑SHOCKの新作や、ビームス×タイメックスコラボなど、ラグジュアリー感のある腕時計をランキング形式で紹介しています。所有したくなるデザインと機能性がポイントです。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "G‑SHOCK",
-    "ビームス×タイメックス"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "6c2f620435eb19f3",
-   "url": "https://www.roomie.jp/2026/11/1925115",
-   "title_original": "止まると寒く、動くと暑い晩秋の登山に。頻繁に行かないからこそ選んだ「普段着にも合うベスト」が大正解だった",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/261118_ULSUS_top.png?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-18T10:00:07+00:00",
-   "title_ja": "普段着にも合うベストで登山も快適に",
-   "summary_ja": "フリーライターのsatoさんは、晩秋の登山で寒さと暑さが交互に訪れる環境に備え、普段の服にも合わせられるベストを選んだ。アウトドアウェアと無印良品のシンプルさを活かし、1点で登山と日常の両方をカバーしている。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "ベスト",
-    "アウトドアウェア",
-    "無印良品"
    ],
    "importance": 3
   }
