@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T05:31:08.917963+09:00",
+ "updated_at": "2026-12-05T15:43:57.440698+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,35 +27,35 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-12-05T05:32:02.065536+09:00",
+  "generated_at": "2026-12-05T15:44:57.929310+09:00",
   "days": 3,
   "period": "12月3日〜12月5日",
   "count": 45,
-  "reduce_count": 28,
-  "own_count": 17,
-  "overview": "年末に向けた大掃除や不要な物の手放し方、暮らしの負担を減らす心構えのほか、持ち物をコンパクトにする便利なガジェットの活用法が語られています。",
-  "reduce": "年末の大掃除やホリデーシーズンを前に、不要な物や予定を計画的に手放して暮らしの負担を減らす具体的な習慣や片付け術が多く紹介されています。",
-  "own": "スマホやPC周辺機器、バッグ、キッチン用品など、荷物をすっきりとコンパクトにまとめて日常を快適にするための便利な道具選びが紹介されています。",
+  "reduce_count": 29,
+  "own_count": 16,
+  "overview": "引っ越しや年末を控え、不用品の処分や夜のルーティンを通じて暮らしを整える工夫や、充電器不要のガジェットなど持ち物を効率化する話題が45件語られています。",
+  "reduce": "引っ越しや年末に向けて不用品を手放したり、習慣を見直してすっきりした空間や時間を生み出す片付けの工夫が多く語られています。",
+  "own": "ソーラー駆動や巻取り式など充電・管理の手間を減らすガジェットや、仕事と推し活を両立できる収納力の高いバッグが紹介されています。",
   "points": [
    {
-    "title": "年末の片付けと手放し術",
-    "body": "年末の大掃除やクリスマスなどのホリデーシーズンを前に、慌てずに心地よい空間を作るための手放しリストやチェックリストが多数紹介されています。日々の小さな手放しや大掃除を楽にする工夫が語られています。"
+    "title": "引っ越しと断捨離",
+    "body": "引っ越しごとに荷物を減らして引っ越し費用を下げる経験や、車一台分の荷物で暮らす夢など、移動をきっかけに執着を手放すエピソードが語られています。"
    },
    {
-    "title": "欲や習慣の見直し",
-    "body": "消費社会における所有への執着や、「もっと」という尽きない欲のループに気づくことの大切さが語られています。住まいを通じて「十分な豊かさ」や心の持ちようを見直すヒントが提案されています。"
+    "title": "年末に向けたリセット",
+    "body": "年末の大掃除や週末の手放し習慣を通じて家の中をすっきりと整え、忘年会やお歳暮などの予定をあらかじめ減らして負担を軽くする方法が紹介されています。"
    },
    {
-    "title": "コンパクトなガジェット",
-    "body": "充電ステーションや超小型のワイヤレス充電器、巻取り式ケーブルなど、複数の道具を減らしたりデスク周りをすっきりと整えたりするための便利なアイテムが紹介されています。"
+    "title": "充電の手間を減らす工夫",
+    "body": "充電器が不要なソーラー駆動の活動量計やソーラー充電式の紛失防止タグなど、日々の管理の手間を減らす便利なアイテムの導入事例が挙げられています。"
    }
   ],
   "keywords": [
-   "大掃除",
-   "手放し",
-   "年末",
-   "ガジェット",
-   "収納"
+   "断捨離",
+   "手放す",
+   "片付け",
+   "収納",
+   "ガジェット"
   ]
  },
  "things": [
@@ -80,6 +80,10 @@
    "count": 5
   },
   {
+   "name": "スーツケース",
+   "count": 4
+  },
+  {
    "name": "ポーチ",
    "count": 4
   },
@@ -93,10 +97,6 @@
   },
   {
    "name": "キャンピングカー",
-   "count": 3
-  },
-  {
-   "name": "スーツケース",
    "count": 3
   },
   {
@@ -200,11 +200,11 @@
    "count": 2
   },
   {
-   "name": "水筒",
+   "name": "段ボール",
    "count": 2
   },
   {
-   "name": "洗剤",
+   "name": "水筒",
    "count": 2
   },
   {
@@ -220,6 +220,7 @@
   "7NEWS",
   "A Slob Comes Clean",
   "AGARA 紀伊民報",
+  "AOL.com",
   "All About ニュース",
   "Ameba News [アメーバニュース]",
   "Apartment Therapy",
@@ -249,6 +250,7 @@
   "LEE",
   "LIMO | くらしとお金の経済メディア",
   "LMFM",
+  "Lifehacker",
   "Luxurious Magazine",
   "Matt D'Avella",
   "Modern Ghana",
@@ -273,7 +275,6 @@
   "Southern Living",
   "T3",
   "TVer",
-  "The Des Moines Register",
   "The Guardian（住まい）",
   "The Guardian（暮らし）",
   "The Minimal Mom",
@@ -315,6 +316,7 @@
   "ミニマリスト Nozomi",
   "ミニマリストK",
   "ミニマリストsin",
+  "ミニマリストしぶ",
   "ミニマリストじゅん",
   "ライフハッカー・ジャパン",
   "ライブドアニュース",
@@ -325,10 +327,151 @@
   "時事ドットコム",
   "株式会社ジモティー",
   "私だけミニマリスト｜南さやか",
-  "筆子ジャーナル"
+  "筆子ジャーナル",
+  "ｄメニューニュース"
  ],
  "count": 400,
  "items": [
+  {
+   "id": "c2d87fc50802f6df",
+   "url": "https://note.com/sakerium_/n/nf0f06f1b0ac1",
+   "title_original": "【ミニマリストになりたい】断捨離をする【ジェットウォッシャー編】",
+   "source": "note #断捨離",
+   "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/8c1bcafb90315ad451cbc92a69a6ef5840864109.png",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-05T06:40:55+00:00",
+   "title_ja": "断捨離で捨てることに抵抗があった私が引っ越しで学んだ手放しのコツ",
+   "summary_ja": "元は捨てられないタイプだったが、引っ越しごとに荷物を減らすと引っ越し費用が下がり、段ボールが減る実感を得て、執着を手放すきっかけになった。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "段ボール",
+    "紙袋"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "40caf61efd3f5272",
+   "url": "https://www.lifehacker.jp/article/2612-roomie-cp-holder-belt-xck",
+   "title_original": "マルチに使えるDAIWAの隠れた逸品は「釣りをしない人」にもおすすめ",
+   "source": "ライフハッカー・ジャパン",
+   "image": "https://media.loom-app.com/loom/2025/08/13/2ad5ffb1-d8c5-41e4-bd4a-29e9602562a1/original.png?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-05T06:00:00+00:00",
+   "title_ja": "釣り具メーカーDAIWAのマルチホルダーを活用する話",
+   "summary_ja": "クリップやカラビナ、ベルクロが付いたDAIWAのCPホルダーベルトをレビュー。バッグやスーツケースに装着し、ゴミ袋やタオル、ペットボトルを便利に持ち運んでいる。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "CPホルダーベルト",
+    "バッグ",
+    "スーツケース",
+    "ペットボトル"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "d54b6952b28833e6",
+   "url": "https://www.youtube.com/watch?v=44VcwE-7Q68",
+   "title_original": "「ミニマリストに憧れるけど…」捨てられない女性の自宅へ。モノ減らしたら汚部屋もキレイに片付いた",
+   "source": "ミニマリストしぶ",
+   "image": "https://i1.ytimg.com/vi/44VcwE-7Q68/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-05T03:00:20+00:00",
+   "title_ja": "モノを減らして部屋をきれいにする片付けの工夫",
+   "summary_ja": "モノを減らすコーチングを受けて、汚部屋をきれいな状態へ片付けた女性の自宅を訪れる動画です。捨てられない悩みを解消するためのヒントや、部屋を整えるプロセスが紹介されています。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "166614a506ef1a5e",
+   "url": "https://www.aol.com/articles/decluttering-technique-gives-closet-much-024500000.html",
+   "title_original": "The Decluttering Technique That Gives Your Closet A Much-Needed Refresh",
+   "source": "AOL.com",
+   "image": "https://hermes.media.static.aol.com/media/2026/12/05/93268f56-60ae-3e32-ab73-d814b7e73534/6799b6d7-6993-43c6-967e-8c18106579db.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-05T02:45:00+00:00",
+   "title_ja": "クローゼットをすっきり刷新する片付けのテクニック",
+   "summary_ja": "クローゼットの中身を見直し、必要な空間とすっきりとした状態を取り戻すための片付けテクニックを紹介しています。服の整理や収納のアイデアを知りたい人向けのヒントが得られます。",
+   "category": "服・ファッション",
+   "axis": "reduce",
+   "things": [
+    "クローゼット"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "37522e016fac444f",
+   "url": "https://nlab.itmedia.co.jp/cont/articles/4125183/2",
+   "title_original": "「もうモノは増やさないぞ」家中から100個近くの不用品 部屋がスッキリして「すばらしい」「断捨離したくなりました」",
+   "source": "ねとらぼ",
+   "image": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/12/1796190053_cover3.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-05T02:05:00+00:00",
+   "title_ja": "家中から100個の不用品を手放して部屋をスッキリさせた話",
+   "summary_ja": "家の中にある使っていない不用品を100個近く手放すことで、部屋全体をすっきりとした空間に生まれ変わらせた様子を紹介しています。ものを減らして快適な暮らしを取り戻すきっかけになる内容です。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "0a88fb5fcf6db9a4",
+   "url": "https://news.yahoo.co.jp/articles/864d5f2e27f21956f745f1cf26cab5362f339e6b",
+   "title_original": "築20年のキッチン→整理収納アドバイザーが毎日していることは… 掃除風景に「美しいキッチンですね」「うあって言うくらいきれい」と反響（ねとらぼ）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-10180002-it_nlab-000-1-view.jpg?exp=10800",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-05T00:45:00+00:00",
+   "title_ja": "整理収納アドバイザーが実践する美しいキッチンの維持法",
+   "summary_ja": "築20年のキッチンをきれいに保つため、整理収納アドバイザーが毎日行っている掃除や片付けのルーティンを紹介する。日々の美しい状態を維持する習慣が参考になる。",
+   "category": "キッチン・食",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "86a1ab6772593a9c",
+   "url": "https://bemorewithless.com/weekend-favorites-december-5-2026/?adt_ei=%7B%7B+subscriber.email_address+%7D%7D",
+   "title_original": "low or no spend holiday gifts + a slow December playlist",
+   "source": "Be More with Less",
+   "image": "https://bemorewithless.com/wp-content/uploads/2026/12/no-spend-holiday-gifts-image-1.png",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-04T23:46:58+00:00",
+   "title_ja": "お金をかけないホリデーギフトのアイデア",
+   "summary_ja": "お金をかけない、または手作りのホリデーギフトを通じて、静かでシンプルな12月を過ごす週末の楽しみ方を提案している。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "86b3f3901f788202",
+   "url": "https://lifehacker.com/health/chargerless-ray-review",
+   "title_original": "This Minimalist Fitness Tracker Doesn't Even Need a Charger",
+   "source": "Lifehacker",
+   "image": "https://lifehacker.com/imagery/articles/01M91CBEJGJKTX98E7FXDMPFE3/hero-image.png",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-04T21:01:44+00:00",
+   "title_ja": "充電器が不要なソーラー駆動のミニマル活動量計",
+   "summary_ja": "充電器を一切必要としない、ソーラー駆動のミニマルなフィットネス トラッカーについての紹介。太陽光が当たらない環境でも数週間の稼働が可能という特徴を持つ。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "フィットネス トラッカー"
+   ],
+   "importance": 3
+  },
   {
    "id": "ca2852e15173614c",
    "url": "https://www.youtube.com/watch?v=qr4GtsMm26k",
@@ -375,6 +518,24 @@
    "category": "手放す・捨て方",
    "axis": "reduce",
    "things": [],
+   "importance": 3
+  },
+  {
+   "id": "849fd7da8946df7c",
+   "url": "https://www.theguardian.com/film/2026/dec/04/michael-caine-swaggering-style-clothing-fashion",
+   "title_original": "Michael Caine’s swaggering style made him as memorable off-screen as on it",
+   "source": "The Guardian（暮らし）",
+   "image": "https://i.guim.co.uk/img/media/5292d04239bdcb2b52e895f8dc5547a24b39b57b/0_337_2907_2325/master/2907.jpg?width=140&quality=85&auto=format&fit=max&s=8f30c651c2e8d30fc2ca2528e62f1a32",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-04T15:34:59+00:00",
+   "title_ja": "「気づかれない服選び」を語った俳優のスタイル",
+   "summary_ja": "俳優マイケル・ケインのスタイルを振り返る記事。男性の服装は「気づかれない程度が良い」という彼の哲学を通して、主張しすぎない服の選び方や装いの考え方を紹介している。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [
+    "衣服"
+   ],
    "importance": 3
   },
   {
@@ -1122,6 +1283,26 @@
     "スリングバッグ"
    ],
    "importance": 2
+  },
+  {
+   "id": "aff8dec6e0216c79",
+   "url": "https://topics.smt.docomo.ne.jp/amp/article/liniere/life/liniere-129822",
+   "title_original": "【旅行を快適にする便利グッズ7選】2026年本当に役立った無印良品・100均・スリーコインズの名品たち",
+   "source": "ｄメニューニュース",
+   "image": "https://img.topics.smt.news.goo.ne.jp/picture/liniere/m_liniere-129822.png",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-02T09:30:00+00:00",
+   "title_ja": "旅行を快適にする無印良品などの便利グッズ7選",
+   "summary_ja": "旅行が快適になる無印良品や100均、スリーコインズなどの便利グッズを紹介した記事。旅先での持ち物を減らし快適に過ごすためのアイテムが取り上げられている。",
+   "category": "旅・持ち歩き",
+   "axis": "own",
+   "things": [
+    "無印良品",
+    "100均",
+    "スリーコインズ"
+   ],
+   "importance": 3
   },
   {
    "id": "bce92aac7323a09a",
@@ -6497,27 +6678,6 @@
    "importance": 2
   },
   {
-   "id": "ecaf3a8203fb75fb",
-   "url": "https://note.com/holy_mole1734/n/n283d7e071bc0",
-   "title_original": "5人家族。わが家が日用品のストックを1つしか持たない理由。",
-   "source": "note #持たない暮らし",
-   "image": "https://assets.st-note.com/production/uploads/images/334974364/rectangle_large_type_2_74a67351e48b89c384edf87c47885a32.jpg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-20T11:29:04+00:00",
-   "title_ja": "5人家族のミニマリストが日用品ストックを1つだけに絞る理由",
-   "summary_ja": "5人家族でありながらトイレットペーパーなどの日用品ストックを常に1つだけに制限しているミニマリストの工夫。予備を使い始めたらすぐにスマホのメモへ記録するルールにすることで、収納場所を削減し管理の手間や買忘れを減らしている。",
-   "category": "暮らしの実例",
-   "axis": "reduce",
-   "things": [
-    "トイレットペーパー",
-    "ティッシュ",
-    "洗剤",
-    "シャンプー"
-   ],
-   "importance": 4
-  },
-  {
    "id": "0b66615aea066cce",
    "url": "https://www.roomie.jp/2026/11/1926097",
    "title_original": "あ、充電器持ってきてない…！コクヨの新作「PCに貼れるポーチ」で忘れ物を減らせました",
@@ -6759,24 +6919,6 @@
    "category": "手放す・捨て方",
    "axis": "reduce",
    "things": [],
-   "importance": 3
-  },
-  {
-   "id": "35061426383dcaec",
-   "url": "https://note.com/suterumae_kiroku/n/n981596da75ce",
-   "title_original": "壊れたiPodが8,000円になった。メルカリで捨てるはずの不用品35点を約3ヶ月で売って、手数料・送料後75,000円にした方法",
-   "source": "note #断捨離",
-   "image": "https://assets.st-note.com/img/1795084514-fnSiyBqP8KDN2lZVmM0OLhUw.png",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-20T00:19:20+00:00",
-   "title_ja": "メルカリで不用品35点を売却し7万5千円を得た体験談",
-   "summary_ja": "壊れたiPodを含む不用品35点をメルカリで約3か月かけて処分し、手数料や送料を差し引いて75,000円を得た事例。処分するはずだった不要な物でも、フリマアプリを活用することで現金化しながら手放す工夫が紹介されている。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "iPod"
-   ],
    "importance": 3
   },
   {
@@ -7221,144 +7363,6 @@
    "category": "手放す・捨て方",
    "axis": "reduce",
    "things": [],
-   "importance": 3
-  },
-  {
-   "id": "0c8d8855c30bc7af",
-   "url": "https://thesimplicityhabit.com/how-to-be-happy-fight-discontent",
-   "title_original": "How to Be Happy: 10 Ways to Fight Discontent & Find Joy in Your Life",
-   "source": "The Simplicity Habit",
-   "image": "https://thesimplicityhabit.com/wp-content/uploads/2019/09/AdobeStock_215646289-1024x684.jpeg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-19T01:57:06+00:00",
-   "title_ja": "日常の不満を和らげ喜びを見出すための10の習慣",
-   "summary_ja": "悪いニュースや消費を煽る広告があふれる現代において、幸せを感じるための考え方や具体的なアプローチを提案する記事。日常にある不満と上手に向き合い、自分自身の暮らしの中に喜びを見出すための10個のヒントを紹介している。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "c2c1ded66e991d63",
-   "url": "https://bemorewithless.com/simplify-your-home/?adt_ei=%7B%7B+subscriber.email_address+%7D%7D",
-   "title_original": "10 Minimalist Tips To Help You Simplify Your Home",
-   "source": "Be More with Less",
-   "image": "https://bemorewithless.com/wp-content/uploads/2023/05/simplify-your-home-2.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-19T00:18:53+00:00",
-   "title_ja": "自宅をすっきりと片づけてストレスを減らす10のコツ",
-   "summary_ja": "自宅をシンプルに整えることでストレスを軽減し、自分のための時間や幸福感を増やすための実践的なヒントを紹介しています。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "fd87a52398c24e8c",
-   "url": "https://minimalist-fudeko.com/let-go-of-old-gifts",
-   "title_original": "もう会わない人からのもらいもの、義理で取っておかなくていい",
-   "source": "筆子ジャーナル",
-   "image": "https://minimalist-fudeko.com/wp-content/uploads/2026/10/kokeshi.jpg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-19T00:10:23+00:00",
-   "title_ja": "義理やもらいもので手放せずにいる物の処分法",
-   "summary_ja": "会社を辞めた先輩から譲り受けた好みではないバッグなど、義理で押し入れにしまい込んでいる使っていない物の手放し方を紹介しています。なんとなく捨てられずにいる物への向き合い方を解説。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "バッグ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "00bbe30b6930616e",
-   "url": "https://www.desmoinesregister.com/press-release/story/155722/living-with-less-loving-it-more-payam-mohseni-shares-a-warm-practical-guide-to-minimalism-in-the-intentional-life",
-   "title_original": "Living With Less, Loving It More: Payam Mohseni Shares a Warm, Practical Guide to Minimalism in The Intentional Life",
-   "source": "The Des Moines Register",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-18T23:46:04+00:00",
-   "title_ja": "少ない物で豊かに暮らす実用的なミニマリズムガイド",
-   "summary_ja": "パヤム・モフセニ氏が著書を通じて、持たない暮らしを楽しみながら実践するための温かいアドバイスを解説する記事。物を減らし、意図を持ったライフスタイルを送るための具体的なアプローチと心構えを紹介している。",
-   "category": "暮らしの実例",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "f2530a4bba8f6751",
-   "url": "https://www.roomie.jp/2026/11/1927549",
-   "title_original": "コストコの巨大ラップ、どこにしまう？カインズで見つけた「戸棚下ラック」が大正解だった",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/20261112_costcostretchtite_syuno_08.jpeg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-18T23:00:47+00:00",
-   "title_ja": "コストコの巨大ラップの収納にカインズのラックを活用した話",
-   "summary_ja": "コストコの大容量ラップの収納場所に悩み、カインズで見つけた戸棚下ラックを導入してすっきりと収めた事例。家事の手間を減らす工夫として取り入れています。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [
-    "戸棚下ラック",
-    "ラップ"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "7b49cba9a0166399",
-   "url": "https://news.livedoor.com/article/detail/32850548",
-   "title_original": "家事のイライラを解消！ライフさんの心にゆとりを作る身の丈暮らし術",
-   "source": "ライブドアニュース",
-   "image": "",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-11-18T22:20:00+00:00",
-   "title_ja": "身の丈に合った暮らしで家事のイライラを解消する方法",
-   "summary_ja": "日々の家事におけるイライラを解消し、心にゆとりを持つための身の丈に合った暮らしの工夫について紹介しています。等身大の生活を見直すヒントが得られます。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 2
-  },
-  {
-   "id": "6e6641ff3dc14249",
-   "url": "https://www.roomie.jp/2026/11/1929368",
-   "title_original": "Amazonで見つけた隠れた逸品が、出張・旅行の忘れ物対策にぴったりでした",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/261115_fogman_04-1.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-18T22:00:42+00:00",
-   "title_ja": "出張や旅行の忘れ物防止に役立つAmazonで見つけた便利グッズ",
-   "summary_ja": "旅行や出張先でのホテルで役立つ、忘れ物対策にぴったりのアイテムをAmazonで発見した話。携帯性や多機能性に優れた持ち物を紹介しています。",
-   "category": "旅・持ち歩き",
-   "axis": "own",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "b7513a7de5918cfc",
-   "url": "https://thesimplicityhabit.com/declutter-your-laundry-room",
-   "title_original": "6 Steps to Declutter Your Laundry Room for a Clean and Efficient Space",
-   "source": "The Simplicity Habit",
-   "image": "https://thesimplicityhabit.com/wp-content/uploads/2026/11/horizontal-blog-post-2026-11-18T105502.132-1024x683.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-18T21:28:27+00:00",
-   "title_ja": "洗濯室をすっきり片付ける6つのステップ",
-   "summary_ja": "Cora Goldが提案する6段階の手順で、洗剤や掃除用品、失くした靴下、洗濯物の山などを整理し、洗濯室を清潔で効率的な空間に変える方法を紹介。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [
-    "洗剤",
-    "掃除用品",
-    "靴下",
-    "洗濯物"
-   ],
    "importance": 3
   }
  ]
