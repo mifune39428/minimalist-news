@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T15:30:43.012334+09:00",
+ "updated_at": "2026-12-07T05:03:33.128583+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,42 +27,45 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-12-06T15:31:47.457837+09:00",
+  "generated_at": "2026-12-07T05:08:11.291959+09:00",
   "days": 3,
-  "period": "12月5日〜12月6日",
+  "period": "12月5日〜12月7日",
   "count": 45,
   "reduce_count": 27,
   "own_count": 18,
-  "overview": "物や情報を手放して暮らしを整える方法や、厳選した愛用品で快適に暮らす実例が多数語られています。",
-  "reduce": "年末に向けた不用品の処分や、クローゼットの服を減らして管理負担を軽くする工夫が目立ちます。",
-  "own": "移動式タイニーハウスでの暮らしや、配線や持ち運びのストレスを減らすガジェットが紹介されています。",
+  "overview": "年末に向けた家やデジタル環境の片付け術をはじめ、タイニーハウスでの小さな暮らしや、日々のストレスを減らすための愛用品を紹介する記事が集まっています。",
+  "reduce": "年末を前にしたクローゼットや地下室の不要品処分、デジタル環境や夜の習慣による効率的な片付け手法の提案が目立っています。",
+  "own": "デスク周りや水回りのストレスを解消するガジェット、タイニーハウスなどのコンパクトな住まい、少数の服や便利なアイテムの活用法が語られています。",
   "points": [
    {
-    "title": "デジタルと実物の手放し方",
-    "body": "プリンターや小型家電、スマホの写真やクラウド容量まで、損をしない回収方法や1時間で終わらせる整理術が紹介されています。"
+    "title": "年末に向けた片付け術",
+    "body": "新年の前にクローゼットや服、住まいの不要品を効率よく処分する手順や、こんまり流の手軽な整理術が紹介されています。心理的ハードルを乗り越えて部屋を整えるヒントが提案されています。"
    },
    {
-    "title": "夜のリセット習慣",
-    "body": "テーブルの上の散らかりを防ぎ部屋をすっきり保つため、毎晩簡単な4ステップの手順をこなす夜のリセット習慣が提案されています。"
+    "title": "タイニーハウスでの暮らし",
+    "body": "サウスカロライナ州やアトランタ近郊での小さな暮らしのコミュニティや、廃材や再生資材を活用して移動式の家を建てて暮らす夫婦の事例が取り上げられています。"
    },
    {
-    "title": "冬のワードローブ計画",
-    "body": "秋冬の服を十数着にとどめる工夫や、120着から60着へ半減させたクローゼットの整理術、旅の荷物を減らす服選びが語られています。"
+    "title": "デジタル環境の整理",
+    "body": "高等教育におけるデジタルデクラターの取り組みや、スマートフォン内の大量の写真、クラウド容量、未読メールなどを1時間で整理する方法が解説されています。"
+   },
+   {
+    "title": "ストレスを減らす便利グッズ",
+    "body": "コールマンのハンズフリーライトや山崎実業の排水口アイテム、厚さの薄いUSB-Cケーブルやスマートタグなど、日々の家事や移動時の面倒さを解消する道具がレビューされています。"
    }
   ],
   "keywords": [
-   "ミニマリスト",
+   "片付け",
    "タイニーハウス",
    "断捨離",
-   "片付け",
-   "ケーブル",
-   "ガジェット"
+   "デジタルデクラター",
+   "ミニマリスト"
   ]
  },
  "things": [
   {
    "name": "服",
-   "count": 13
+   "count": 11
   },
   {
    "name": "タイニーハウス",
@@ -70,11 +73,11 @@
   },
   {
    "name": "スマホ",
-   "count": 7
+   "count": 6
   },
   {
    "name": "充電器",
-   "count": 6
+   "count": 5
   },
   {
    "name": "バックパック",
@@ -109,15 +112,7 @@
    "count": 3
   },
   {
-   "name": "モバイルバッテリー",
-   "count": 3
-  },
-  {
    "name": "本",
-   "count": 3
-  },
-  {
-   "name": "腕時計",
    "count": 3
   },
   {
@@ -126,10 +121,6 @@
   },
   {
    "name": "カードケース",
-   "count": 2
-  },
-  {
-   "name": "カーボン製ミニテーブル",
    "count": 2
   },
   {
@@ -157,10 +148,6 @@
    "count": 2
   },
   {
-   "name": "ノートPC",
-   "count": 2
-  },
-  {
    "name": "バス",
    "count": 2
   },
@@ -178,6 +165,10 @@
   },
   {
    "name": "ベッド",
+   "count": 2
+  },
+  {
+   "name": "モバイルバッテリー",
    "count": 2
   },
   {
@@ -217,7 +208,19 @@
    "count": 2
   },
   {
+   "name": "腕時計",
+   "count": 2
+  },
+  {
    "name": "衣類",
+   "count": 2
+  },
+  {
+   "name": "財布",
+   "count": 2
+  },
+  {
+   "name": "車",
    "count": 2
   }
  ],
@@ -256,7 +259,9 @@
   "LEE",
   "LIMO | くらしとお金の経済メディア",
   "Lifehacker",
+  "Lokmat Times",
   "Luxurious Magazine",
+  "Mathrubhumi English",
   "Matt D'Avella",
   "Modern Ghana",
   "Money Crashers",
@@ -276,6 +281,7 @@
   "Real Simple",
   "Sarah Therese",
   "Seattle Weekly",
+  "Sentinel and Enterprise",
   "Simple Lionheart Life",
   "Southern Living",
   "T3",
@@ -311,6 +317,7 @@
   "ねとらぼ",
   "ぴあエンタメ情報",
   "やましたひでこ断捨離",
+  "ウォーカープラス",
   "ウチコミ！",
   "オリコンニュース",
   "ガジェット通信",
@@ -319,12 +326,10 @@
   "ニッポン放送 ラジオAM1242+FM93",
   "ミニマリスト Nozomi",
   "ミニマリストK",
-  "ミニマリストsin",
   "ミニマリストしぶ",
   "ミニマリストじゅん",
   "ライフハッカー・ジャパン",
   "ライブドアニュース",
-  "レイの小さな暮らし",
   "千葉テレビ放送株式会社",
   "小さな暮らしノート",
   "山陽新聞",
@@ -336,6 +341,299 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "4ba7b4d66ec11d97",
+   "url": "https://note.com/chavanon/n/nd45f1635caea",
+   "title_original": "アカウントの整理",
+   "source": "note #断捨離",
+   "image": "https://assets.st-note.com/production/uploads/images/344859926/rectangle_large_type_2_5c2e60c92b6a3513fd3237defe5110da.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-06T19:48:11+00:00",
+   "title_ja": "スターバックスアカウント削除に苦戦した話",
+   "summary_ja": "スターバックスのアカウント削除に挑戦。残高を0にし口座停止が必要で、メンテ中はアプリが使えず、ブラウザでログインし直すまで時間がかかった。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "スターバックスアカウント",
+    "スターバックスアプリ",
+    "ブラウザ"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "9af56bb68dfc1c50",
+   "url": "https://www.southernliving.com/tip-for-organizing-holiday-decor-12258766",
+   "title_original": "This One Tip From A Pro Organizer Changed How I Declutter My Holiday Decorations For Good",
+   "source": "Southern Living",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-06T15:10:00+00:00",
+   "title_ja": "プロの整理術でホリデー飾りを永久に片付けるコツ",
+   "summary_ja": "プロの整理アドバイザーが提案する、ホリデー飾りの片付け方のヒントを紹介。今後のデコレーション整理に役立つ一手が分かる。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "ホリデー飾り"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "fc6ed092c0a277e8",
+   "url": "https://www.lifehacker.jp/article/2612-coleman-hands-free-light-review-pmw",
+   "title_original": "「ここだけ照らしたい」。コールマンのハンズフリーライトがちょうどいい",
+   "source": "ライフハッカー・ジャパン",
+   "image": "https://media.loom-app.com/loom/2026/10/22/c15f36a9-8516-4edf-a215-4e6cbb7b368a/original.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-06T14:15:00+00:00",
+   "title_ja": "コールマン充電式ハンズフリーライトの使い勝手レビュー",
+   "summary_ja": "コールマンの充電式ハンズフリーライトを実際に試し、首掛けやマグネットで固定できる点、手元照明としての便利さを中心にレビューした。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "コールマン ハンズフリーライト"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "dbede492166d90d8",
+   "url": "https://news.nicovideo.jp/watch/nw20093856?news_ref=search_search",
+   "title_original": "「リラックスして着られる」 ザ・ノース・フェイスの“カーディガン”が好評 「薄手なので夏でも冬でも温度調節に重宝してい",
+   "source": "ニコニコニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-06T13:42:28+00:00",
+   "title_ja": "ノースフェイスの薄手カーディガン",
+   "summary_ja": "オールシーズンで温度調節に重宝すると評価されている、ザ・ノース・フェイスのカーディガンを紹介する記事です。薄手でリラックスして着られる点が好評を得ています。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "カーディガン"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "8b868d00bf21e371",
+   "url": "https://note.com/monomu/n/ndc801745c594",
+   "title_original": "【保存版】「片付けられない私」を卒業！14日間でスッキリ部屋を手に入れるステップ",
+   "source": "note #持たない暮らし",
+   "image": "https://assets.st-note.com/production/uploads/images/345322749/rectangle_large_type_2_e2a45964d392cdf8e62d84de1a14094c.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-06T13:39:04+00:00",
+   "title_ja": "14日間で部屋をスッキリさせる片付け法",
+   "summary_ja": "片付けられない原因を脳の仕組みから紐解き、14日間という期間で部屋をスッキリさせるためのステップを解説しています。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "fccd63a3c327e12c",
+   "url": "https://www.roomie.jp/2026/12/1949775",
+   "title_original": "汚い・汚れが飛ぶ「排水口ネット」との接触を最小限に。「山崎実業の名作」で家中のストレスを解消",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/20261118_022334112_iOS-scaled.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-06T13:00:41+00:00",
+   "title_ja": "山崎実業の排水口アイテムで水回りストレスを減らす",
+   "summary_ja": "山崎実業の排水口関連のアイテムを使って、触りたくない生ゴミネットやヌメリとの接触を最小限にして家中のストレスを解消する話。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "排水口ネット"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "66e3d1a5c6c0ebaa",
+   "url": "https://www.roomie.jp/2026/12/1949676",
+   "title_original": "クリスマス飾りはしないと決めていたけど、これは別。「レゴのリース」なら片付けの億劫さまで解決してくれそう",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261206_lego_top.png?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-06T12:30:31+00:00",
+   "title_ja": "片付けの面倒さまで解決するレゴのクリスマスリース",
+   "summary_ja": "普段はクリスマス飾りをしない人が、レゴのボタニカル クリスマスリースを取り入れることで片付けの億劫さまで解決しようとする話。",
+   "category": "暮らしの実例",
+   "axis": "own",
+   "things": [
+    "レゴのリース"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "dedd6062fbebc338",
+   "url": "https://tinyhousetalk.com/tiny-house-communities-south-carolina",
+   "title_original": "Tiny House Communities in South Carolina: Where to Live Small in the Upstate and Beyond",
+   "source": "Tiny House Talk",
+   "image": "https://tinyhousetalk.com/wp-content/uploads/cw-06-spring-web-52.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-06T12:30:00+00:00",
+   "title_ja": "サウスカロライナ州のタイニーハウスコミュニティ",
+   "summary_ja": "サウスカロライナ州における、小さな暮らしを実現するための公園モデルの家やコテージ、家族向けのビレッジなどのコミュニティを紹介。",
+   "category": "暮らしの実例",
+   "axis": "reduce",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "d81e8907fbc483e9",
+   "url": "https://news.livedoor.com/topics/detail/32994425",
+   "title_original": "掃除するところ、ある？ 清掃依頼をしてきたのは、まさかのミニマリストで／夜をととのえる（3） (2026年12月6日掲載)",
+   "source": "ライブドアニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-06T12:30:00+00:00",
+   "title_ja": "ミニマリストからの清掃依頼を描いたエピソード",
+   "summary_ja": "ものが少ないはずのミニマリストから清掃依頼があったことをきっかけに展開される、生活や夜の過ごし方を整えるエピソードの紹介。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "8d5405f9af8d3c9e",
+   "url": "https://tinyhousetalk.com/tiny-home-foundation-land-dekalb-fulton-county-atlanta",
+   "title_original": "Tiny Home on a Foundation Near Atlanta: Finding Land in DeKalb and Fulton County",
+   "source": "Tiny House Talk",
+   "image": "https://tinyhousetalk.com/wp-content/uploads/2026/10/microlife-institute-cottage-court-atlanta-900x600.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-06T12:15:00+00:00",
+   "title_ja": "アトランタ近郊で基礎のあるタイニーハウスを探す方法",
+   "summary_ja": "アトランタ近郊で基礎のある小さな家を建てるための、最低床面積の規定やゾーニング、土地探しに関する情報を取り上げている。",
+   "category": "暮らしの実例",
+   "axis": "reduce",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "4621cb107d6176ea",
+   "url": "https://www.lokmattimes.com/national/iit-ropar-conclave-discusses-wellbeing-and-digital-decluttering-in-higher-education-a001-w02/amp",
+   "title_original": "IIT Ropar Conclave Discusses Wellbeing and Digital Decluttering in Higher Education",
+   "source": "Lokmat Times",
+   "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/202612064037201_202612.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-06T11:27:21+00:00",
+   "title_ja": "高等教育におけるウェルビーイングとデジタルデクラター",
+   "summary_ja": "大学等の高等教育の場において、心身の健康とデジタルの整理整頓について議論が行われた。情報過多な環境の中で、デジタルデクラターを通じて学生のウェルビーイングを向上させる取り組みについて語られている。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "2afb6940dadd27db",
+   "url": "https://www.walkerplus.com/article/1008559/image10070312.html",
+   "title_original": "＜画像6 / 16＞ミニキッチンで自炊をラクにする方法とは？整理収納アドバイザーが解説",
+   "source": "ウォーカープラス",
+   "image": "https://news.walkerplus.com/article/1008559/10070311_615.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-06T11:18:04+00:00",
+   "title_ja": "整理収納アドバイザーが教えるミニキッチンで自炊をラクにする方法",
+   "summary_ja": "限られたスペースしかないミニキッチンにおいて、自炊を楽にするための整理収納術を専門家が解説している。ものの配置を見直し、効率的に調理できる環境をつくるためのヒントが紹介されている。",
+   "category": "キッチン・食",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "16c97e2f316ceeb8",
+   "url": "https://news.yahoo.co.jp/articles/6bf7f329d40e67ad12be0737b4e203312b9d408f/images/000",
+   "title_original": "くたくたな日は睡眠優先、まずは靴下から…。こんまりさん流「がんばらない片付けのヒント」6つ (ESSE-online)",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ41QXePTyF72mfoAq9HAndSjNOE-4e2H0iskLfwEq94mpFTS63Yzvcq4j9ukWGYReE1nwvEcsS8iLCvElIQJYPuK5q70myOSrP7eyn97iZ5nz",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-06T11:00:38+00:00",
+   "title_ja": "こんまり流・がんばらない片付けのヒント6選",
+   "summary_ja": "疲れた日はまず睡眠を優先し、靴下から片付けるなど、こんまり流の手軽な整理術を6つ紹介しています。無理なく片付けを始められると提案しています。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "靴下"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "f22edd76e5f4c4dd",
+   "url": "https://www.youtube.com/watch?v=l91TCMBDVS0",
+   "title_original": "「悪いのは夫だと思っていた…」夫を責め続けていた由美さんが、断捨離で取り戻した夫婦の絆＜12月9日(水)まで特別なご案内＞【後編】",
+   "source": "やましたひでこ断捨離",
+   "image": "https://i1.ytimg.com/vi/l91TCMBDVS0/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-06T11:00:11+00:00",
+   "title_ja": "断捨離で夫婦関係が改善した由美さんの体験",
+   "summary_ja": "夫に不満を抱えていた由美さんは、断捨離を実践したことで自分の価値観が変わり、夫婦の絆が回復したエピソードを語ります。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "c187a8f57287a843",
+   "url": "https://www.youtube.com/watch?v=rGY70h-gBWI",
+   "title_original": "【Vlog】31歳ミニマリスト 家賃4万円 ブラックフライデーで散財",
+   "source": "ミニマリストK",
+   "image": "https://i3.ytimg.com/vi/rGY70h-gBWI/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-06T10:00:21+00:00",
+   "title_ja": "31歳ミニマリストの生活とブラックフライデー散財",
+   "summary_ja": "家賃4万円のミニマリストが、日常で使用しているガジェットや栄養食を紹介し、ブラックフライデーでの散財エピソードも明かします。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "Anker Eufy",
+    "Amazon Kindle Paperwhite",
+    "nichi cold glass",
+    "uFit 完全栄養食"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "720b261fea926412",
+   "url": "https://english.mathrubhumi.com/amp/lifestyle/new-year-2027-finances-wardrobe-home-organisation-tips-ezlko4ut",
+   "title_original": "New Year 2027: How to organise your finances, wardrobe and home before January 1",
+   "source": "Mathrubhumi English",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1vl4trns1dksebrnyz0/1/new-year-2027-png.webp?$p=f162f31&f=16:9&w=1200&q=1",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-06T08:58:02+00:00",
+   "title_ja": "2027年新年前に財務・服・住まいを整理する方法",
+   "summary_ja": "新年を迎える前に、資金管理の見直し、クローゼットの服の整理、住居の不要品処分という3つの領域を効率的に整える具体的な手順とポイントを詳しく紹介している。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "78d98936e43a6684",
+   "url": "https://www.sentinelandenterprise.com/2026/12/06/jamie-novak-offers-tips-to-declutter-before-the-new-year",
+   "title_original": "Jamie Novak offers tips to declutter before the New Year",
+   "source": "Sentinel and Enterprise",
+   "image": "https://www.sentinelandenterprise.com/wp-content/uploads/2019/07/Sentinel-fallback-image.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-06T07:37:34+00:00",
+   "title_ja": "ジャミー・ノヴァックが提案する新年前の片付け術",
+   "summary_ja": "ジャミー・ノヴァックが新年を迎える前に実践すべき断捨離と整理整頓の具体的なコツを提案。部屋別の片付け手順や心理的ハードルの乗り越え方など、すぐに試せる実践的アドバイスが掲載されている。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
   {
    "id": "107cd241d4fdcacf",
    "url": "https://note.com/kurashi_solution/n/n4563e412ccde",
@@ -6594,27 +6892,6 @@
    "importance": 4
   },
   {
-   "id": "08c42078db382b5d",
-   "url": "https://note.com/minimal_life5929/n/nfa686becaccb",
-   "title_original": "江戸時代の暮らしと比べてわかった、物を減らせる理由",
-   "source": "note #持たない暮らし",
-   "image": "https://assets.st-note.com/production/uploads/images/338922078/rectangle_large_type_2_c3379aa2935c0a8bc9708545449d4aef.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-21T11:54:31+00:00",
-   "title_ja": "江戸時代と現代の暮らしを比較して見えてきた物を減らせる理由",
-   "summary_ja": "江戸時代の庶民の暮らしと現代の道具を比較し、生活に必要な道具の種類や生活にかかる手間の違いから、物を減らせる理由について考察している人の話。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [
-    "着物",
-    "包丁",
-    "たらい",
-    "洗濯板"
-   ],
-   "importance": 3
-  },
-  {
    "id": "ad8cdacbd6207fdc",
    "url": "https://www.roomie.jp/2026/11/1931566",
    "title_original": "ダイソーの「スチールプレート」で、“捨てられない推しグッズ”を省スペースに飾ってみたよ",
@@ -6878,25 +7155,6 @@
    "importance": 4
   },
   {
-   "id": "b4b21930079d3e32",
-   "url": "https://note.com/zeronositenn/n/n4fee2e8f7fcc",
-   "title_original": "１０００万円の時計と履きつぶした靴ーー億り人であっても使い道がない男の、究極のミニマリスト",
-   "source": "note #持たない暮らし",
-   "image": "https://assets.st-note.com/production/uploads/images/338654258/rectangle_large_type_2_778a88f53d9137d7845387cf2d61dc0c.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-20T23:46:27+00:00",
-   "title_ja": "高級時計と履きつぶした靴から考える究極のミニマリスト",
-   "summary_ja": "億り人であっても高級腕時計に関心を持たず、自身の価値観に忠実にお金を使わない暮らしを貫く人物の姿勢から究極のミニマリスト像を描き出す。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [
-    "腕時計",
-    "靴"
-   ],
-   "importance": 4
-  },
-  {
    "id": "076d168b92ccc465",
    "url": "https://www.roomie.jp/2026/11/1934425",
    "title_original": "コクヨの隠れた逸品で忘れ物が激減！「パソコン自体を収納にしちゃう」が正解だった",
@@ -7093,282 +7351,6 @@
     "中古品"
    ],
    "importance": 4
-  },
-  {
-   "id": "d266b8190a05f318",
-   "url": "https://www.youtube.com/watch?v=1ER-LaCcEuY",
-   "title_original": "Getting Ready To MOVE IN | let's organize my stuff...",
-   "source": "Sarah Therese",
-   "image": "https://i2.ytimg.com/vi/1ER-LaCcEuY/hqdefault.jpg",
-   "media": "youtube",
-   "region": "海外",
-   "published": "2026-11-20T14:00:12+00:00",
-   "title_ja": "新生活に向けて持ち物を整理整頓する引っ越し準備の様子",
-   "summary_ja": "新しい生活空間への引っ越しに向けて、自らの持ち物を整理整頓する過程を収めた動画。引っ越しの段階で持っている道具や荷物を見直し、使いやすく配置・収納していくことで暮らしの空間を整える様子を記録している。",
-   "category": "部屋・収納",
-   "axis": "own",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "aead506eed40ed28",
-   "url": "https://www.lifehacker.jp/article/machi-ya-3ktable-additional5-983957",
-   "title_original": "脚もポールも天板に重ねて板状にまとまる、約430gのカーボン製ミニテーブル",
-   "source": "ライフハッカー・ジャパン",
-   "image": "https://media.loom-app.com/loom/2026/11/18/05c5f9e2-fde7-402d-a055-9a3f7f41faff/original.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-20T14:00:00+00:00",
-   "title_ja": "脚やポールも天板に収まり約430gで持ち運べるカーボン製ミニテーブル",
-   "summary_ja": "脚やポールを天板の中に重ねて板状にコンパクト収納できる、重量約430gのカーボン製ミニテーブルを紹介する記事。荷物をできるだけ減らしたいアウトドアや持ち運ぶシーンで活躍する軽量なギアの構造と魅力を伝える。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "カーボン製ミニテーブル"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "ff60629f83c6552f",
-   "url": "https://www.carryology.com/liking/the-miracle-metal-how-titanium-got-into-your-pocket",
-   "title_original": "The Miracle Metal: How Titanium Got Into Your Pocket",
-   "source": "Carryology",
-   "image": "https://www.carryology.com/wp-content/uploads/2026/11/A12-flying.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-20T13:29:44+00:00",
-   "title_ja": "チタンという金属がいかにして日常の持ち物に普及したかの歴史",
-   "summary_ja": "1950年代の歴史的背景から紐解き、軽量で丈夫な金属であるチタンがどのようにして日常的に持ち歩くポケットの中の道具やギアに取り入れられるようになったのか、その経緯を解説する記事。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "61002e49ff4cfc65",
-   "url": "https://tinyhousetalk.com/dump-truck-off-grid-truck-camper-alaska",
-   "title_original": "He Turned a 1999 Dump Truck into an Off-Grid Truck Camper Built for Alaska",
-   "source": "Tiny House Talk",
-   "image": "https://tinyhousetalk.com/wp-content/uploads/2026/11/Dump-Truck-Camper-Expandable-Solar-Exterior.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-20T12:50:50+00:00",
-   "title_ja": "ダンプトラックをアラスカ用のオフグリッドキャンパーへ改造した人の話",
-   "summary_ja": "4年の歳月をかけて1999年製のダンプトラックをオフグリッド仕様のキャンパーに改造した実例。拡張可能なソーラーパネルや14kWhのバッテリーバンク、川から給水できる水システムを備え、自給自足の移動生活を実現している。",
-   "category": "暮らしの実例",
-   "axis": "own",
-   "things": [
-    "ダンプトラック",
-    "ソーラーパネル",
-    "バッテリー",
-    "水システム"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "f103360db7d9995d",
-   "url": "https://tinyhousetalk.com/treasure-vans-treasure-chest-sprinter-144-awd",
-   "title_original": "The Treasure Chest: A New AWD Sprinter 144 Camper Van with Maple Finishes and a Real Freezer",
-   "source": "Tiny House Talk",
-   "image": "https://tinyhousetalk.com/wp-content/uploads/2026/11/Treasure-Vans-Sprinter-144-AWD-Exterior-Palms-900x600.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-20T12:45:00+00:00",
-   "title_ja": "メープル内装と本格冷凍庫を備えた最新キャンパーバンの事例",
-   "summary_ja": "ロサンゼルスのショップが製作した最新のキャンパーバンを紹介。メープル材仕上げの内装に加え、IH調理器付きのキッチンや大型の冷蔵・冷凍庫、無水トイレなどを備え、快適に過ごせる機能的な住空間に仕上がっている。",
-   "category": "暮らしの実例",
-   "axis": "own",
-   "things": [
-    "キャンパーバン",
-    "IH調理器",
-    "冷蔵庫",
-    "無水トイレ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "973b76bdbbfc5857",
-   "url": "https://www.roomie.jp/2026/11/1934300",
-   "title_original": "カフェで調べものや動画を見るときに便利。ミニ三脚でスマホを高く立てたら、画面が見やすく充電もしやすくなった",
-   "source": "ROOMIE",
-   "image": "https://www.roomie.jp/wp-content/uploads/2026/10/20261014-ulanzim38-01.jpg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-20T12:30:36+00:00",
-   "title_ja": "ミニ三脚でスマホ位置を高くしてカフェ作業を快適にした話",
-   "summary_ja": "持ち物を小さくすっきりさせることを目指すライターによる工夫の紹介。カフェでの作業時にスマホをミニ三脚で高く固定することで、画面が見やすくなり、充電ケーブルを接続したままでも扱いやすくなった利点を解説している。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "ミニ三脚",
-    "スマホ",
-    "充電ケーブル",
-    "モバイルバッテリー"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "515824bfe75751a2",
-   "url": "https://tinyhousetalk.com/covered-wagon-glamping-applegate-river-oregon",
-   "title_original": "Sleep in a Covered Wagon on the Applegate River, Where Oregon’s Pioneer Trails Once Ran",
-   "source": "Tiny House Talk",
-   "image": "https://tinyhousetalk.com/wp-content/uploads/Applegate-Conestoga-Wagon-Exterior.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-20T12:30:28+00:00",
-   "title_ja": "アメリカ最初の移動式タイニーハウス？オレゴンの幌馬車宿泊施設",
-   "summary_ja": "オレゴン州南部にある幌馬車スタイルの宿泊施設を紹介した記事。アメリカ開拓時代の幌馬車の歴史を振り返りながら、それが現代の移動式タイニーハウスの原点であったことを解説している。",
-   "category": "暮らしの実例",
-   "axis": "own",
-   "things": [
-    "幌馬車"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "bc7875c0660ae7e2",
-   "url": "https://tinyhousetalk.com/play-kitchen-van-life",
-   "title_original": "Tanya’s $75 Play Kitchen Minivan: Budget Van Life in a Dodge Grand Caravan",
-   "source": "Tiny House Talk",
-   "image": "https://tinyhousetalk.com/wp-content/uploads/2586-uper-CHEAP-Minivan-Living-With-a-TWIST-You-Wont-BELIEVE.jpeg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-20T12:15:00+00:00",
-   "title_ja": "ミニバンを改装して作り上げたコンパクトな車中生活の工夫",
-   "summary_ja": "ミニバンを改造し、子ども用のおもちゃのキッチンや図書館で充電する電源ステーションを活用して快適な移動式住居を作り上げた事例。",
-   "category": "暮らしの実例",
-   "axis": "own",
-   "things": [
-    "ミニバン",
-    "おもちゃのキッチン",
-    "電源ステーション"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "db7aa4de3446aa53",
-   "url": "https://www.roomie.jp/2026/11/1927141",
-   "title_original": "傘って仕舞い込まなくてよかったんだ。「立てるタイプの傘立て」をやめたら、出し入れの“イラっ”がなくなった",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/20261111_yamajitsu_umbrella_holder_01.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-20T12:00:45+00:00",
-   "title_ja": "立てる傘立てをやめて出し入れのストレスをなくした人の話",
-   "summary_ja": "傘の出し入れで生じる小さなストレスを減らすため、従来の「立てるタイプの傘立て」を手放して収納方法を見直した事例。無理なく暮らしを整える仕組みづくりとして、道具のしまい込みを防ぎスムーズに出し入れできる環境を整えている。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [
-    "傘立て",
-    "傘"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "383ca4e9573a959d",
-   "url": "https://www.roomie.jp/2026/11/1923264",
-   "title_original": "寒いけど、暖房は苦手。「スタンダードプロダクツ」の隠れた名作で家でも外でもポカポカになれた！",
-   "source": "ROOMIE",
-   "image": "https://www.roomie.jp/wp-content/uploads/2026/11/IMG_3230-scaled.jpg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-20T11:30:54+00:00",
-   "title_ja": "家でも外でも使えるスタンダードプロダクツの防寒グッズの紹介",
-   "summary_ja": "暖房が苦手な筆者が、室内と外出先で兼用できるスタンダードプロダクツの防寒アイテムを活用している事例。1つの道具で複数の役割をこなす一石二鳥の身軽なアイテムを選ぶことで、限られた空間でも快適に防寒対策を行っている。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [],
-   "importance": 2
-  },
-  {
-   "id": "0b66615aea066cce",
-   "url": "https://www.roomie.jp/2026/11/1926097",
-   "title_original": "あ、充電器持ってきてない…！コクヨの新作「PCに貼れるポーチ」で忘れ物を減らせました",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/shiro_261116_harupouch_top.png?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-20T11:00:55+00:00",
-   "title_ja": "ノートPCに直接貼るポーチで充電器の忘れ物を無くす工夫",
-   "summary_ja": "ノートPCと一緒に使う充電器などの忘れ物を減らすため、コクヨの「PCに貼れるポーチ」を導入した事例。パソコンに直接ケースを取り付けることで、外出時の持ち物をコンパクトにまとめてすっきり持ち運べるように工夫している。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "PCに貼れるポーチ",
-    "充電器",
-    "ノートPC"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "1be797a50abb8442",
-   "url": "https://www.youtube.com/shorts/lRE7hxjYBYE",
-   "title_original": "【ミニマリスト】大切にしたい子どもとの時間",
-   "source": "ミニマリスト Nozomi",
-   "image": "https://i1.ytimg.com/vi/lRE7hxjYBYE/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-11-20T11:00:29+00:00",
-   "title_ja": "持ち物40個で暮らすミニマリストが語る子どもとの時間",
-   "summary_ja": "服3着・持ち物40個で暮らすミニマリストが、乳幼児のいる家庭でもスマートに過ごす工夫や子どもとの時間で大切にしている考え方を語る動画。部屋の片付け方や思考の整理法など、子育てとミニマルライフを両立するためのヒントを紹介している。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [
-    "服"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "4f2ff3101842c8de",
-   "url": "https://www.youtube.com/watch?v=S4mAq-pDcWI",
-   "title_original": "不幸が連鎖する家と運が開ける家の違いとは？＜ゲスト：『事故物件の日本史』著者・大塚ひかりさん＞",
-   "source": "やましたひでこ断捨離",
-   "image": "https://i4.ytimg.com/vi/S4mAq-pDcWI/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-11-20T11:00:27+00:00",
-   "title_ja": "不幸が連鎖する家と運が開ける家の違いを語る対談動画",
-   "summary_ja": "『事故物件の日本史』の著者をゲストに迎え、不幸が連鎖する家と運が開ける家の違いについて語る動画。部屋の状態や住環境が運気にどのような影響を与えるのか、断捨離や片付けの視点を交えながら解説している。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "4d51851cfc973a91",
-   "url": "https://www.youtube.com/watch?v=XuUuJ7gMLA4",
-   "title_original": "【クローゼットの中身】冬も身軽に快適に/一人暮らし/独身女",
-   "source": "レイの小さな暮らし",
-   "image": "https://i1.ytimg.com/vi/XuUuJ7gMLA4/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-11-20T11:00:22+00:00",
-   "title_ja": "一人暮らし女性が身軽に快適に過ごす冬のクローゼット紹介",
-   "summary_ja": "シンプルな暮らしを送る一人暮らし女性が、冬の時期のクローゼットの中身を披露する動画。寒い季節でもモノを増やしすぎず身軽に過ごすために、所有している衣類やワードローブの整え方について紹介している。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "布団"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "623468173e4ae41a",
-   "url": "https://www.youtube.com/watch?v=Bq3gTUYNknU",
-   "title_original": "買い物で失敗する理由が全てわかる。1軍だけのワードローブの作り方【ミニマリスト】",
-   "source": "ミニマリストsin",
-   "image": "https://i3.ytimg.com/vi/Bq3gTUYNknU/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-11-20T11:00:17+00:00",
-   "title_ja": "1軍ワードローブの作り方と考え方",
-   "summary_ja": "服はあるのに着たい服がない悩みを解決するため、本当に気に入った1軍の服だけでワードローブを作る方法を紹介している。",
-   "category": "服・ファッション",
-   "axis": "reduce",
-   "things": [
-    "服"
-   ],
-   "importance": 3
   }
  ]
 }
