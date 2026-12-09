@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T02:53:34.886780+09:00",
+ "updated_at": "2026-12-09T12:26:59.747659+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,33 +27,35 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-12-09T02:56:56.331786+09:00",
+  "generated_at": "2026-12-09T12:27:20.596362+09:00",
   "days": 3,
-  "period": "12月6日〜12月9日",
+  "period": "12月7日〜12月9日",
   "count": 45,
-  "reduce_count": 29,
-  "own_count": 16,
-  "overview": "年末に向けた家やアプリの片付け・手放し方についての記事が目立つほか、少数精鋭の持ち物やガジェットを活用した暮らしの工夫が語られています。",
-  "reduce": "年末を迎えるにあたって不要な物を見直し、売却や寄付、アプリ削除などを通じて手放す具体的な手順や心構えについての話題が多数語られています。",
-  "own": "靴や服の数を絞る少数精鋭のスタイルのほか、山崎実業の棚や排水口アイテム、電子ボードゲームなど収納や家事を減らす工夫が紹介されています。",
+  "reduce_count": 27,
+  "own_count": 18,
+  "overview": "年末に向けて不要な物を見直して手放す片付け術や、厳選した持ち物で暮らす工夫が幅広く語られています。",
+  "reduce": "年末をすっきりと迎えるために、範囲を絞って小さな片付けや不用品の手放しを実践する手法が多く紹介されています。",
+  "own": "限られた枚数の服や厳選した靴、日常を快適にする機能的な道具やガジェットを活用するスタイルが語られています。",
   "points": [
    {
-    "title": "年末の片付けと手放し術",
-    "body": "ホリデーシーズンや新年を前に、屋根裏部屋や部屋全体をすっきりさせるための片付けのコツや、不要な物を見直して手放すための具体的な手順が複数の記事で紹介されています。"
+    "title": "年末の片付けと手放し",
+    "body": "年末のホリデーシーズンを前に、家の中の不要な物を手放してすっきりと新年を迎えるための片付け術やチェックリストが複数の記事で紹介されています。"
    },
    {
-    "title": "デジタルやアプリの整理",
-    "body": "妊娠中で体が動かしづらい中でのスマホアプリ削除や、スターバックスのアカウント削除に苦戦した体験談、スマホを24時間置いてみた気づきなどが語られています。"
+    "title": "服や靴の枚数見直し",
+    "body": "年間10着や少数精鋭の靴など、服や靴の数を絞って暮らすスタイルや、衣替えのアイデア、着ない服を残して自分を責めるのをやめる心構えが語られています。"
    },
    {
-    "title": "服や靴の少数精鋭な暮らし",
-    "body": "年間10着や20着で暮らす筆者が防寒具やボトムスを手放した話のほか、厳選した「1軍」の靴だけで暮らすスタイルや、着回しができるコラボブルゾンの話題が見られます。"
+    "title": "デジタルデトックス",
+    "body": "スマートフォンから24時間離れてみる体験や、使っていないアプリ、通知設定を見直すことでデジタルの乱れを解消する手順が取り上げられています。"
    }
   ],
   "keywords": [
    "手放す",
    "片付け",
-   "アプリ"
+   "収納",
+   "スマートフォン",
+   "服"
   ]
  },
  "things": [
@@ -63,7 +65,7 @@
   },
   {
    "name": "タイニーハウス",
-   "count": 9
+   "count": 8
   },
   {
    "name": "スマホ",
@@ -213,11 +215,9 @@
   "Better Homes & Gardens",
   "Broadsheet",
   "Business Insider",
-  "CNA",
   "Carroll County Mirror-Democrat",
   "Carryology",
   "Country Living Magazine",
-  "Cowboy State Daily",
   "ElliotLakeToday.com",
   "FOX 5 DC",
   "FOX21 News Colorado",
@@ -228,6 +228,7 @@
   "HGTV",
   "Harper's BAZAAR",
   "House Beautiful",
+  "HousingWire",
   "Ideal Home",
   "IndulgExpress",
   "Infoseek",
@@ -307,7 +308,6 @@
   "ライフハッカー・ジャパン",
   "ライブドアニュース",
   "千葉テレビ放送株式会社",
-  "小さな暮らしノート",
   "山陽新聞",
   "早稲田大学",
   "時事ドットコム",
@@ -318,6 +318,106 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "21877468e7539e31",
+   "url": "https://note.com/yuki_minimallife/n/n61cf212548c0",
+   "title_original": "お出かけ用品、これだけ。",
+   "source": "note #ミニマリスト",
+   "image": "https://assets.st-note.com/production/uploads/images/344496476/rectangle_large_type_2_0bf0c9f6725366fae5e097b4b7e11ab0.jpg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-09T03:04:39+00:00",
+   "title_ja": "子どもとのお出かけで本当に必要な持ち物をまとめた人の話",
+   "summary_ja": "子どもとの外出時は荷物が多くなりがちですが、外出時間や子どもの成長に合わせて、本当に必要なものだけを選んで持ち歩いている日常を紹介しています。",
+   "category": "旅・持ち歩き",
+   "axis": "own",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "52bd49913567cb63",
+   "url": "https://www.roomie.jp/2026/12/1951451",
+   "title_original": "腰は支えたいけど、お腹は締め付けたくない。こんなサポーターを待っていた",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/slim1.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-09T00:45:13+00:00",
+   "title_ja": "腰をしっかり支えてお腹を締め付けないサポーター",
+   "summary_ja": "座ったときにお腹が圧迫されるストレスを解消しつつ、腰まわりをしっかり支えてくれるベルト幅を抑えた腰用サポーターの紹介。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "腰サポーター"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "2217b208fd9e5961",
+   "url": "https://minimalist-fudeko.com/year-end-small-declutter-projects",
+   "title_original": "家じゅうは無理でも、これなら年内に終わる。小さな片づけプロジェクト5つ",
+   "source": "筆子ジャーナル",
+   "image": "https://minimalist-fudeko.com/wp-content/uploads/2026/12/using-old-cell-phone.jpg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-09T00:10:30+00:00",
+   "title_ja": "年内に無理なく終わらせるための小さな片づけ術5選",
+   "summary_ja": "家じゅうを一気に片づけようとせず、範囲を絞った小さなプロジェクトを1つ選んで年末までに終わらせるための実践的な片づけのコツ。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "ffb425ab7a841e5e",
+   "url": "https://topics.smt.docomo.ne.jp/article/allaboutnews/life/allaboutnews-169499",
+   "title_original": "「パンパンに洋服を入れても安心」ニトリの“クリア収納バッグ”が年末の片づけにも活躍！中身が見えて誰の布団かすぐわかる",
+   "source": "ｄメニューニュース",
+   "image": "https://img.topics.smt.news.goo.ne.jp/picture/allaboutnews/m_allaboutnews-169499.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-09T00:10:00+00:00",
+   "title_ja": "中身が見えて収納しやすいニトリのクリア収納バッグ",
+   "summary_ja": "洋服や布団などをパンパンに入れても安心で、中身がひと目でわかるため誰の荷物かすぐわかるニトリのクリア収納バッグの活用法。",
+   "category": "部屋・収納",
+   "axis": "own",
+   "things": [
+    "クリア収納バッグ"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "05a465ab3c3df1b7",
+   "url": "https://www.housingwire.com/articles/pulte-design-trends-2027",
+   "title_original": "Warm minimalism, textured layers: Pulte’s 2027 design trends",
+   "source": "HousingWire",
+   "image": "https://www.housingwire.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-08T092500.992.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-08T21:52:45+00:00",
+   "title_ja": "温かみのあるミニマリズムと2027年のデザイントレンド",
+   "summary_ja": "2027年のデザイントレンドとして、温かみのあるミニマリズムやテクスチャーを重ねた空間づくりについて紹介している。",
+   "category": "部屋・収納",
+   "axis": "reduce",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "22788c4330386486",
+   "url": "https://www.southernliving.com/things-toss-before-new-year-12354882",
+   "title_original": "5 Things To Toss Now For A Less Cluttered Home In The New Year",
+   "source": "Southern Living",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-08T20:25:00+00:00",
+   "title_ja": "すっきりした家にするために今手放すべき5つの物",
+   "summary_ja": "新年をすっきりと迎えるために、家の中が散らかる原因となる物を手放して片付けるためのポイントを紹介している。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
   {
    "id": "ee8478c3ec7f02c4",
    "url": "https://note.com/putarou0917/n/n5d4a98227a39",
@@ -491,6 +591,24 @@
    "things": [
     "茶こし",
     "急須"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "d18a148632b9bb2d",
+   "url": "https://www.carryology.com/projects/carry-collaborations/miir-x-carryology-special-edition-titanium-camp-cup",
+   "title_original": "MiiR x Carryology Special Edition Titanium Camp Cup",
+   "source": "Carryology",
+   "image": "https://www.carryology.com/wp-content/uploads/2026/12/MiiR-×-Carryology-Titanium-Camp-Cup-12.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-08T06:27:10+00:00",
+   "title_ja": "MiiRとCarryologyのコラボチタンカップ",
+   "summary_ja": "アウトドアでの使用を想定した特別仕様のチタン製キャンプカップの製品情報。新しい道具や持ち物に関する内容。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "チタンカップ"
    ],
    "importance": 3
   },
@@ -802,6 +920,40 @@
    "importance": 3
   },
   {
+   "id": "87bd98dd2906d0d9",
+   "url": "https://www.carryology.com/liking/the-case-for-blending-merino",
+   "title_original": "The Case for Blending Merino",
+   "source": "Carryology",
+   "image": "https://www.carryology.com/wp-content/uploads/2026/12/Testing-the-Ibex-Indie-Hoody.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-07T10:46:28+00:00",
+   "title_ja": "メリノウール混紡の衣服を選ぶ理由とメリット",
+   "summary_ja": "質の良いメリノウールTシャツのタグを確かめると、素材を混紡する理由が見えてきます。機能性に優れたメリノウール素材の特性と、日常の服選びにおける選び方の基準について解説しています。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "メリノウールTシャツ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "75c2ef2726b298b7",
+   "url": "https://balancethroughsimplicity.com/christmas-money-saving-tips",
+   "title_original": "26 Ways to Save Money at Christmas",
+   "source": "Balance Through Simplicity",
+   "image": "https://balancethroughsimplicity.com/wp-content/uploads/2023/12/Money-saving-tips-for-Christmas-2-683x1024.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-07T09:00:00+00:00",
+   "title_ja": "クリスマスの出費を抑える26の方法",
+   "summary_ja": "ホリデーシーズンの出費やストレスを減らすためのシンプルな節約術を紹介しています。使いすぎを防ぎ、お金をかけずに心穏やかに過ごすための考え方と具体的なアプローチをまとめています。",
+   "category": "お金・買い方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
    "id": "93e6330df0c05c31",
    "url": "https://note.com/jazzy_fennel8922/n/n951fb5cb5b1e",
    "title_original": "「めんどくさい」が口ぐせのアラフォーが、ハードルを地面スレスレまで下げてみた話",
@@ -891,7 +1043,7 @@
    "url": "https://en.koreadaily.com/home-organization-tips-sell-vs-donate",
    "title_original": "home organization tips — What to Sell vs. Donate When Decluttering",
    "source": "The Korea Daily",
-   "image": "",
+   "image": "https://en.koreadaily.com/wp-content/uploads/2026/12/58f6ff4a-1b9f-4aac-8446-13331dee37f1.jpg",
    "media": "news",
    "region": "海外",
    "published": "2026-12-07T03:13:22+00:00",
@@ -6646,22 +6798,6 @@
    "importance": 2
   },
   {
-   "id": "4a82b5f326a6b653",
-   "url": "https://note.com/tadano_suzume/n/n09ede28eed5a",
-   "title_original": "人間関係も、ゆるミニマリストでいい。基準は「会ったあとの自分」です",
-   "source": "note #ミニマリスト",
-   "image": "https://assets.st-note.com/production/uploads/images/333049158/rectangle_large_type_2_d215a353119acd9a3f78d3dd3420b09e.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-23T06:09:40+00:00",
-   "title_ja": "人間関係の整理にミニマリズムを取り入れる判断基準",
-   "summary_ja": "人間関係にもゆるいミニマリズムを適用する考え方の提案。会う前の憂鬱さや会ったあとの自分の気持ちを判断基準に設定し、無理のない人間関係の保ち方を模索している。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
    "id": "89c60073211aa0c0",
    "url": "https://monomax.jp/archives/372861",
    "title_original": "【ウールなのに家で洗える!?】スノーピークの軽くて暖かい新作フリース！防臭性も備えた伊ニット専門メーカー素材の2型が登場",
@@ -7157,139 +7293,6 @@
    "things": [
     "目覚まし"
    ],
-   "importance": 3
-  },
-  {
-   "id": "d474414c9ac48d1b",
-   "url": "https://www.roomie.jp/2026/11/1926555",
-   "title_original": "スタンダードプロダクツの「Z型ハンガー」で、朝の準備がちょっと楽に。“脱ぎっぱなし”防止にもなるよ",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/20261115hunger03-1.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-21T23:30:04+00:00",
-   "title_ja": "スタンダードプロダクツの「Z型ハンガー」で脱ぎっぱなしを防ぐ工夫",
-   "summary_ja": "スタンダードプロダクツのスラックスハンガー「Z型ハンガー」を取り入れ、パンツをワンアクションで掛けられるようにした工夫を紹介。服の脱ぎっぱなしを防ぎ、朝の準備や片づけをラクにするための収納アイデアを試している。",
-   "category": "部屋・収納",
-   "axis": "own",
-   "things": [
-    "Z型ハンガー",
-    "スラックスハンガー"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "d73037a12074c99f",
-   "url": "https://www.youtube.com/shorts/jC8AV5ywggY",
-   "title_original": "移住が決まって、迷わず手放したもの｜ミニマリスト",
-   "source": "小さな暮らしノート",
-   "image": "https://i3.ytimg.com/vi/jC8AV5ywggY/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-11-21T23:25:32+00:00",
-   "title_ja": "移住を機に「次の家にも持っていきたいか」を基準に持ち物を手放した話",
-   "summary_ja": "引っ越しと移住をきっかけに持ち物の見直しを行ったミニマリストの事例。「次の家にも持っていきたいか」という基準を設け、今の暮らしに合わなくなったモノを手放し、これから必要なモノだけを選び取って準備を進めている。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "93cf4af58cb3976a",
-   "url": "https://www.bhg.com/how-to-declutter-closet-12190266",
-   "title_original": "What You Should Keep When Decluttering Your Closet and How to Store Those Items Safely",
-   "source": "Better Homes & Gardens",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-21T19:01:22+00:00",
-   "title_ja": "クローゼットの片づけで残すべき物と保管方法",
-   "summary_ja": "クローゼットをすっきりと整理する際に、手元に残すべきアイテムの見極め方と、それらを安全に保管する方法についての解説。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "6b9c93a851a851c0",
-   "url": "https://tinyhousetalk.com/black-and-white-escape-evista-king-xl-tiny-house-on-wheels",
-   "title_original": "Black-and-White Escape eVista King XL: A 42-Foot Wide-and-Tall Tiny House on Wheels",
-   "source": "Tiny House Talk",
-   "image": "https://tinyhousetalk.com/wp-content/uploads/2026/11/escape-evista-king-xl-exterior-shop.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-21T18:56:37+00:00",
-   "title_ja": "Escape社が約12.8メートルの大型タイニーハウス新作を発表",
-   "summary_ja": "タイニーハウスのEscape社が白黒デザインの特別モデル「eVista King XL」を発表。全長約12.8メートル、幅約3.5メートルの車輪付きの住まいで、販売価格11万9315ドルの仕様について紹介している。",
-   "category": "暮らしの実例",
-   "axis": "own",
-   "things": [
-    "タイニーハウス"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "2e56a84b869276b3",
-   "url": "https://cowboystatedaily.com/2026/11/21/off-the-grid-in-wyoming-its-not-that-simple-to-live-simply-2",
-   "title_original": "Off The Grid In Wyoming: It’s Not That Simple To Live Simply",
-   "source": "Cowboy State Daily",
-   "image": "https://cowboystatedaily.imgix.net/off-grid-10-22-23.jpg?w=1200&q=75&auto=format%2Ccompress",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-21T18:25:00+00:00",
-   "title_ja": "ワイオミング州での自給自足生活から学ぶ、シンプルに暮らす難しさ",
-   "summary_ja": "ワイオミング州でオフグリッドの自給自足生活を送る実践を通じ、シンプルに暮らすことは決して簡単ではないという現実や、暮らしを簡素に整える際の難しさについて伝えている。",
-   "category": "暮らしの実例",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "e89b335284b7dd9d",
-   "url": "https://www.goodhousekeeping.com/home/organizing/a74470911/items-to-toss-instead-of-donate",
-   "title_original": "The #1 Item Pros Say You Should Never Donate to a Thrift Shop",
-   "source": "Good Housekeeping",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/c4bef886-771e-4776-825b-46d579669088.jpeg?crop=0.890070921986xw:1xh;center,top&resize=1200:*",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-21T18:24:18+00:00",
-   "title_ja": "整理のプロが教える、リサイクルショップに寄付してはいけない不要品",
-   "summary_ja": "不要品を手放す際、リサイクルショップへ寄付すべきではない代表的なアイテムについて、整理整頓の専門家が注意点を解説。持ち物の適切な捨て方や整理の基準を学べる内容。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "651ede263afb4717",
-   "url": "https://www.channelnewsasia.com/watch/cna-explains-once-hoarder-accepts-help-decluttering-assistance-readily-available-6571766",
-   "title_original": "CNA Explains: Once a hoarder accepts help, is decluttering assistance readily available?",
-   "source": "CNA",
-   "image": "https://dam.mediacorp.sg/image/upload/s--cx3gpawK--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/21/hoarding.jpg?itok=xmKdxiXh",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-21T14:54:57+00:00",
-   "title_ja": "溜め込み症の人が支援を受け入れた際、片づけサポートはすぐ利用できるか",
-   "summary_ja": "物を溜め込んでしまう人が助けを受け入れた後、片づけの支援やサービスをすぐに利用できる環境が整っているのかどうかについて詳しく説明した解説記事です。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "c8402f93ab469355",
-   "url": "https://parade.com/living/things-to-declutter-before-holidays",
-   "title_original": "7 Things Professional Organizers Always Declutter Before Holiday Guests Arrive",
-   "source": "Parade Magazine",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-21T13:22:00+00:00",
-   "title_ja": "プロの整理収納アドバイザーが来客前に必ず片付ける7つの持ち物",
-   "summary_ja": "整理収納のプロが休日にゲストを迎える際、あらかじめ整理したり処分したりする7つのアイテムを紹介。家の中をすっきりと整え、気持ちよく客人を迎えるための具体的な片付けの優先順位や手放す判断基準について解説している。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
    "importance": 3
   }
  ]
