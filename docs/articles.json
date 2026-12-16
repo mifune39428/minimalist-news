@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T18:45:14.804699+09:00",
+ "updated_at": "2026-12-16T14:43:26.308539+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,39 +27,35 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-12-15T18:49:18.819295+09:00",
+  "generated_at": "2026-12-16T14:46:24.692628+09:00",
   "days": 3,
-  "period": "12月12日〜12月15日",
-  "count": 45,
-  "reduce_count": 29,
-  "own_count": 16,
-  "overview": "服の削減やイベント前の整理、思考・感情を整える習慣などの「減らし方」が多数を占める一方、厳選した服で組むカプセルワードローブやコンパクトな家電・収納道具といった「持ち物」の工夫まで、日常を軽やかかつ快適に最適化する具体例が多く語られています。",
-  "reduce": "服の絞り込みや行事前の整理だけでなく、ジャーナリングやJOMOによる思考・感情の整理まで、物と心の両面で負担を減らす工夫が語られています。",
-  "own": "少数の服で構成するカプセルワードローブや、コンパクトな乾燥機・卓上グリルといった、限られた空間や日常の動作を快適にする道具が注目されています。",
+  "period": "12月13日〜12月16日",
+  "count": 37,
+  "reduce_count": 22,
+  "own_count": 15,
+  "overview": "12月13日から16日に集まった37件の記事では、年末に向けた片付けや持ち物の見直し、心身のストレスを軽くするための具体的な工夫が多方面から語られています。",
+  "reduce": "「減らし方」に分類された記事では、スマホ回線や大量の服を手放す具体的な基準のほか、ジャーナリングや片付けによる心の整え方が語られています。",
+  "own": "「持ち物」に分類された記事では、折りたたみ式の部屋干しラックや小型乾燥機、大容量バッグなど、日常や家事の負担を減らす便利な道具や住まいの工夫が紹介されています。",
   "points": [
    {
-    "title": "服の大幅削減と少数精鋭化",
-    "body": "60歳前に服の約7割を手放した女性社長や、100着を20点に絞り着こなしを高めた著者の事例を通じ、手持ちの服を激減させてワードローブを洗練させる考え方が語られています。"
+    "title": "年末の断捨離と手放し方",
+    "body": "60歳を前に約500着のうち7割の服を手放した女性社長の事例や、押し入れに残る本やゲームとの向き合い方、フリマ出品の発送対応など、年末に向けた具体的な手放し方が紹介されています。"
    },
    {
-    "title": "ノートを使った思考整理術",
-    "body": "1日5分間ノートに向き合うジャーナリングや1分間のフリーライティングにより、頭の中の悩みやストレスを書き出して感情を整え、心を穏やかに保つ習慣が提案されています。"
+    "title": "心身のストレス軽減と習慣",
+    "body": "12月の片付けによるコルチゾール分泌の調整や、1日5分のジャーナリング、フリーライティングで頭の中を書き出す手法など、思考や感情を整理して心身の健康を保つ習慣が語られています。"
    },
    {
-    "title": "イベント前の優先的な片付け",
-    "body": "クリスマスや年末年始を迎える前に、家中の部屋で優先的に不要品を手放したり、フリマアプリの出品・発送時期や取引対応を工夫したりして空間と行動を整える方法が解説されています。"
-   },
-   {
-    "title": "小型で多機能な道具の活用",
-    "body": "冬の室内干しやアイロンがけを楽にする小型乾燥機や、日常使いと防災の両方で役立つ乾電池対応の小型LED懐中電灯など、負担を減らし暮らしを助けるツールの導入が語られています。"
+    "title": "家事の負担を減らす道具",
+    "body": "山崎実業の折りたたみ部屋干しラックやハンガー吊り下げ式の小型乾燥機「Launbot」、ニトリのフィット手袋など、冬の家事や大掃除のストレスを軽減する便利なアイテムの活用法が紹介されています。"
    }
   ],
   "keywords": [
-   "カプセルワードローブ",
-   "ジャーナリング",
    "断捨離",
-   "JOMO",
-   "山崎実業"
+   "片付け",
+   "手放す",
+   "部屋干し",
+   "ジャーナリング"
   ]
  },
  "things": [
@@ -100,10 +96,6 @@
    "count": 3
   },
   {
-   "name": "キッチン",
-   "count": 3
-  },
-  {
    "name": "ポーチ",
    "count": 3
   },
@@ -113,6 +105,10 @@
   },
   {
    "name": "MegaRuler",
+   "count": 2
+  },
+  {
+   "name": "キッチン",
    "count": 2
   },
   {
@@ -317,10 +313,155 @@
   "河北新報オンライン",
   "私だけミニマリスト｜南さやか",
   "筆子ジャーナル",
+  "헬스조선",
   "ｄメニューニュース"
  ],
  "count": 400,
  "items": [
+  {
+   "id": "d91f7b236e66c057",
+   "url": "https://note.com/yukkuri_fire/n/nc64f0ea8e24f",
+   "title_original": "FIRE前の装備解除 第2弾！眠っていたスマホ回線をあっさり解約した話",
+   "source": "note #断捨離",
+   "image": "https://assets.st-note.com/production/uploads/images/350544420/rectangle_large_type_2_8fd2d5952759267297f58fac5313e346.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-16T05:26:07+00:00",
+   "title_ja": "FIRE生活に向けて眠っていたスマホ回線を解約した話",
+   "summary_ja": "FIRE生活の準備として、身の回りの整理を進めている執筆者が、使っていなかったスマートフォン回線をあっさり解約した体験をつづっています。固定費の見直しや通信費の削減を進める過程がうかがえます。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "スマホ回線"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "b94cc501d857d708",
+   "url": "https://health.chosun.com/english/site/data/html_dir/2026/12/16/2026121600839.html",
+   "title_original": "December Home Decluttering May Improve Well-Being Through Visual Stimulus Reduction and Cortisol Regulation",
+   "source": "헬스조선",
+   "image": "https://health.chosun.com/english/site/data/img_dir/2026/12/16/2026121600836_0.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-16T00:30:00+00:00",
+   "title_ja": "12月の片付けがストレス軽減と幸福感向上につながる理由",
+   "summary_ja": "12月に自宅の片付けやガラクタ整理を行うことで、部屋の中の視覚的刺激が減少する。これによりストレスホルモンであるコルチゾールの分泌が調整され、メンタルの安定や幸福感の向上につながる可能性を伝えている。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "5c0dc651d9cc35b4",
+   "url": "https://minimalist-fudeko.com/do-you-really-want-to-declutter",
+   "title_original": "「いつか捨てなきゃ」と思っている本やゲーム、本当に捨てたいですか？",
+   "source": "筆子ジャーナル",
+   "image": "https://minimalist-fudeko.com/wp-content/uploads/2026/11/old-games.jpg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-16T00:10:30+00:00",
+   "title_ja": "「いつか捨てよう」と考えている本やゲームとの向き合い方",
+   "summary_ja": "断捨離を進めても押し入れに残ってしまう、読み終えたコミックスや遊ばなくなったゲームなどの持ち物について、「いつか捨てなければ」と思い悩む気持ちを紐解き、片づけを進めるための考え方を解説している。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "コミックス",
+    "ゲーム"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "bbad6931e8a546ab",
+   "url": "https://www.roomie.jp/2026/12/1949311",
+   "title_original": "部屋干しラックは「必要なときだけ出せる」が大正解。山﨑実業の工夫が詰まった新作に助けられた",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261205_yamazakizitsugyou_kaidannuekoshikabeoritatamimonohosi-pole-holder_1-scaled.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-16T00:00:22+00:00",
+   "title_ja": "狭い家でも邪魔にならない山崎実業の折りたたみ部屋干しラック",
+   "summary_ja": "廊下が狭く洗濯物の干し場所に悩む家庭で、かさばるラックを置かずに「必要なときだけ出せる」山崎実業の部屋干しラックを活用したレビュー。階段上などの限られた空間を活かし、部屋のごちゃつきを抑える工夫を紹介している。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "部屋干しラック"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "7f394ef548266da7",
+   "url": "https://www.roomie.jp/2026/12/1955604",
+   "title_original": "ニトリの「指先にフィットする手袋」で、今年の大掃除は乗り切る。すぐズレない＆タフな仕様が素敵",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/IMG_2427-scaled.jpeg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-15T23:00:33+00:00",
+   "title_ja": "大掃除で活躍するニトリのフィット手袋",
+   "summary_ja": "家事のストレスを減らすため、今年の年末の大掃除に向けてニトリの「指先にフィットする手袋」を導入したという紹介。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "手袋"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "f62acdb39df5b30b",
+   "url": "https://www.roomie.jp/2026/12/1956562",
+   "title_original": "長距離を走るサイクリストのための前後ライト。着脱も簡単、カフェ休憩が充電時間に変わるよ",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/lightbuds3.png?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-15T22:45:31+00:00",
+   "title_ja": "簡単に着脱できる自転車用の充電式前後ライト",
+   "summary_ja": "自転車の長距離移動に便利な、専用ケースで同時充電ができるツイストマグネット式の前後ライトを紹介している。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "自転車用ライト"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "0ed6352f81a4dc69",
+   "url": "https://note.com/achaco2/n/ndc336fecc37e",
+   "title_original": "続・断捨離ブーム",
+   "source": "note #持たない暮らし",
+   "image": "https://assets.st-note.com/production/uploads/images/348730020/rectangle_large_type_2_62344c6d76217463910bca480550a067.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-15T16:39:07+00:00",
+   "title_ja": "SNSで見かけた様々なミニマリズムのスタイル",
+   "summary_ja": "SNSで話題となっているラグジュアリーや温かみのあるスタイル、使い切りを目指すプロジェクトなど多様なミニマリズムの形を紹介。文房具などの見直しを実践したいと綴っているブログ記事です。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "化粧品",
+    "ペン"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "ec8f02efc62a1d33",
+   "url": "https://monomax.jp/archives/376565",
+   "title_original": "【オン・オフ無双の冬アウター、狙い目は？】ニューバランス「NB GREY」の軽量撥水ジャケット！仕事から休日スポーツまで着回し自在",
+   "source": "MonoMax",
+   "image": "https://monomax.jp/official/wp-content/uploads/2027/12/new-balance-beige-jacket.jpeg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-15T11:00:51+00:00",
+   "title_ja": "ニューバランスの軽量撥水ジャケットを着回す",
+   "summary_ja": "仕事から休日のスポーツまで幅広く着回せる、ニューバランスの「NB GREY」軽量撥水ジャケットを紹介している。オンオフ問わず活躍する冬アウターとして活用できる。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "ジャケット"
+   ],
+   "importance": 2
+  },
   {
    "id": "93d3e56d82a563e2",
    "url": "https://note.com/yuy1199/n/n169c841a2ee0",
@@ -6639,22 +6780,6 @@
    "importance": 4
   },
   {
-   "id": "490fe49b3b35c607",
-   "url": "https://note.com/minimal_pops/n/n6067ea36b338",
-   "title_original": "ミニマリストの使い切る習慣。贅沢病から抜け出すヒント",
-   "source": "note #ミニマリスト",
-   "image": "https://assets.st-note.com/production/uploads/images/341833778/rectangle_large_type_2_29a79c4988195a60e85da642189e8da4.jpeg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-28T06:46:08+00:00",
-   "title_ja": "ミニマリストの「使い切り」習慣と贅沢病脱却のヒント",
-   "summary_ja": "使い切ることで無駄な余剰を減らす考え方を紹介。アップグレード時に残ったものへの対処法や、次の欲求に走らないための基準が語られる。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
    "id": "43eb2be410c4293f",
    "url": "https://www.roomie.jp/2026/11/1939363",
    "title_original": "スマホの背面はスッキリしたまま。この小さなリングが持ちやすさを変えてくれる",
@@ -6796,42 +6921,6 @@
     "リネンのふきん"
    ],
    "importance": 4
-  },
-  {
-   "id": "114fc90502b1bfe7",
-   "url": "https://note.com/daisan_logbook/n/ned743ed012a9",
-   "title_original": "捨て活航海日誌｜エポスプラチナの招待を見送った話。「元を取るための出費」は本末転倒だと気づいた日",
-   "source": "note #持たない暮らし",
-   "image": "https://assets.st-note.com/production/uploads/images/341498587/rectangle_large_type_2_a5ba787d3d5cf9c322fb6ce5ac25519e.jpeg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-27T22:18:11+00:00",
-   "title_ja": "プラチナカードの招待を見送った話",
-   "summary_ja": "クレジットカードのインビテーションをあえて見送った体験談。特典の元を取るための出費は本末転倒だと気づき、不要な契約を手放す判断をした記録。",
-   "category": "お金・買い方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "1c1663004d387f2d",
-   "url": "https://note.com/180days_project/n/n96e00b5693c4",
-   "title_original": "あと123日。キーボードを卒業する日が来るかもしれない。",
-   "source": "note #ミニマリスト",
-   "image": "https://assets.st-note.com/production/uploads/images/341636832/rectangle_large_type_2_8c798fc55563a8c7f137377e7268971f.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-27T20:34:36+00:00",
-   "title_ja": "音声入力アプリTypelessでキーボード不要に挑戦した話",
-   "summary_ja": "筆者はYouTubeでミニマリストしぶさんのキーボード卒業を見て、音声入力専用アプリTypelessを試した。3日間で使い方を覚え、精度の高さと文章整形機能に感動し、今後も使い続けると確信した。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "Typeless",
-    "Claude",
-    "ChatGPT"
-   ],
-   "importance": 3
   },
   {
    "id": "f87574c0930e056d",
@@ -7195,94 +7284,6 @@
    "things": [
     "キーケース"
    ],
-   "importance": 3
-  },
-  {
-   "id": "4786a2f7861118a8",
-   "url": "https://www.newsbreak.com/decluttering-mom-311255187/5031253134054-mom-hoping-to-be-moving-by-the-end-of-the-year-starts-decluttering-and-packing-early-beginning-with-her-toddler-s-outgrown-clothes-sorted-by-size-in-vacuum-sealed-bags",
-   "title_original": "Mom Hoping To Be Moving By The End Of The Year Starts Decluttering And Packing Early, Beginning With Her Toddler’s Outgrown Clothes Sorted By Size In Vacuum Sealed Bags",
-   "source": "NewsBreak: Local News & Alerts",
-   "image": "https://img.particlenews.com/img/id/0k2h3O_1HTbbkx000",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-26T12:30:50+00:00",
-   "title_ja": "引越しに向け子供服を整理した人の話",
-   "summary_ja": "年末の引越しに向けて早めに断捨離と荷造りを始めた母親の話。サイズアウトした子供服をサイズごとに仕分けし、真空パックの袋に詰めて整理を進めている。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "子供服",
-    "真空パック袋"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "dab1be692db2ba23",
-   "url": "https://tinyhousetalk.com/treehouse-cottage-on-a-permaculture-farm-in-miami",
-   "title_original": "A Two-Story Cottage Treehouse on an Urban Permaculture Farm in Miami",
-   "source": "Tiny House Talk",
-   "image": "https://tinyhousetalk.com/wp-content/uploads/Treehouse-Cottage-on-a-Permaculture-Farm-in-Miami-001.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-26T12:30:00+00:00",
-   "title_ja": "マイアミの都市型農地にある二階建てのツリーハウスコテージ",
-   "summary_ja": "マイアミのパーマカルチャー農地に建つ小さな二階建てコテージを紹介する記事。1階にリビングと小さなキッチン、2階にベッドルームを備えたコンパクトな暮らし。",
-   "category": "暮らしの実例",
-   "axis": "own",
-   "things": [
-    "キッチン"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "5466b3a851e7eac3",
-   "url": "https://tinyhousetalk.com/235-sq-ft-studio-cabin-near-asheville",
-   "title_original": "Wren’s Nest: A Hand-Built 235 Sq Ft Studio in the Woods Near Asheville",
-   "source": "Tiny House Talk",
-   "image": "https://tinyhousetalk.com/wp-content/uploads/235-sq-ft-studio-cabin-near-asheville-001.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-26T12:15:00+00:00",
-   "title_ja": "手作り235sqftスタジオ、再利用材で建てた小さな住まい",
-   "summary_ja": "北カロライナ州アッシュビル近郊に、再利用した納屋や倒壊住宅の木材を使い、手作りで建てた235平方フィートのスタジオが完成。森に囲まれた小さな住まいの実例です。",
-   "category": "部屋・収納",
-   "axis": "own",
-   "things": [
-    "木材",
-    "スタジオ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "06c4505c40ab7c9c",
-   "url": "https://www.aslobcomesclean.com/2026/11/538-how-to-take-a-break-from-working-on-your-house",
-   "title_original": "538: How to “Take a Break” from Working on Your House",
-   "source": "A Slob Comes Clean",
-   "image": "https://www.aslobcomesclean.com/wp-content/uploads/2026/08/New-Podcast-Art-2026-sm-size-1024x1024.png",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-26T12:00:18+00:00",
-   "title_ja": "片付けの進捗を落とさずに家事の手を休める方法",
-   "summary_ja": "ホリデーシーズンに向けて家事や片付けを一時中断する際、これまでの進捗を無駄にしないための工夫や考え方について解説している。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "cc25021efbf8d3a9",
-   "url": "https://tinyhousetalk.com/the-alley-cat-an-800-sq-ft-seattle-backyard-home-with-a-skylit-spa-room",
-   "title_original": "The Alley Cat: An 800-Sq-Ft Seattle Backyard Home With a Skylit Spa Room",
-   "source": "Tiny House Talk",
-   "image": "https://tinyhousetalk.com/wp-content/uploads/Alley-Cat-DADU-by-ShedBuilt-com-002.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-26T12:00:00+00:00",
-   "title_ja": "シアトルの工夫が詰まった800平方フィートの離れ",
-   "summary_ja": "シアトルにある800平方フィートの裏庭の家。高い天井やロフト、合板の温かみのある壁など、限られた空間を広く見せるための建築デザインの工夫が詰まっています。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [],
    "importance": 3
   }
  ]
