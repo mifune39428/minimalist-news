@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T08:53:11.563363+09:00",
+ "updated_at": "2026-12-17T14:05:54.450269+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,34 +27,35 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-12-17T08:55:12.012462+09:00",
+  "generated_at": "2026-12-17T14:07:00.897732+09:00",
   "days": 3,
   "period": "12月15日〜12月17日",
   "count": 45,
-  "reduce_count": 29,
-  "own_count": 16,
-  "overview": "12月15日〜17日の45件の記事では、年末や新年に向けた大掃除や片付け、不要な物の手放し方に関する話題が多く集まりました。",
-  "reduce": "年末に向けたグラスの処分やスマホ回線の解約、服の見直しなど、不要な物や固定費を手放す具体的な工夫が語られています。",
-  "own": "寒さ対策の防寒具や機能的なガジェット、少ない服を着回す実例など、日々の暮らしを快適にする持ち物が紹介されています。",
+  "reduce_count": 27,
+  "own_count": 18,
+  "overview": "年末に向けた自宅の片付けや不要な物の手放し方、日々の暮らしを快適にするコンパクトな道具や衣服の活用法が数多く語られています。",
+  "reduce": "年末の片付けや掃除をきっかけにした不要な物の手放し方、固定費の見直しや持ち物を最小限にする具体的な工夫が多く語られています。",
+  "own": "限られた空間をすっきりと使うためのAnkerの電源タップや変換プラグ、服の制服化や機能的なアパレルなどの実用的なアイテムが紹介されています。",
   "points": [
    {
-    "title": "年末に向けた片付け",
-    "body": "年末の大掃除や新年に向けて、自宅の整理整頓や不要な物を見直す方法について多くの書き手が言及しています。収納や手放し方を通じて住まいをすっきりと整えるヒントが語られています。"
+    "title": "年末の片付けと手放し方",
+    "body": "年末の大掃除や新年に向けて、グラスや本、使っていないスマホ回線などの不要な物を手放し、自宅をすっきりと整えるための具体的な方法や考え方が多くの記事で語られています。"
    },
    {
-    "title": "服や持ち物の見直し",
-    "body": "厚手のダウンから定番ジャケットへの切り替えや、服を黒一色に絞る生活、使っていないスマホ回線の解約など、持ち物を少なくして負担を軽くする工夫が紹介されています。"
+    "title": "ガジェットによる空間の整理",
+    "body": "Ankerの100W変換プラグや電源タップ、マグネット式のスマホスタンドなど、複数の機器を1台で繋いだりコンパクトにまとめたりして、部屋や持ち物をすっきりとさせる工夫が紹介されています。"
    },
    {
-    "title": "家事をラクにする道具",
-    "body": "ニトリの掃除機やフィット手袋、山崎実業の折りたたみ部屋干しラックなど、冬の家事のストレスや負担を軽減するための便利なアイテムの使用経験が共有されています。"
+    "title": "衣服の制服化と防寒対策",
+    "body": "63歳のライフさんによる私服の公開や、7年間黒い服だけで暮らす試みなど、服を最小限に絞って制服化するライフスタイルや、機能的なアパレルを活用した防寒対策が取り上げられています。"
    }
   ],
   "keywords": [
-   "大掃除",
+   "断捨離",
    "片付け",
-   "手放す",
-   "断捨離"
+   "Anker",
+   "年末",
+   "ミニマリスト"
   ]
  },
  "things": [
@@ -64,7 +65,7 @@
   },
   {
    "name": "スマホ",
-   "count": 7
+   "count": 9
   },
   {
    "name": "タイニーハウス",
@@ -75,7 +76,15 @@
    "count": 5
   },
   {
+   "name": "充電器",
+   "count": 5
+  },
+  {
    "name": "iPhone",
+   "count": 4
+  },
+  {
+   "name": "イヤホン",
    "count": 4
   },
   {
@@ -85,14 +94,6 @@
   {
    "name": "バッグ",
    "count": 4
-  },
-  {
-   "name": "充電器",
-   "count": 4
-  },
-  {
-   "name": "イヤホン",
-   "count": 3
   },
   {
    "name": "財布",
@@ -107,11 +108,11 @@
    "count": 2
   },
   {
-   "name": "キッチン",
+   "name": "PC",
    "count": 2
   },
   {
-   "name": "クリスマスツリー",
+   "name": "キッチン",
    "count": 2
   },
   {
@@ -151,7 +152,11 @@
    "count": 2
   },
   {
-   "name": "土鍋",
+   "name": "収納用品",
+   "count": 2
+  },
+  {
+   "name": "変換プラグ",
    "count": 2
   },
   {
@@ -311,6 +316,7 @@
   "小さな暮らしノート",
   "早稲田大学",
   "時事ドットコム",
+  "毎日新聞",
   "河北新報オンライン",
   "私だけミニマリスト｜南さやか",
   "筆子ジャーナル",
@@ -319,6 +325,114 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "e30a200bbda37adc",
+   "url": "https://note.com/essential_log/n/ndf3810500865",
+   "title_original": "40代のデジタル断捨離が終わらない理由。「登録は一瞬、解除は迷路」のノイズを地道に削る",
+   "source": "note #断捨離",
+   "image": "https://assets.st-note.com/production/uploads/images/351030435/rectangle_large_type_2_f9bdf26f85a1ae6c2d242277fa420798.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-17T04:59:44+00:00",
+   "title_ja": "デジタル断捨離が進まない理由と対策",
+   "summary_ja": "筆者は部屋の物を大幅に手放し、車やブランド品を処分、スマホの通知もオフにしたが、メール・アプリ・写真などのデジタルデータは未整理のまま増え続けている。デジタル断捨離の壁とその対策を語る。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "スマホ",
+    "メール",
+    "アプリ",
+    "写真"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "35f0b65095a9d64e",
+   "url": "https://thesimplicityhabit.com/helpful-household-items",
+   "title_original": "10 Helpful Household Items That Can Do More Than You Think",
+   "source": "The Simplicity Habit",
+   "image": "https://thesimplicityhabit.com/wp-content/uploads/2026/12/horizontal-blog-post-2026-12-16T193729.121-1024x683.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-17T04:38:59+00:00",
+   "title_ja": "意外に活躍する10の家庭用品",
+   "summary_ja": "Cora Gold氏の寄稿で、キッチンの引き出しや浴室下、収納クローゼットに眠る10品を紹介。既存の道具を多用途に活かす方法で、無駄な購入を減らすヒントになる。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "キッチン用品",
+    "バス用品",
+    "収納用品"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "84aff0a6ac5deab5",
+   "url": "https://mainichi.jp/articles/20261217/pr2/00m/020/449000c",
+   "title_original": "年末の買い物、自分へのご褒美や掃除・断捨離がきっかけに｜Youth Now!が年末年始の消費判断を座談会で調査（PR TIMES）",
+   "source": "毎日新聞",
+   "image": "https://cdn.mainichi.jp/vol1/2026/12/17/20261217pr200m020449000p/0.png?1",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-17T03:53:26+00:00",
+   "title_ja": "年末の買い物はご褒美と断捨離が動機に",
+   "summary_ja": "Youth Now!の座談会調査によると、年末の消費は自分へのご褒美や掃除・断捨離がきっかけになるケースが増えている。若者の購買判断とミニマリズム志向が浮き彫りになった。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "084ed9cb83136633",
+   "url": "https://www.lifehacker.jp/article/2612-10-hacks-every-google-tasks-user-should-know",
+   "title_original": "Gmailの隅にあったGoogleのToDoリストが、いつの間にか本格派になってた",
+   "source": "ライフハッカー・ジャパン",
+   "image": "https://media.loom-app.com/loom/2026/12/16/0d18cae0-9a39-442c-a6ed-9f646c580084/original.png?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-17T03:00:00+00:00",
+   "title_ja": "Google TasksがGmailと連携した活用術10選",
+   "summary_ja": "Gmailの横に表示されるGoogleのToDoリストが独立アプリ化し、Gmailと連携できるようになった。タスク管理の効率を上げる10の具体的な使い方を紹介する。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "Google Tasks",
+    "Gmail"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "1edee10562327e8f",
+   "url": "https://note.com/novel_auklet8496/n/n1ae38ab21d56",
+   "title_original": "今年、使ってよかったお金・後悔したお金",
+   "source": "note #ミニマリスト",
+   "image": "https://assets.st-note.com/production/uploads/images/350977765/rectangle_large_type_2_6c182c14517fafe7f3ee218d1d249683.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-17T02:53:56+00:00",
+   "title_ja": "2023年の支出を振り返り「良かった」・「後悔」まとめ",
+   "summary_ja": "2023年の支出を振り返り、心から価値があったと感じた出費と、後悔した出費を一覧にした。具体例として旅行費や趣味への投資、日常の小さな買い物まで幅広く取り上げ、次年の予算策定に役立つ視点を提供する。",
+   "category": "お金・買い方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "f5973d0c5a3cde84",
+   "url": "https://minimalist-fudeko.com/travel-light-for-holiday",
+   "title_original": "実家にあるものは持たない。年末年始の帰省を身軽にする5つのコツ",
+   "source": "筆子ジャーナル",
+   "image": "https://minimalist-fudeko.com/wp-content/uploads/2026/12/JR-station.jpg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-17T00:10:31+00:00",
+   "title_ja": "年末年始の帰省や旅行の荷物をコンパクトにするコツ",
+   "summary_ja": "年末年始の帰省や旅行で荷物が大きくなりがちな人に向けて、持ち物を最小限にして身軽に移動するための5つのコツを紹介する記事。",
+   "category": "旅・持ち歩き",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
   {
    "id": "9634189b64e42cab",
    "url": "https://note.com/moco_8mini/n/n17e7d7abc921",
@@ -337,6 +451,27 @@
     "ウエス"
    ],
    "importance": 4
+  },
+  {
+   "id": "aaaab2a75687d670",
+   "url": "https://www.roomie.jp/2026/12/1957013",
+   "title_original": "挿せば電圧がわかって安心。Anker新作100W変換プラグが1万円切り",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/Amazon-16.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-16T23:15:05+00:00",
+   "title_ja": "Ankerの新作100W変換プラグを紹介する記事",
+   "summary_ja": "海外旅行時の充電器や変換プラグの持ち物をまとめたい人に向けた、電圧がわかる100W変換プラグの紹介です。複数の充電器をまとめる旅の道具として役立ちます。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "変換プラグ",
+    "充電器",
+    "スマホ",
+    "PC"
+   ],
+   "importance": 3
   },
   {
    "id": "bc863b6540140258",
@@ -391,6 +526,22 @@
     "モニター",
     "スマホ"
    ],
+   "importance": 3
+  },
+  {
+   "id": "5ce1e7a7580880a2",
+   "url": "https://note.com/sengyoshufu_haha/n/n7d31b7ff24e3",
+   "title_original": "こどものおもちゃ収納。わが家が大切にしているのは「片づけやすさ」より「遊びやすさ」",
+   "source": "note #持たない暮らし",
+   "image": "https://assets.st-note.com/production/uploads/images/350547267/rectangle_large_type_2_0813d2682fa128aacd329b3a1faa397d.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-16T22:00:00+00:00",
+   "title_ja": "子どものおもちゃ収納で大切にしていること",
+   "summary_ja": "子どものおもちゃ収納について、片づけやすさよりも遊びやすさを優先している家庭の考え方を紹介しています。",
+   "category": "部屋・収納",
+   "axis": "reduce",
+   "things": [],
    "importance": 3
   },
   {
@@ -511,6 +662,25 @@
    "importance": 3
   },
   {
+   "id": "4d38220925f3b48b",
+   "url": "https://monomax.jp/archives/377196",
+   "title_original": "【横向き寝でも耳が痛くなりにくい】Anker最新“寝ホン”が20%スリム化！片耳3gの二段構造＆ケースがいびきを検知して遮音する34,990円",
+   "source": "MonoMax",
+   "image": "https://monomax.jp/official/wp-content/uploads/2026/12/sleep-earbuds-side-sleeping.jpg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-16T13:00:26+00:00",
+   "title_ja": "耳が痛くなりにくいAnkerの最新寝ホン",
+   "summary_ja": "横向き寝でも耳が痛くなりにくく、片耳3gに軽量化されたAnkerの最新イヤホン。いびき検知機能付きのケースを備えている。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "イヤホン",
+    "ケース"
+   ],
+   "importance": 3
+  },
+  {
    "id": "b3fe5e74cc4d253c",
    "url": "https://tinyhousetalk.com/where-to-park-a-tiny-house",
    "title_original": "Where Do You Park a Tiny House? 17 People Explain",
@@ -614,6 +784,24 @@
     "服"
    ],
    "importance": 4
+  },
+  {
+   "id": "0968b341c4380fb7",
+   "url": "https://monomax.jp/archives/375768",
+   "title_original": "【上下3,780円リカバリーウェア、他社と何が違う？】コメリ新作を1週間着て寝た本音！寝返り快適＆足首が冷えない一般医療機器の実力",
+   "source": "MonoMax",
+   "image": "https://monomax.jp/official/wp-content/uploads/2026/12/IMG_9729_result.jpg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-16T11:00:41+00:00",
+   "title_ja": "コメリの新作リカバリーウェアを着た感想",
+   "summary_ja": "ホームセンターで購入できる上下セットのリカバリーウェアを1週間着用した感想。寝返りがしやすく足首が冷えない機能を持つ。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "リカバリーウェア"
+   ],
+   "importance": 3
   },
   {
    "id": "8fe05550a2ccc81c",
@@ -6421,27 +6609,6 @@
    "importance": 4
   },
   {
-   "id": "e3b044c4b48864ae",
-   "url": "https://note.com/mikina/n/n6486d68602ed",
-   "title_original": "庭付き一戸建ても高級車も、なくていい。幸せになるために、本当に必要なものを考えてみた。",
-   "source": "note #ミニマリスト",
-   "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/7d731e58af13b8b5e7758f56ed9acce161d1ca36.png",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-30T06:33:43+00:00",
-   "title_ja": "庭付き住宅や高級車は本当に必要か考える",
-   "summary_ja": "都内に庭付き一戸建てや血統種の大型犬、ピアノ、外車などを持つ環境で育った筆者が、これらが幸福に必須かどうかを見直し、必要最低限のものだけで生きる価値を語ります。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [
-    "庭付き一戸建て",
-    "高級車",
-    "大型犬",
-    "ピアノ"
-   ],
-   "importance": 5
-  },
-  {
    "id": "be7b67989a2ba8a7",
    "url": "https://monomax.jp/archives/374978",
    "title_original": "ワークマン「上下6,980円の暖かさ抜群セットアップ」裏アルミEXが体温を逃がさない着るサウナ、ファミマ“売り切れ続出”コンビニエンスウェア…ほか【コスパ最強ブランドの注目服の人気記事ランキングベスト3】（2026年10月版）",
@@ -6496,26 +6663,6 @@
     "山崎実業の浮かせる本棚"
    ],
    "importance": 3
-  },
-  {
-   "id": "117d46afafb0e4af",
-   "url": "https://note.com/kikumari_design/n/ne2ce006f5d04",
-   "title_original": "#85｜クリスマスツリーを手放す理由",
-   "source": "note #持たない暮らし",
-   "image": "https://assets.st-note.com/production/uploads/images/342280325/rectangle_large_type_2_63abb59e8ab120f6a96c776e3336b001.jpeg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-30T04:11:53+00:00",
-   "title_ja": "クリスマスツリーを手放した理由と暮らしの工夫",
-   "summary_ja": "筆者は季節のオーナメントを全て手放し、クリスマスツリー・雛人形・兜を置かない生活に。欲しいものだけを選ぶ基準とスペース設計を語る。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "クリスマスツリー",
-    "雛人形",
-    "兜"
-   ],
-   "importance": 4
   },
   {
    "id": "b9a4fa625f9a2a0c",
@@ -7146,149 +7293,6 @@
    "category": "手放す・捨て方",
    "axis": "reduce",
    "things": [],
-   "importance": 4
-  },
-  {
-   "id": "43eb2be410c4293f",
-   "url": "https://www.roomie.jp/2026/11/1939363",
-   "title_original": "スマホの背面はスッキリしたまま。この小さなリングが持ちやすさを変えてくれる",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/syantoconnectslim5.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-28T06:45:00+00:00",
-   "title_ja": "背面がスッキリするスマホリングで持ちやすさ向上",
-   "summary_ja": "背面を覆わないリングはMagSafe充電やクリアケースの装飾を妨げず、手に持つ感覚を向上させ、スマホをすっきり保てる。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "スマホリング"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "5951572c95ffcba4",
-   "url": "https://www.lifehacker.jp/article/2611-costorypo-menssabo-review1",
-   "title_original": "サンダル感覚でラクなのに本革素材で高級感も。大人のサボを試してみた",
-   "source": "ライフハッカー・ジャパン",
-   "image": "https://media.loom-app.com/loom/2026/11/12/3281a0ab-677e-4e03-9b6c-9ade52f90e8a/original.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-28T06:00:00+00:00",
-   "title_ja": "本革素材でラクに履ける大人のサボを試した話",
-   "summary_ja": "サンダル感覚で手軽に履ける本革素材のベーシックサボの履き心地や魅力を紹介。スニーカー以外の選択肢として日常使いできる一足をレビューしています。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "サボ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "938485c42ae225f0",
-   "url": "https://www.roomie.jp/2026/11/1939314",
-   "title_original": "ぬくぬく眠れて、洗濯機で丸洗い。冬の掛け布団はこれくらい気軽でいい",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/infinitywarm35.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-28T05:45:47+00:00",
-   "title_ja": "洗濯機で丸洗いできる冬のオールインワン掛け布団",
-   "summary_ja": "薄さと保温性を両立し、重ね掛け不要を目指したオールインワン掛け布団を紹介。冬の安眠を妨げない、洗濯機で丸洗いできる気軽な寝具の使い心地です。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "掛け布団"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "b1ca3e8443516162",
-   "url": "https://news.infoseek.co.jp/article/itmedia_nlab_4113969",
-   "title_original": "「10数年使って、また同じバッグを買いました」 モンベルの“30Lバックパック”が大好評 「自転車移動にも便利」「カバンを1つにまとめられた」",
-   "source": "Infoseek",
-   "image": "https://media.image.infoseek.co.jp/isnews/photos/itmedia_nlab/itmedia_nlab_4113969_0-enlarge.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-11-28T05:00:00+00:00",
-   "title_ja": "モンベル30Lバックパックを10年使い続け再購入",
-   "summary_ja": "同じモンベルの30Lバックパックを10年以上使い続け、再び同モデルを購入。自転車通勤にも便利で、荷物を一つにまとめられる点が評価され、ミニマリスト的に『1つのバッグで完結』という持ち物の減らし方の実例として注目された。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "モンベル30Lバックパック"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "520dab29d5c86a86",
-   "url": "https://news.yahoo.co.jp/profile/expert/comments/3df6c0b0-f457-46e5-a820-dca7f128bea3",
-   "title_original": "もうこれ以上は捨てられない…整理作業で手が止まったときにやるべきたったひとつのこと(シンプリストうた)へのコメント",
-   "source": "Yahoo!ニュース",
-   "image": "https://s.yimg.jp/images/news-web/versions/20261127-93b9b54/all/images/ogp_user_commentPerma.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-11-28T04:03:25+00:00",
-   "title_ja": "整理が止まったときの唯一の対処法",
-   "summary_ja": "整理作業でこれ以上捨てられないときに、唯一実行すべき行動を紹介。シンプリストうたに触れながら、思考を切り替えて手放しを続ける方法を提案している。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "7cb723fd19347c44",
-   "url": "https://freeyork.org/design/minimalist-christmas-ornaments",
-   "title_original": "Ferm Living’s Holly Leaves and Girard’s Brass Angel Keep Trees Quietly Pared Back",
-   "source": "freeyork",
-   "image": "https://freeyorkk.b-cdn.net/wp-content/uploads/2026/11/minimalist-christmas-ornaments-freeyork-1.jpg",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-28T01:38:40+00:00",
-   "title_ja": "控えめな装飾で空間を整えるホリー・リーブスとブラス・エンジェル",
-   "summary_ja": "洗練されたデザインのインテリア小物を活用し、空間の装飾を最小限に抑えてシンプルにまとめるアイデアの紹介。",
-   "category": "部屋・収納",
-   "axis": "own",
-   "things": [
-    "インテリア小物"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "130d4248b9b5d5af",
-   "url": "https://bemorewithless.com/weekend-favorites-november-28-2026/?adt_ei=%7B%7B+subscriber.email_address+%7D%7D",
-   "title_original": "emotional minimalism and 8 simple habits for better mornings",
-   "source": "Be More with Less",
-   "image": "https://bemorewithless.com/wp-content/uploads/2026/11/emotional-minimalism-image.png",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-28T01:13:17+00:00",
-   "title_ja": "感情のミニマリズムとより良い朝のための8つの習慣",
-   "summary_ja": "感情的なミニマリズムを取り入れ、より良い朝を迎えるために意識したい8つのシンプルな習慣について紹介している。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "5cd8665ecbaf0f3c",
-   "url": "https://minimalist-fudeko.com/use-what-you-have-before-buying",
-   "title_original": "丁寧な暮らしにあこがれて土鍋やせいろが欲しくなったら、今あるもので2週間試す",
-   "source": "筆子ジャーナル",
-   "image": "https://minimalist-fudeko.com/wp-content/uploads/2026/10/cook-rice.jpg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-28T00:10:23+00:00",
-   "title_ja": "丁寧な暮らしに憧れて道具を買う前に今あるもので試す方法",
-   "summary_ja": "土鍋やせいろなどの道具に憧れて買う前に、まずは今あるもので2週間試してみるという、物が増えるのを防ぐための考え方。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "土鍋",
-    "せいろ",
-    "保存瓶",
-    "リネンのふきん"
-   ],
    "importance": 4
   }
  ]
