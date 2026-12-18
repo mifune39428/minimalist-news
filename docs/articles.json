@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T13:32:45.302990+09:00",
+ "updated_at": "2026-12-18T21:14:38.668353+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,37 +27,38 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-12-18T13:34:05.537726+09:00",
+  "generated_at": "2026-12-18T21:19:38.126499+09:00",
   "days": 3,
   "period": "12月17日〜12月18日",
   "count": 45,
-  "reduce_count": 29,
-  "own_count": 16,
-  "overview": "12月17日〜18日に集まった45件の記事では、年末に向けた大掃除や不用品処分の具体的な手順をはじめ、デジタル環境や持ち物を最小限に絞るための実践的な工夫が多方面から語られています。",
-  "reduce": "年末の大掃除や引っ越しに向けた不用品の手放し方や、服・キッチンのストックを見直して暮らしを整える具体的な工夫が多く語られています。",
-  "own": "スマホやパソコンのデジタル環境、旅行や日常で使う軽量・多機能なガジェットやワードローブなど、効率よく暮らすための道具選びが紹介されています。",
+  "reduce_count": 26,
+  "own_count": 19,
+  "overview": "年末に向けた大掃除や不要品の処分方法、荷物を減らして身軽に暮らすための具体的な工夫や体験談が多く語られています。",
+  "reduce": "年末の大掃除やメルカリを活用した不用品処分、服やデジタルツールの減らし方など、手放すための具体的な手順や心構えの話題が多い。",
+  "own": "冬の寒さ対策や旅行の荷物を最小限にする防寒・高機能な愛用アイテム、効率的なデジタル・掃除ツールの実例が紹介されている。",
   "points": [
    {
-    "title": "年末の不用品処分と片付け",
-    "body": "大掃除で出てきた服や家電などの不用品をメルカリで売る手順や、粗大ごみの正しい出し方、年末の片付けを乗り切るための時短グッズや整理術が複数紹介されています。"
+    "title": "年末の不用品処分と売却",
+    "body": "大掃除で出てきた服や家電などの不要品をメルカリで売る手順や、粗大ごみを年内に正しく出すための具体的な注意点が解説されています。"
    },
    {
-    "title": "デジタル環境の整理術",
-    "body": "iPhoneやMacで情報ノイズと維持費を削る整理や、15年使ったブラウザからの乗り換え、メールやアプリといったデジタルデータの断捨離の壁と対策が語られています。"
+    "title": "服やコートの手放し基準",
+    "body": "季節ごとの服の総見直しや、数年着ていないコートを一度実際に着てみることで、迷いなく手放すための判断基準が紹介されています。"
    },
    {
-    "title": "カプセルワードローブ",
-    "body": "スタイリストが選んだ冬の必須アイテムや、服の数を減らして毎日の迷いをなくした体験談、8人家族で子ども服を少なくしてリビング収納にする工夫などが語られています。"
+    "title": "冬の防寒・旅の身軽化",
+    "body": "高機能な冬用インナーやサンダル、携帯洗濯バッグなどを活用し、旅行や日常の荷物を最小限に抑える工夫が語られています。"
    }
   ],
   "keywords": [
-   "ROOMIE"
+   "メルカリ",
+   "大掃除"
   ]
  },
  "things": [
   {
    "name": "服",
-   "count": 13
+   "count": 11
   },
   {
    "name": "スマホ",
@@ -76,20 +77,20 @@
    "count": 5
   },
   {
-   "name": "充電器",
-   "count": 5
-  },
-  {
    "name": "イヤホン",
-   "count": 4
-  },
-  {
-   "name": "タイニーハウス",
    "count": 4
   },
   {
    "name": "バッグ",
    "count": 4
+  },
+  {
+   "name": "充電器",
+   "count": 4
+  },
+  {
+   "name": "タイニーハウス",
+   "count": 3
   },
   {
    "name": "財布",
@@ -121,6 +122,10 @@
   },
   {
    "name": "トレーラー",
+   "count": 2
+  },
+  {
+   "name": "バッテリー",
    "count": 2
   },
   {
@@ -205,12 +210,10 @@
   "CubaHeadlines",
   "ElliotLakeToday.com",
   "FOX 5 DC",
-  "FOX21 News Colorado",
   "FUDGE.jp",
   "Facebook",
   "Fast Company（働き方）",
   "Funliday",
-  "Glamour",
   "Good Housekeeping",
   "HGTV",
   "HOLR Magazine",
@@ -226,6 +229,7 @@
   "LEE",
   "Lifehacker",
   "Lokmat Times",
+  "Los Angeles Times",
   "Martha Stewart",
   "Mathrubhumi English",
   "Matt D'Avella",
@@ -258,6 +262,7 @@
   "The New York Times",
   "The Simplicity Habit",
   "The Spruce",
+  "The i Paper",
   "Tiny House Talk",
   "Tokuno | Minimalist",
   "Travel + Leisure",
@@ -272,7 +277,6 @@
   "Yahoo!ニュース",
   "au Webポータル",
   "autoevolution",
-  "freeyork",
   "lee.hpplus.jp",
   "lovemoney.com",
   "mai minimalism",
@@ -282,22 +286,25 @@
   "note #持たない暮らし",
   "note #断捨離",
   "theopenpress.in",
-  "veranda.com",
+  "うにのゆるシンプルな暮らし",
   "ねとらぼ",
   "ぴーこ｜ゆるっとミニマルな日常",
   "やましたひでこ断捨離",
   "ウォーカープラス",
   "ウレぴあ総研",
   "ガジェット通信",
+  "サンレコ",
   "スポーツ報知",
   "ニコニコニュース",
   "ニッポン放送 ラジオAM1242+FM93",
   "ミニマリスト Nozomi",
   "ミニマリストK",
+  "ミニマリストsin",
   "ミニマリストしぶ",
   "ミニマリストじゅん",
   "ライフハッカー・ジャパン",
   "ライブドアニュース",
+  "レイの小さな暮らし",
   "千葉テレビ放送株式会社",
   "小さな暮らしノート",
   "早稲田大学",
@@ -310,6 +317,312 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "3d660a7d2799bd48",
+   "url": "https://note.com/sabasan_/n/ne47bcd9a3ffb",
+   "title_original": "今年、小さく手放したものたち｜大掃除いらずの暮らし方",
+   "source": "note #ミニマリスト",
+   "image": "https://assets.st-note.com/production/uploads/images/351730644/rectangle_large_type_2_0096d99e206daa3b0b2de153293f677e.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-18T12:11:29+00:00",
+   "title_ja": "大掃除不要の暮らし方：今年手放したもの",
+   "summary_ja": "著者は年末の大掃除をせず、今年は小さく手放すだけで済んだと語り、ゴミ袋を何袋も用意する必要がなかったことを紹介している。具体的に何を捨てたかは書かれていないが、物を減らすことで掃除の手間が減ったと実感した。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "641bc422f6441342",
+   "url": "https://note.com/suterumae_kiroku/n/n1aae5fd0f22c",
+   "title_original": "【番外編】親の家の不要品を預かって、メルカリに出してみた話",
+   "source": "note #断捨離",
+   "image": "https://assets.st-note.com/production/uploads/images/351536917/rectangle_large_type_2_c1282be2673ce61defbd70b33f72e95d.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-18T12:07:38+00:00",
+   "title_ja": "親の不要品をメルカリで売った体験",
+   "summary_ja": "家族の依頼で親の不要品を整理し、未使用の健康器具などをメルカリで出品。売れたら数千円程度と予想されたが、手放す過程を共有している。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "健康器具",
+    "メルカリ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "f9e498537b4bd8e9",
+   "url": "https://tinyhousetalk.com/entegra-coach-embark-electric-class-a-motorhome",
+   "title_original": "Entegra Coach Embark: A Range-Extended Electric Class A Motorhome",
+   "source": "Tiny House Talk",
+   "image": "https://tinyhousetalk.com/wp-content/uploads/2026/10/Entegra-Embark-Electric-Class-A-Exterior.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-18T12:00:00+00:00",
+   "title_ja": "エレクトリック・クラスAモーターホームの特徴",
+   "summary_ja": "31フィートのEntegra Coach Embarkは140kWhバッテリーと小型ガスレンジエクステンダーで約450マイル走行可能。車内はキングベッドと分割バスを備え、電動モーターホームとしてミニマルな旅を提案する。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "Entegra Coach Embark",
+    "バッテリー",
+    "ガスレンジエクステンダー"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "c234883d0bc5d44b",
+   "url": "https://www.roomie.jp/2026/12/1953656",
+   "title_original": "スマホ見て夜ふかししちゃう私。「就寝のスイッチ」として最適だったのは、イケアの隠れた名作でした",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/01044370-1-scaled.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-18T11:35:26+00:00",
+   "title_ja": "IKEAの隠れアイテムで就寝スイッチを作った話",
+   "summary_ja": "大阪在住のライターが、スマホの夜更かし防止策としてIKEAの目立たない収納をベッド横に設置し、就寝の合図として活用した方法を紹介している。",
+   "category": "心・習慣",
+   "axis": "own",
+   "things": [
+    "IKEAの収納"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "c4fbcae798dabe22",
+   "url": "https://travel.yahoo.com/advice/travel-tips/articles/11-things-retired-couples-suitcase-113400001.html",
+   "title_original": "11 Things in a Retired Couple's Suitcase That Give the Budget Away",
+   "source": "Yahoo",
+   "image": "https://s.yimg.com/lo/mysterio/api/e076aa3d652e6580ed466dc956d6641554237da81d9420f0eca276fcdf9788bc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftravelbinger_873%2F122f89b8dd844fba75011cea91435656.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-18T11:34:00+00:00",
+   "title_ja": "退職夫婦のスーツケースに入っていた11アイテム",
+   "summary_ja": "退職した夫婦が旅行用スーツケースに入れた11点の持ち物が、予算感や生活スタイルを露呈する内容として報じられた。具体的な品目は記事で明かされている。",
+   "category": "暮らしの実例",
+   "axis": "own",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "d7a0eb1d8c4b7860",
+   "url": "https://note.com/kurashi_solution/n/n2a17057c26c6",
+   "title_original": "来客用布団、年に数回しか使わないのに必要？帰省する側も知っておきたい布団レンタルという選択肢",
+   "source": "note #持たない暮らし",
+   "image": "https://assets.st-note.com/production/uploads/images/351709772/rectangle_large_type_2_2238c05045de5b308abeee6af6348f8e.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-18T11:30:50+00:00",
+   "title_ja": "来客用布団はレンタルで解決　所有せずに済む方法",
+   "summary_ja": "年に数回しか使わない来客用布団を購入せず、レンタルサービスを利用することで収納スペースを確保し、無駄な出費を抑える方法を紹介。布団の保管場所がない人や、急な来客にも柔軟に対応できる点を解説。",
+   "category": "部屋・収納",
+   "axis": "reduce",
+   "things": [
+    "布団"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "796f6c0b4b698b1b",
+   "url": "https://www.youtube.com/watch?v=FQFb3RfRet8",
+   "title_original": "【買わないチャレンジ成功？】製作・補修で案外なんとかなる",
+   "source": "レイの小さな暮らし",
+   "image": "https://i3.ytimg.com/vi/FQFb3RfRet8/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-18T11:30:14+00:00",
+   "title_ja": "買わないチャレンジで見えた自作・補修の活用法",
+   "summary_ja": "26歳の単身者が買い物を控え、壊れたものを自作・補修することで生活をシンプルに保つ挑戦とその結果を語る。実際に使用した工具や材料、失敗談も交えて、買わない暮らしのヒントを提供。",
+   "category": "暮らしの実例",
+   "axis": "reduce",
+   "things": [
+    "工具"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "0b252410912fc834",
+   "url": "https://www.youtube.com/watch?v=VdY3WnnfEvc",
+   "title_original": "【ミニマリスト】冬の愛用アイテム7選/高機能、コンパクト、見た目が綺麗",
+   "source": "ミニマリスト Nozomi",
+   "image": "https://i3.ytimg.com/vi/VdY3WnnfEvc/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-18T11:00:14+00:00",
+   "title_ja": "ミニマリストNozomiが選ぶ冬の愛用アイテム7選",
+   "summary_ja": "Nozomiは服3着、持ち物40個のミニマリスト生活を実践し、冬に活躍する高機能でコンパクトなアイテム7点を紹介。特にホカロン靴下ロングとインナーが人気だ。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "ホカロン靴下ロング",
+    "ホカロンインナー"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "af1ea9b1022bc88a",
+   "url": "https://www.youtube.com/watch?v=qrocj1-BC4w",
+   "title_original": "【前編】尾崎豊の死から2年…背負ってきたものを手放し、新たな人生を選んだ理由＜ゲスト：尾崎繁美さん＞",
+   "source": "やましたひでこ断捨離",
+   "image": "https://i2.ytimg.com/vi/qrocj1-BC4w/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-18T11:00:08+00:00",
+   "title_ja": "尾崎豊の死と手放しを語る前編",
+   "summary_ja": "ゲストの尾崎繁美さんが、尾崎豊の死をきっかけに背負ってきた執着を手放し、断捨離で部屋と心をすっきりさせた経緯を語る。オンラインサロンの紹介もある。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "d6bfaaedbb43ad27",
+   "url": "https://www.youtube.com/watch?v=j8YqWmoZEFM",
+   "title_original": "9割捨てても、欲は尽きない。ミニマリストの年末の暮らし整理｜買ってよかった家電",
+   "source": "ミニマリストsin",
+   "image": "https://i3.ytimg.com/vi/j8YqWmoZEFM/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-18T11:00:02+00:00",
+   "title_ja": "ミニマリストが選んだ年末のおすすめ家電と美容アイテム",
+   "summary_ja": "年末に9割の持ち物を手放したミニマリストが、残した買ってよかった家電や美容グッズを紹介。炊飯器や加湿器、カメラ機材など実用的なアイテムが中心だ。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "Panasonic IHジャー炊飯器",
+    "cado オートクリーン加湿器",
+    "SONY VLOGCAM ZV‑E10L",
+    "RODE VideoMicro II"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "597e1f21bca32284",
+   "url": "https://www.latimes.com/lifestyle/story/2026-12-18/1000-item-decluttering-home-challenge",
+   "title_original": "Get rid of 1,000 items in your home — it’s a radical life change",
+   "source": "Los Angeles Times",
+   "image": "https://ca-times.brightspotcdn.com/dims4/default/bae2c32/2147483647/strip/true/crop/2000x1050+0+142/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F9f%2Fdb%2F10ce1ba34861be6684bbc2bb9045%2Fmlambrick-latimes-declutter-crop.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-18T11:00:00+00:00",
+   "title_ja": "自宅の1000点を手放す―激しい生活変化",
+   "summary_ja": "自宅の約1,000点の持ち物を手放す取り組みと、生活が激変した体験談を紹介。手放す基準や具体的な手順、減らした結果の変化についても語られます。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "aed035eb788c08c1",
+   "url": "https://www.roomie.jp/2026/12/1956002",
+   "title_original": "ポタ電でも長時間使えるヒーター。防災、キャンプ、家の中と毎日活躍中です",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/R0001808-scaled.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-18T10:30:48+00:00",
+   "title_ja": "ポタ電で長時間使えるヒーター：防災・キャンプ・自宅で活躍",
+   "summary_ja": "アメリカ在住の舟津カナさんは、ポタ電で長時間稼働できるヒーターを防災やキャンプ、室内の毎日で活用しており、実際の使用感や利点を詳しく紹介しています。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "ヒーター",
+    "ポタ電"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "4ed7d606ba5364a8",
+   "url": "https://www.roomie.jp/2026/12/1953813",
+   "title_original": "冬の「ちょっとそこまで」が変わった。NANGA×SUBUの「ぽかぽかサンダル」が手放せない",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261210_subu_09.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-18T10:00:43+00:00",
+   "title_ja": "NANGA×SUBUのぽかぽかサンダルが手放せない理由",
+   "summary_ja": "フリーライターのSUMA‑KYOさんは、冬に最適なNANGA×SUBUの『ぽかぽかサンダル』を実際に使用し、その保温性と携帯性から手放せないと語っています。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "ぽかぽかサンダル"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "ea6668dacc5d04c9",
+   "url": "https://news.nicovideo.jp/watch/nw20147024?news_ref=topiclist",
+   "title_original": "ダイソーのつっぱり棒をザルに立てると…… クリスマスぴったりの“じゃない使い方“に「片付けもラク」「凄いです!!」",
+   "source": "ニコニコニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-18T10:00:41+00:00",
+   "title_ja": "ダイソーのつっぱり棒で作るクリスマス用ザルの活用法",
+   "summary_ja": "ダイソーのつっぱり棒をクリスマス用のザルとして活用すると、片付けが楽になると話題に。簡単に組み立てられ、季節の飾り付けにも便利です。",
+   "category": "部屋・収納",
+   "axis": "own",
+   "things": [
+    "つっぱり棒",
+    "ザル"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "d6ff164c71d8d148",
+   "url": "https://www.youtube.com/watch?v=MuETYROZ4DQ",
+   "title_original": "【捨て活】モヤモヤする服は全部手放す｜クローゼットの見直し｜ゆるミニマリストの30代一人暮らし",
+   "source": "うにのゆるシンプルな暮らし",
+   "image": "https://i2.ytimg.com/vi/MuETYROZ4DQ/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-18T10:00:33+00:00",
+   "title_ja": "服の断捨離でモヤモヤ解消 30代一人暮らしの実録",
+   "summary_ja": "30代の一人暮らしユーチューバーが、夏服・秋服・冬服・アウターを季節ごとに一枚ずつ見直し、捨てるか残すか悩みながら全服を手放す過程を公開した。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "夏服",
+    "秋服",
+    "冬服",
+    "アウター"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "548c4dc276631bb6",
+   "url": "https://www.snrec.jp/entry/ex/column/dtmer-ep4-part2",
+   "title_original": "「今日使うツールは1つだけ」！ “知識のメタボ”を解消する断捨離術｜連載「挫折するDTMer、完成させるDTMer」第4話・後編",
+   "source": "サンレコ",
+   "image": "https://cdn.image.st-hatena.com/image/scale/5db66f502f20b2357a9f80cc2b2fa1b487b2631b/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fr%2Frittor_snrec%2F20261217%2F20261217183335.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-18T10:00:00+00:00",
+   "title_ja": "知識メタボ解消 ツールを1つだけに絞る術",
+   "summary_ja": "『今日使うツールは1つだけ』というテーマで、情報過多を防ぐためにデジタルツールを一つに絞る方法と実践例が紹介された。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "8a9cb8a6fd6a1cb0",
+   "url": "https://inews.co.uk/inews-lifestyle/25-years-decluttering-homes-six-rules-chaotic-house-4961851",
+   "title_original": "I’ve spent 25 years decluttering homes – my six rules for rescuing a chaotic house",
+   "source": "The i Paper",
+   "image": "https://inews.co.uk/wp-content/uploads/2026/12/SEI_324329904.jpg?crop=7px,0px,1911px,1080px&resize=1200,675",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-18T06:00:00+00:00",
+   "title_ja": "25年間片付けを続けた専門家の6つのルール",
+   "summary_ja": "長年多くの家を片付けてきた専門家が、散らかった家を立て直すための6つのルールを紹介しています。実践的な片付けの考え方が学べる内容です。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
   {
    "id": "9fdff7fc7992d39b",
    "url": "https://note.com/chatoranekotatsu/n/nafd34f3d68ae",
@@ -568,6 +881,22 @@
    "summary_ja": "スタイリスト4人が選んだ冬のカプセルワードローブ用15点の必須アイテムを紹介。シンプルに揃える指針になる。",
    "category": "服・ファッション",
    "axis": "own",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "fbb8ce5e8d31747b",
+   "url": "https://nosidebar.com/7-ways-to-feel-holiday-joy-absolutely-free",
+   "title_original": "7 Ways to Feel Holiday Joy, Absolutely Free!",
+   "source": "No Sidebar",
+   "image": "https://nosidebar.com/wp-content/uploads/ahmed-tVJSij2HkK8-unsplash1-scaled.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-17T15:00:00+00:00",
+   "title_ja": "お金をかけずに休日の喜びを感じる7つの方法",
+   "summary_ja": "混雑した店舗での買い物から離れ、お金を使わずに心穏やかな休日を楽しむためのアプローチについて紹介しています。",
+   "category": "心・習慣",
+   "axis": "reduce",
    "things": [],
    "importance": 3
   },
@@ -5946,22 +6275,6 @@
    "importance": 3
   },
   {
-   "id": "7a17d919551511b1",
-   "url": "https://note.com/rika_vacances/n/n97c03ef07aaa",
-   "title_original": "「もっと」の欲は尽きない、無限のループ",
-   "source": "note #ミニマリスト",
-   "image": "https://assets.st-note.com/production/uploads/images/342343390/rectangle_large_type_2_b2881d81733d5c28342a394fa3994a54.jpg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-04T07:21:01+00:00",
-   "title_ja": "「もっと」という尽きない欲のループに気づいた話",
-   "summary_ja": "好きなことややりたい物を手に入れてもなぜか満たされない状態について、バカンスを始めた自身の変化を振り返りながら、欲との向き合い方や心の持ちようのヒントを探る。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
    "id": "03e69ee200e5bd38",
    "url": "https://www.roomie.jp/2026/12/1944245",
    "title_original": "これはキーホルダー？ いいえ、CIOの3in1充電器です",
@@ -6115,25 +6428,6 @@
    "axis": "reduce",
    "things": [],
    "importance": 3
-  },
-  {
-   "id": "a3f9ba5cb152bf47",
-   "url": "https://note.com/light_jacana444/n/ncf3f5d1acf42",
-   "title_original": "服の黒歴史3つ。失敗の原因は理想と現実のギャップでした",
-   "source": "note #少ない服で暮らす",
-   "image": "https://assets.st-note.com/production/uploads/images/344474987/rectangle_large_type_2_e7ef2e0c510ca6b7105931c8b0db9c01.jpeg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-04T00:59:27+00:00",
-   "title_ja": "年間10着で暮らす人が振り返る服の買い物の失敗談",
-   "summary_ja": "年間10着前後の服で暮らす執筆者が、理想と現実のギャップで買ってしまったスーツや専用の服などの黒歴史を振り返る。服に頼らない現在の考え方を紹介している。",
-   "category": "服・ファッション",
-   "axis": "reduce",
-   "things": [
-    "スーツ",
-    "服"
-   ],
-   "importance": 4
   },
   {
    "id": "587ce53c204fdf04",
@@ -7001,279 +7295,6 @@
     "Cotopaxi Allpa 42L",
     "バックパック"
    ],
-   "importance": 3
-  },
-  {
-   "id": "2a07780ef61671d4",
-   "url": "https://www.southernliving.com/things-you-should-declutter-every-december-12278339",
-   "title_original": "17 Things Experts Say You Should Declutter Every December",
-   "source": "Southern Living",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-30T21:00:00+00:00",
-   "title_ja": "12月に専門家が片づけを勧める17の物",
-   "summary_ja": "年末の12月に、家のなかを見直して片づけるべき17のアイテムについて専門家が解説している記事です。定期的な整理整頓のヒントになります。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "b15e55dbb4b100f5",
-   "url": "https://www.bhg.com/reverse-advent-calendar-decluttering-12274469",
-   "title_original": "Declutter Before Christmas with the Reverse Advent Calendar Method",
-   "source": "Better Homes & Gardens",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-30T20:08:00+00:00",
-   "title_ja": "クリスマス前に実践できる逆アドベントカレンダーの手法",
-   "summary_ja": "クリスマス前の時期を活用し、日々の片付けや整理整頓を進めていくためのアイデアについての記事。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "6c678b3cbaf2b6ab",
-   "url": "https://www.veranda.com/decorating-ideas/advice-from-designers/a74415250/best-things-to-get-rid-of-declutter-december-2026",
-   "title_original": "7 Things Professional Organizers Want You to Get Rid of Before the New Year",
-   "source": "veranda.com",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/tug-rice-holiday-cocktail-party-living-room-6705787e934eb.jpg?crop=1xw:0.624xh;0xw,0.311xh&resize=1200:*",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-30T19:16:08+00:00",
-   "title_ja": "プロが教える年末に手放すべき7つのアイテム",
-   "summary_ja": "プロの整理収納アドバイザーが、新年を迎える前に家から処分することを勧めている7つの物についての解説。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "9b009ac68bd2f2a0",
-   "url": "https://www.fox21news.com/living-local/organization-tips-from-the-simple-sort",
-   "title_original": "Organization tips from The Simple Sort",
-   "source": "FOX21 News Colorado",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-30T18:56:26+00:00",
-   "title_ja": "専門家が教える部屋の整理整頓と片付けのコツ",
-   "summary_ja": "専門家による、日々の生活空間をすっきりと整えるための具体的な整理整頓のヒント。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "47db377ec000bc9e",
-   "url": "https://www.roomie.jp/2026/11/1942849",
-   "title_original": "お札を折らずに持てるのに、バッグでかさばりにくい長財布",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/carcru1.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-30T06:45:41+00:00",
-   "title_ja": "かさばらない長財布『carcru』の特徴",
-   "summary_ja": "レジで財布を開くときのカード探し時間を減らす、扇形カードホルダーを備えたcarcruの長財布は、お札を折らずに入れられ、バッグの中でもかさばらないコンパクトさが魅力です。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "carcru 長財布"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "be7b67989a2ba8a7",
-   "url": "https://monomax.jp/archives/374978",
-   "title_original": "ワークマン「上下6,980円の暖かさ抜群セットアップ」裏アルミEXが体温を逃がさない着るサウナ、ファミマ“売り切れ続出”コンビニエンスウェア…ほか【コスパ最強ブランドの注目服の人気記事ランキングベスト3】（2026年10月版）",
-   "source": "MonoMax",
-   "image": "https://monomax.jp/official/wp-content/uploads/2026/11/IMG_4185_result.webp",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-30T06:00:54+00:00",
-   "title_ja": "6,980円で暖かさ抜群のワークマンセットアップ",
-   "summary_ja": "ワークマンの裏アルミEX素材上下セットは、体温を逃がさず着るサウナ感覚の防寒ができ、上下合わせて6,980円というコストパフォーマンスの高さが評価されています。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "ワークマン セットアップ",
-    "裏アルミEX"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "2585a54cc7921e98",
-   "url": "https://www.roomie.jp/2026/11/1939922",
-   "title_original": "リビングに放置される家族のリュック…。山崎実業のハンガーで片付けのハードルが下がったよ",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/389f343d697dbb941dff37eea7bb01b1-1.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-30T06:00:28+00:00",
-   "title_ja": "リュックをハンガーで片付けた体験",
-   "summary_ja": "50歳のhacoさんは、山崎実業のハンガーを使い、リビングに放置されていた家族のリュックを整理。ハンガー導入で片付けのハードルが下がり、すっきりした暮らしを実感した。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [
-    "山崎実業のハンガー",
-    "リュック"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "8fab039007f7076b",
-   "url": "https://www.roomie.jp/2026/11/1942303",
-   "title_original": "山崎実業の「浮かせる本棚」で、日記・読書が続けられるようになった！",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/11070_main_image4-1.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-30T05:00:55+00:00",
-   "title_ja": "浮かせる本棚で読書習慣が続く",
-   "summary_ja": "シンプリストのライターが山崎実業の浮かせる本棚を導入。床スペースを取らず本や日記を整理でき、テレワークと子育ての合間に読書が続けやすくなった。",
-   "category": "部屋・収納",
-   "axis": "own",
-   "things": [
-    "山崎実業の浮かせる本棚"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "b9a4fa625f9a2a0c",
-   "url": "https://news.nicovideo.jp/watch/nw20045866?news_ref=60_60",
-   "title_original": "セカストで冬服“4着”を買った30代女性→コーデを見ると…… 総額3900円と思えぬ姿に「凄すぎる」「真似したいです」",
-   "source": "ニコニコニュース",
-   "image": "",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-11-30T01:45:31+00:00",
-   "title_ja": "30代女性が冬服4着で総額3900円のコーデを披露",
-   "summary_ja": "30代女性がセカストで選んだ冬服4着は総額3900円。見た目は高級感があり、少ないアイテムでコーデを完成させた点が話題に。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "379a86fe936c0398",
-   "url": "https://nlab.itmedia.co.jp/cont/articles/4113774/amp",
-   "title_original": "冬服“4着”の30代女性→総額3900円と思えぬコーデに「凄すぎる」「真似したいです」（1/3） | 女性 ねとらぼ",
-   "source": "ねとらぼ",
-   "image": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/11/1795647781_resized_image.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-11-30T01:45:00+00:00",
-   "title_ja": "冬服4着で3900円コーデ（1/3）— ねとらぼが紹介",
-   "summary_ja": "ねとらぼは、同じ30代女性が選んだ冬服4着・総額3900円のコーデを写真付きで紹介。シンプルながらもおしゃれな組み合わせが注目を集めている。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "3cd20e137f461cd5",
-   "url": "https://www.southernliving.com/organizing-habits-causing-clutter-12287367",
-   "title_original": "7 Organizing Habits That Are Actually Making Your Home More Cluttered",
-   "source": "Southern Living",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-30T01:35:00+00:00",
-   "title_ja": "家の中がかえって散らかる、7つの片づけ習慣",
-   "summary_ja": "よかれと思って続けている片づけや整理の習慣が、実はかえって家の中を散らかしてしまう原因になっている事例について紹介しています。日々のルーティンや収納のやり方を見直すためのヒントが得られます。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "812766d8d261d967",
-   "url": "https://www.newsbreak.com/decluttering-mom-311255187/5037312861371-professional-organizer-says-her-favorite-product-costs-1-then-packs-photos-snacks-a-first-aid-kit-and-chargers-into-it-because-the-amount-of-things-i-store-in-this-will-blow-your-mind",
-   "title_original": "Professional Organizer Says Her Favorite Product Costs $1 Then Packs Photos, Snacks, A First Aid Kit And Chargers Into It Because The Amount Of Things I Store In This Will Blow Your Mind",
-   "source": "NewsBreak: Local News & Alerts",
-   "image": "https://img.particlenews.com/img/id/0qcvmY_1HZiH6Bu00",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-30T00:18:07+00:00",
-   "title_ja": "プロの整理士が愛用する、1ドルの収納アイテム",
-   "summary_ja": "プロの整理収納アドバイザーが愛用している、わずか1ドルの便利な収納グッズを紹介しています。写真やスナック、救急セット、充電器などをまとめてコンパクトに収める具体的な活用法がわかります。",
-   "category": "部屋・収納",
-   "axis": "own",
-   "things": [
-    "救急セット",
-    "充電器"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "6f95a5188dadd0b2",
-   "url": "https://www.glamour.com/story/winter-capsule-wardrobe-for-women",
-   "title_original": "Meet the 11-Item Winter Capsule Wardrobe I Swear By",
-   "source": "Glamour",
-   "image": "https://media.glamour.com/photos/690b9a0e6eabf4b52502d07b/16:9/w_1280,c_limit/2203886332",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-29T15:53:05+00:00",
-   "title_ja": "11着のアイテムで乗り切る冬のカプセルワードローブ",
-   "summary_ja": "厳選した11着の服だけで冬のコーディネートを組み立てる、ミニマリストのワードローブ紹介。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "服"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "13c1e30281a55204",
-   "url": "https://thesimplicityhabit.com/7-calm-habits-have-more-balance",
-   "title_original": "7 Calm Habits to Help You Have a More Balanced Life",
-   "source": "The Simplicity Habit",
-   "image": "https://thesimplicityhabit.com/wp-content/uploads/2023/12/14-1024x683.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-29T15:30:03+00:00",
-   "title_ja": "穏やかな心と暮らしを取り戻す7つの日常習慣",
-   "summary_ja": "日常のストレスを減らし、バランスの取れた生活を送るための習慣を提案。健康管理の日課だけでなく、部屋を片付ける習慣などを日々の暮らしに取り入れることで、身の回りと心を心地よく整える考え方を紹介している。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "521211468736269c",
-   "url": "https://freeyork.org/art/minimalist-rural-landscape-paintings",
-   "title_original": "Igor Kuzmenko Shrinks Rural Life to Tiny Houses Under Vast Violet Skies",
-   "source": "freeyork",
-   "image": "https://freeyorkk.b-cdn.net/wp-content/uploads/2026/11/minimalist-rural-landscape-paintings-freeyork-1.jpg",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-29T15:17:57+00:00",
-   "title_ja": "田舎暮らしをタイニーハウスへと収縮させた生活実例",
-   "summary_ja": "生活の規模を縮小し、タイニーハウスを活用したシンプルな田舎暮らしを実践する事例。住まいや所有物をコンパクトにまとめることで、自然に囲まれた静かな暮らしを実現する選択肢を示している。",
-   "category": "暮らしの実例",
-   "axis": "reduce",
-   "things": [
-    "タイニーハウス"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "64d50578ad88e063",
-   "url": "https://www.housebeautiful.com/lifestyle/organizing-tips/a74522486/holiday-decluttering-tips-guests",
-   "title_original": "5 Places to Declutter Before Holiday Guests Arrive, According to Pro Organizers",
-   "source": "House Beautiful",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/1cf15d0b-0192-4777-b0eb-6b12f374531f.jpeg?crop=1xw:0.375xh;0xw,0.306xh&resize=1200:*",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-29T13:03:53+00:00",
-   "title_ja": "休日の来客前に整理整頓しておくべき5つの場所",
-   "summary_ja": "専門家が提案する、休日の来客前に整理整頓しておくべき5つの場所についての記事。散らかりやすいエリアをあらかじめ見直すことで、ゲストを気持ちよく迎えるためのポイントを解説している。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [],
    "importance": 3
   }
  ]
