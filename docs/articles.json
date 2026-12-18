@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T06:55:09.703708+09:00",
+ "updated_at": "2026-12-18T13:32:45.302990+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,48 +27,44 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-12-18T06:56:53.045306+09:00",
+  "generated_at": "2026-12-18T13:34:05.537726+09:00",
   "days": 3,
-  "period": "12月16日〜12月18日",
+  "period": "12月17日〜12月18日",
   "count": 45,
-  "reduce_count": 31,
-  "own_count": 14,
-  "overview": "年末に向けた自宅の片付けや不用品処分の具体的な手順、荷物をコンパクトにする旅の工夫や持ち物の見直し方法が多数語られています。",
-  "reduce": "年末の大掃除や引っ越しに向けた手放し方のコツをはじめ、お坊さんの教えやシニア世代の基準など、スムーズに物を減らす方法が紹介されています。",
-  "own": "冬の旅行を身軽にするワードローブや、ガジェット・掃除用具など、日々の暮らしや移動を快適にする機能的なアイテム選びが語られています。",
+  "reduce_count": 29,
+  "own_count": 16,
+  "overview": "12月17日〜18日に集まった45件の記事では、年末に向けた大掃除や不用品処分の具体的な手順をはじめ、デジタル環境や持ち物を最小限に絞るための実践的な工夫が多方面から語られています。",
+  "reduce": "年末の大掃除や引っ越しに向けた不用品の手放し方や、服・キッチンのストックを見直して暮らしを整える具体的な工夫が多く語られています。",
+  "own": "スマホやパソコンのデジタル環境、旅行や日常で使う軽量・多機能なガジェットやワードローブなど、効率よく暮らすための道具選びが紹介されています。",
   "points": [
    {
-    "title": "年末の片付けと不用品処分",
-    "body": "大掃除や引っ越しに向けて、自治体の回収スケジュール確認や売る・譲る選択肢を踏まえた不用品処分の手順が解説されています。また整理収納アドバイザーが年内に見直すべき3つのものを紹介し、年末に慌てないための工夫が語られています。"
+    "title": "年末の不用品処分と片付け",
+    "body": "大掃除で出てきた服や家電などの不用品をメルカリで売る手順や、粗大ごみの正しい出し方、年末の片付けを乗り切るための時短グッズや整理術が複数紹介されています。"
    },
    {
-    "title": "旅や移動の荷物コンパクト化",
-    "body": "冬の旅行や年末年始の帰省で荷物を最小限にするため、8つのアイテムによるカプセルワードローブや携帯洗濯バッグ、100W変換プラグを活用して身軽に移動するコツが紹介されています。"
+    "title": "デジタル環境の整理術",
+    "body": "iPhoneやMacで情報ノイズと維持費を削る整理や、15年使ったブラウザからの乗り換え、メールやアプリといったデジタルデータの断捨離の壁と対策が語られています。"
    },
    {
-    "title": "日々の暮らしを整える道具選び",
-    "body": "電子レンジ専用土鍋やカラビナバッグフック、Ankerの電源タップや変換プラグなど、日常や外出時の不便を解消して家の中や持ち物をすっきりとさせるアイテムが紹介されています。"
+    "title": "カプセルワードローブ",
+    "body": "スタイリストが選んだ冬の必須アイテムや、服の数を減らして毎日の迷いをなくした体験談、8人家族で子ども服を少なくしてリビング収納にする工夫などが語られています。"
    }
   ],
   "keywords": [
-   "年末",
-   "片付け",
-   "持ち物",
-   "道具",
-   "旅行"
+   "ROOMIE"
   ]
  },
  "things": [
   {
    "name": "服",
-   "count": 11
+   "count": 13
   },
   {
    "name": "スマホ",
    "count": 9
   },
   {
-   "name": "タイニーハウス",
+   "name": "iPhone",
    "count": 6
   },
   {
@@ -84,11 +80,11 @@
    "count": 5
   },
   {
-   "name": "iPhone",
+   "name": "イヤホン",
    "count": 4
   },
   {
-   "name": "イヤホン",
+   "name": "タイニーハウス",
    "count": 4
   },
   {
@@ -104,6 +100,10 @@
    "count": 3
   },
   {
+   "name": "Android",
+   "count": 2
+  },
+  {
    "name": "MegaRuler",
    "count": 2
   },
@@ -113,10 +113,6 @@
   },
   {
    "name": "キッチン",
-   "count": 2
-  },
-  {
-   "name": "ショルダーバッグ",
    "count": 2
   },
   {
@@ -152,6 +148,10 @@
    "count": 2
   },
   {
+   "name": "家電",
+   "count": 2
+  },
+  {
    "name": "懐中電灯",
    "count": 2
   },
@@ -164,11 +164,11 @@
    "count": 2
   },
   {
-   "name": "無印良品",
+   "name": "本",
    "count": 2
   },
   {
-   "name": "薪ストーブ",
+   "name": "無印良品",
    "count": 2
   },
   {
@@ -263,6 +263,7 @@
   "Travel + Leisure",
   "Treeline Review",
   "Upworthy",
+  "WCVB",
   "WIRED",
   "WTOP News",
   "Who What Wear",
@@ -309,6 +310,187 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "9fdff7fc7992d39b",
+   "url": "https://note.com/chatoranekotatsu/n/nafd34f3d68ae",
+   "title_original": "年末の大掃除で出た不用品をメルカリで売る｜月3万円を目指す出品文テンプレ30本＋写真・価格設定の7ステップ",
+   "source": "note #断捨離",
+   "image": "https://assets.st-note.com/production/uploads/images/351522105/rectangle_large_type_2_bceb4902b7e13ddd57617bceb322da16.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-18T04:28:13+00:00",
+   "title_ja": "大掃除の不用品をメルカリで売る7ステップと売れ筋",
+   "summary_ja": "大掃除で出てきた服や本、家電などの不用品をメルカリで売るための手順や、売りやすい品目のチェックリストを解説。価格設定や出品時の工夫を紹介している。",
+   "category": "お金・買い方",
+   "axis": "reduce",
+   "things": [
+    "服",
+    "本",
+    "家電",
+    "ブランド品"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "acc39ed6e0b74253",
+   "url": "https://note.com/juicy_zinnia2793/n/ndc231c1daa37",
+   "title_original": "ガジェットもサブスクも「最小限」が一番快適。iPhoneとMacだけで完結させ、情報ノイズとお金を同時に削るデジタル整理術",
+   "source": "note #ミニマリスト",
+   "image": "https://assets.st-note.com/production/uploads/images/351514540/rectangle_large_type_2_886b7e0812d00672b3f8cebb5bd6aac7.jpg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-18T04:11:29+00:00",
+   "title_ja": "iPhoneとMacだけで完結させるデジタル環境の整理術",
+   "summary_ja": "ガジェットやサブスクを最小限に絞り、情報ノイズと維持費を削るデジタル整理術。本当に必要なものだけに絞ったシンプルな環境のルールを紹介している。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "iPhone",
+    "Mac",
+    "タブレット",
+    "スピーカー"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "9694c9cac287dad9",
+   "url": "https://topics.smt.docomo.ne.jp/article/fanfunfukuoka/life/fanfunfukuoka-342343",
+   "title_original": "【がんばらない大掃除】年末の片付けが楽しくなる5つの作戦！ 時短グッズ＆プロに頼る賢い整理術",
+   "source": "ｄメニューニュース",
+   "image": "https://img.topics.smt.news.goo.ne.jp/picture/fanfunfukuoka/m_fanfunfukuoka-342343.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-18T01:30:00+00:00",
+   "title_ja": "年末の片付けが楽しくなる5つの作戦と整理術",
+   "summary_ja": "年末の大掃除をがんばらずに乗り切るための時短グッズやプロの整理術を活用した片付けの作戦について紹介している。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "dc27571596517e30",
+   "url": "https://note.com/puri812/n/nc98abad3815c",
+   "title_original": "服を減らしたら、着る服がないという悩みがなくなった。",
+   "source": "note #少ない服で暮らす",
+   "image": "https://assets.st-note.com/production/uploads/images/350954190/rectangle_large_type_2_c8dbca712c63e1633f707913779cb907.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-18T00:59:35+00:00",
+   "title_ja": "服を減らしたら迷いがなくなった人の話",
+   "summary_ja": "服の数を減らしたことで、何を着たらいいか分からないという毎日の悩みから解放された人のライフスタイルに関する体験談です。",
+   "category": "服・ファッション",
+   "axis": "reduce",
+   "things": [
+    "服"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "4e250acc5165602c",
+   "url": "https://news.livedoor.com/article/detail/33089952",
+   "title_original": "部屋着と下着は何枚あれば足りる？元汚部屋の40代女性のリアルな暮らし",
+   "source": "ライブドアニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-18T00:30:00+00:00",
+   "title_ja": "部屋着と下着の適正量を見直した生活",
+   "summary_ja": "元汚部屋出身の40代女性が、部屋着や下着を何枚持てば足りるのかを見直したリアルな暮らしぶりを紹介している記事です。",
+   "category": "服・ファッション",
+   "axis": "reduce",
+   "things": [
+    "部屋着",
+    "下着"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "cd959ad402ada809",
+   "url": "https://minimalist-fudeko.com/let-go-of-old-coats",
+   "title_original": "「まだ着られる」コートの捨てどき。この冬、一度着て出かければわかる",
+   "source": "筆子ジャーナル",
+   "image": "https://minimalist-fudeko.com/wp-content/uploads/2026/11/many-outers.jpg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-18T00:10:30+00:00",
+   "title_ja": "着れなくなったコートの手放しタイミング",
+   "summary_ja": "クローゼットに眠る数年未使用のコートを、まず一度だけ外出して着てみる。着心地や着回しがなければ手放す基準として活用できると筆者は提案している。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "コート"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "c5fcd6231ecafd0f",
+   "url": "https://news.yahoo.co.jp/articles/4b4dab511db4c78a7b20d2624c22ed793b35d58a",
+   "title_original": "年内は「食料品を買い足さない」と決めた41歳元TBSアナ。パンパンの冷凍庫を整理して気づいたこと（女子SPA！）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015002-jspa-000-1-view.jpg?exp=10800",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-17T23:46:32+00:00",
+   "title_ja": "食料品を買わないと決めた元アナの冷凍庫整理",
+   "summary_ja": "41歳の元TBSアナウンサーが『食料品を買い足さない』と宣言し、冷凍庫の整理を通じて余剰在庫の実態と節約効果を実感した経緯を報じる。",
+   "category": "キッチン・食",
+   "axis": "reduce",
+   "things": [
+    "冷凍庫"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "e16d6fe7d4e1b2bb",
+   "url": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler",
+   "title_original": "The Gear That’s Helping Me Become a Minimalist Traveler",
+   "source": "WIRED",
+   "image": "https://media.wired.com/photos/6b24687ca270127231ddec8a/191:100/w_1280,c_limit/The-Gear-That%E2%80%99s-Helping-Me-Become-a-Minimalist-Traveler.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-17T23:18:00+00:00",
+   "title_ja": "ミニマリスト旅行者が選ぶ必携ギア",
+   "summary_ja": "WIREDの海外記事で、ミニマリスト旅行を実現するために筆者が実際に使用している数点の軽量・多機能な旅用品を紹介し、所有物を最小限に抑えるポイントを解説している。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "7df7fb6a16f91f40",
+   "url": "https://www.roomie.jp/2026/12/1957041",
+   "title_original": "掃除機もエアダスターも出さずに済む。サンワの新作2WAYハンディクリーナーで完結",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/Amazon-1-6.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-17T23:15:12+00:00",
+   "title_ja": "サンワ2WAYハンディクリーナーで掃除を一本化",
+   "summary_ja": "サンワサプライ新作のハンディクリーナー『200‑CDVC003』は最大21,000Paの吸引力とエアダスター機能を併せ持ち、掃除機やエアダスターを別々に出す手間を省くとROOMIEが評価している。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "サンワ 2WAYハンディクリーナー"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "5e4e40ed8f3c79e5",
+   "url": "https://www.wcvb.com/article/ted-reinstein-meets-monks-living-a-simple-life-in-weston-vermont/74736360",
+   "title_original": "Ted Reinstein meets monks living a simple life in Weston, Vermont",
+   "source": "WCVB",
+   "image": "https://kubrick.htvapps.com/vidthumb/a01c4bd4-436f-496a-82a1-f3d92e6041a7/7cd27043-4644-4634-8147-bb58744dafec.jpg?crop=1.00xw%3A1.00xh%3B0%2C0&resize=1200%3A*",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-17T21:56:00+00:00",
+   "title_ja": "バーモント州でシンプルな生活を送る修道士たち",
+   "summary_ja": "アメリカ・バーモント州で質素でシンプルな生活を実践している修道士たちの暮らしぶりを紹介する内容です。ミニマルな生き方の参考になります。",
+   "category": "暮らしの実例",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
   {
    "id": "6833f9a9b4b7e3d9",
    "url": "https://note.com/guppy2615/n/n09cb2f4df574",
@@ -404,6 +586,27 @@
    "axis": "own",
    "things": [
     "かとはん"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "09839dcb89c08c3b",
+   "url": "https://lifehacker.com/tech/i-used-claude-to-build-the-iphone-widgets-ive-always-wanted",
+   "title_original": "I Used Claude to Build the iPhone Widgets I've Always Wanted",
+   "source": "Lifehacker",
+   "image": "https://lifehacker.com/imagery/articles/01MA1YF8NVC7SY35NMXSVG2ECC/hero-image.png",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-17T14:30:00+00:00",
+   "title_ja": "AIで作るカスタムiPhoneウィジェット",
+   "summary_ja": "AIアシスタントClaudeを使い、コード不要でiPhoneやAndroid用のカスタムウィジェットを自作した。自分に必要な情報だけを表示し、ホーム画面をシンプルに保てる。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "iPhone",
+    "Android",
+    "Claude",
+    "ウィジェット"
    ],
    "importance": 3
   },
@@ -1146,6 +1349,22 @@
     "スチームクリーナー",
     "五徳"
    ],
+   "importance": 3
+  },
+  {
+   "id": "deb262ef9322fc25",
+   "url": "https://tinyhousetalk.com/a-20-foot-shipping-container-retreat-with-a-river-rock-shower-in-new-zealand",
+   "title_original": "A 20-Foot Shipping Container Retreat with a River-Rock Shower in New Zealand",
+   "source": "Tiny House Talk",
+   "image": "https://tinyhousetalk.com/wp-content/uploads/Luxury-Tiny-House-Retreat-with-Breathtaking-Views-near-Oue-North-Island.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-16T12:00:00+00:00",
+   "title_ja": "ニュージーランドのコンテナハウス体験談",
+   "summary_ja": "ニュージーランドの丘陵地帯に設置された、川石を使ったシャワーを備える20フィートのコンテナハウスを紹介している記事です。自然に囲まれたコンパクトな空間での暮らしを伝えています。",
+   "category": "暮らしの実例",
+   "axis": "own",
+   "things": [],
    "importance": 3
   },
   {
@@ -6033,22 +6252,6 @@
    "importance": 4
   },
   {
-   "id": "f1c435bf26527e8d",
-   "url": "https://note.com/noted_daphne4867/n/nb044efd0a507",
-   "title_original": "いつか使おうと思っていたもの｜12/03の日記",
-   "source": "note #断捨離",
-   "image": "https://assets.st-note.com/production/uploads/images/344140270/rectangle_large_type_2_6cd7b1ef73e9076aa21595c892dfdc32.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-03T06:25:28+00:00",
-   "title_ja": "「いつか使う」は実は使わない—手放した経験",
-   "summary_ja": "著者は「いつか使う」と取っておいたものが実際にはほとんど使われず、結局全て手放した。手放す基準は「本当に必要か」だったと語り、不要品は一括で処分した。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
    "id": "25489f87be0c7a19",
    "url": "https://www.lifehacker.jp/article/2612-lht-ipad-mini-mepadkey-fya-bph",
    "title_original": "iPad miniに非純正の「キーボード」。長年探し続けた理想の組み合わせになった",
@@ -6327,22 +6530,6 @@
    "importance": 3
   },
   {
-   "id": "bce92aac7323a09a",
-   "url": "https://note.com/yuruka_kurashi/n/n9fe7401ff2fb",
-   "title_original": "捨てるものがないなら、まずは使い切る。私が見直したもの",
-   "source": "note #断捨離",
-   "image": "https://assets.st-note.com/production/uploads/images/343585347/rectangle_large_type_2_0624062ba2ed874f53fd75ade97680cc.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-02T01:02:45+00:00",
-   "title_ja": "捨てる物が見つからない時に「まずは使い切る」モノの見直し",
-   "summary_ja": "家の中に捨てるものがなかなか見つからない時に、普段あまり使っていない道具や消耗品を集めて見直す取り組み。すぐに捨てるのではなく、まずは使い切ることから始める断捨離の考え方と実践エピソードを紹介している。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
    "id": "df34702d9cd56f31",
    "url": "https://www.lifehacker.jp/article/machi-ya-3waybottleholder-review-992494",
    "title_original": "サイドポケットがなくても飲み物がすぐ取れるボトルホルダーを試した",
@@ -6359,22 +6546,6 @@
     "ボトルホルダー",
     "水筒"
    ],
-   "importance": 3
-  },
-  {
-   "id": "c7675d5fa5445027",
-   "url": "https://note.com/tekeshun/n/nb8cea6d9493f",
-   "title_original": "引っ越しをAIに任せた一部始終。家探しから入居後まで",
-   "source": "note #ミニマリスト",
-   "image": "https://assets.st-note.com/production/uploads/images/343579201/rectangle_large_type_2_3d828f52b4e544debc768d0ba31f172f.jpeg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-02T00:54:47+00:00",
-   "title_ja": "AIエージェントを活用して引っ越しの手間を大幅に減らした体験談",
-   "summary_ja": "面倒で時間がかかる引っ越し作業において、AIエージェントを活用して効率化を図った体験談。家探しから入居後の作業に至るまで、テクノロジーを使って手続きや負担を減らした過程について語っている。",
-   "category": "暮らしの実例",
-   "axis": "reduce",
-   "things": [],
    "importance": 3
   },
   {
@@ -7101,166 +7272,6 @@
    "title_ja": "休日の来客前に整理整頓しておくべき5つの場所",
    "summary_ja": "専門家が提案する、休日の来客前に整理整頓しておくべき5つの場所についての記事。散らかりやすいエリアをあらかじめ見直すことで、ゲストを気持ちよく迎えるためのポイントを解説している。",
    "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "4aceb27a4a7db30f",
-   "url": "https://tinyhousetalk.com/tiny-house-communities-texas",
-   "title_original": "Tiny House Communities in Texas: A Complete Guide",
-   "source": "Tiny House Talk",
-   "image": "https://tinyhousetalk.com/wp-content/uploads/Mustard-Seed-Village-Round-Rock-TX.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-29T12:45:00+00:00",
-   "title_ja": "テキサス州におけるタイニーハウスコミュニティの完全ガイド",
-   "summary_ja": "テキサス州に広がるタイニーハウスコミュニティを紹介するガイド記事。オースティンで認知されている全米規模のコミュニティから沿岸部のリゾートまで、アメリカ国内でも多様性に富んだタイニーハウスの住環境が形成されている。",
-   "category": "暮らしの実例",
-   "axis": "reduce",
-   "things": [
-    "タイニーハウス"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "2985736895aee68e",
-   "url": "https://nlab.itmedia.co.jp/cont/articles/4111771",
-   "title_original": "食費月1.5万円の30代独身女性の1週間メニュー クタクタでも続けられる食事に「シンプルで健康的」「見習いたいです」（1/3） | ライフスタイル ねとらぼ",
-   "source": "ねとらぼ",
-   "image": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/11/1795662553_resized_image.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-11-29T12:37:33+00:00",
-   "title_ja": "食費月1.5万円で過ごす30代独身女性の1週間メニュー",
-   "summary_ja": "月の食費を1.5万円に抑えている30代独身女性の1週間の食事メニューを取り上げた記事。忙しくクタクタな日でも無理なく続けられる、シンプルかつ健康的な食生活の工夫を紹介している。",
-   "category": "キッチン・食",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "ce016f0687a4bc49",
-   "url": "https://tinyhousetalk.com/south-florida-tiny-homes-miami-fort-lauderdale-palm-beach",
-   "title_original": "South Florida Tiny Homes: Where to Look In and Near Miami, Fort Lauderdale, and Palm Beach",
-   "source": "Tiny House Talk",
-   "image": "https://tinyhousetalk.com/wp-content/uploads/2026/11/tiny-is-big-foundation-tiny-home-deerfield-beach.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-29T12:30:00+00:00",
-   "title_ja": "南フロリダでタイニーハウスが住めるエリア紹介",
-   "summary_ja": "マイアミ・フォートローダーデール・パームビーチ周辺で、湖畔公園のタイニーハウスや裏庭ADU、自治体のADU規則に基づく建築例など、実際に住める場所と条件を詳しくまとめたガイドです。",
-   "category": "暮らしの実例",
-   "axis": "reduce",
-   "things": [
-    "タイニーハウス",
-    "ADU",
-    "Lake Okeechobee"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "3a52cccd903b4846",
-   "url": "https://www.goodhousekeeping.com/uk/house-and-home/household-advice/a74549849/items-to-toss-instead-of-donate",
-   "title_original": "The 8 items you should never send to the charity shop and what to do with them instead",
-   "source": "Good Housekeeping",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/c4bef886-771e-4776-825b-46d579669088.jpeg?crop=0.890070921986xw:1xh;center,top&resize=1200:*",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-11-29T08:34:26+00:00",
-   "title_ja": "寄付ショップへ持ち込んではいけない8つの物",
-   "summary_ja": "不要になった物を手放す際に、チャリティショップへ寄付すべきではない物と、その代わりの処分方法について解説している記事。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "9a9f0d919a6fe881",
-   "url": "https://www.roomie.jp/2026/11/1941496",
-   "title_original": "1ボタンで8役こなせる、サンワダイレクトの小さな万能スイッチ",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/rm1-1.png?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-29T06:15:26+00:00",
-   "title_ja": "サンワダイレクトの8機能プログラマブルボタンで作業を簡略化",
-   "summary_ja": "サンワサプライのプログラマブルボタン（400-MAB211BK）は、1つのボタンに最大8つの機能を割り当てられ、ショートカットや文字入力、マウス操作、音量調整などが片手で可能。PCやタブレットの操作を一本化し、持ち物を減らすツールとして紹介されている。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "プログラマブルボタン"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "64156b8166c90c57",
-   "url": "https://www.roomie.jp/2026/11/1941389",
-   "title_original": "オープンイヤー型イヤホンをいろいろ試してきた私が、HUAWEI「FreeClip 2」に買い替えたい理由",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/2611_huawei_freeclip2.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-29T06:00:54+00:00",
-   "title_ja": "HUAWEI FreeClip 2に買い替えた理由と使用感",
-   "summary_ja": "ライターが様々なオープンイヤー型イヤホンを試した結果、音質・装着感・デザイン面でHUAWEIのFreeClip 2が最適と判断し、現在使用中の一品として紹介している。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "HUAWEI FreeClip 2"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "958ac58e45415b8c",
-   "url": "https://www.lifehacker.jp/article/2611-amazon-bf-winnerwell-nomad-view-s",
-   "title_original": "冬のソロキャンプに炎を楽しむ贅沢を。持ち運べる薪ストーブが10％オフ",
-   "source": "ライフハッカー・ジャパン",
-   "image": "https://media.loom-app.com/loom/2026/11/29/35b29271-10ef-4832-8a2a-b98572f0ce7f/original.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-29T05:15:00+00:00",
-   "title_ja": "軽量ソロ薪ストーブ「Nomad View S」10%オフで登場",
-   "summary_ja": "Winnerwellのソロ向け薪ストーブ『Nomad View S』は約6.4kgと軽量で、煙突も本体内に収納可能。冬のソロキャンプで手軽に暖を取れる点が魅力で、Amazonブラックフライデーで10%割引中。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "Nomad View S",
-    "薪ストーブ",
-    "Winnerwell"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "c9b3303c2112caaa",
-   "url": "https://www.roomie.jp/2026/11/1940765",
-   "title_original": "足元に置いたまま、口を開けて出し入れできちゃう！自立する帆布ショルダーバッグがいいよ",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/11/15pocketscanvasbag2.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-11-29T04:45:12+00:00",
-   "title_ja": "自立して出し入れしやすい帆布ショルダーバッグ",
-   "summary_ja": "バッグの中身をごちゃつかせず、足元に置いたままスムーズに出し入れできる自立式の帆布ショルダーバッグの使用レビューです。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "ショルダーバッグ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "efa65c5d1422221a",
-   "url": "https://thesimplicityhabit.com/7-things-minimalists-dont-buy-for-the-holidays-simpler",
-   "title_original": "7 Things Minimalists Don’t Buy for the Holidays (for a Simpler Season)",
-   "source": "The Simplicity Habit",
-   "image": "https://thesimplicityhabit.com/wp-content/uploads/2024/11/horizontal-blog-post-2024-11-25T171820.840-1024x683.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-11-29T02:19:50+00:00",
-   "title_ja": "ミニマリストがホリデーシーズンに買わない7つの物",
-   "summary_ja": "過剰になりがちなホリデーシーズンにおいて、無駄を防ぎシンプルに過ごすためにミニマリストが買わないとしている7つの物について解説している。広告や流行のプレッシャーに流されず、祝祭の本来の意味に立ち返る方法を提案している。イエス。",
-   "category": "心・習慣",
    "axis": "reduce",
    "things": [],
    "importance": 3
