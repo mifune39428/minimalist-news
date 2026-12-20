@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T02:01:39.953592+09:00",
+ "updated_at": "2026-12-21T06:16:09.220371+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,35 +27,35 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-12-21T02:02:05.743882+09:00",
+  "generated_at": "2026-12-21T06:16:31.614103+09:00",
   "days": 3,
-  "period": "12月19日〜12月21日",
+  "period": "12月20日〜12月21日",
   "count": 45,
-  "reduce_count": 30,
-  "own_count": 15,
-  "overview": "12月19日〜21日に集まった45件の記事では、年末の片付けや大掃除を機に、服やデジタルデータ、人間関係などの不要なものを手放す具体的な方法や体験談が多く語られています。",
-  "reduce": "年末の大掃除や片付けに向けて、服や水回り、デジタルデータなどの不要なものを手放す具体的な基準や効率的な処分方法が多数紹介されています。",
-  "own": "厳選したお気に入りのガジェットや収納アイテムを活用し、日々の暮らしを快適にするための具体的な工夫や愛用例が語られています。",
+  "reduce_count": 33,
+  "own_count": 12,
+  "overview": "年末に向けた大掃除や断捨離でモノを手放す具体的な基準や体験談のほか、日々の暮らしを快適にする愛用アイテムの工夫が多く語られています。",
+  "reduce": "年末の大掃除や片付けに向けて、水回りや服、デジタルデータなど不要なモノを手放す具体的な基準や体験談が多く語られています。",
+  "own": "限られたスペースを有効活用するための収納アイデアや、日々の暮らしを快適にする厳選された道具の活用例が紹介されています。",
   "points": [
    {
-    "title": "デジタルと服の整理術",
-    "body": "スマホのデータや大量のメールをAIやチェックリストで整理する取り組みや、服を必要最低限に絞り込んだクローゼットの断捨離実例が紹介されています。"
+    "title": "水回りと服の手放し方",
+    "body": "家事がラクになるよう、三角コーナーや洗面台のタオル、かさばる洋服などを手放した具体的なリストや基準が公開されています。"
    },
    {
-    "title": "大掃除の具体的な手放し方",
-    "body": "年末の忙しい時期に大掃除をやめ、引き出し1つから始める方法や、プロが教える片づけの失敗例、メルカリでの出品コツなどが語られています。"
+    "title": "デジタルや思考の整理",
+    "body": "スマホの写真や通知、受信トレイに溜まったメールをAIツール等で整理し、日々のストレスを減らす取り組みが紹介されています。"
    },
    {
-    "title": "愛用アイテムと収納の工夫",
-    "body": "無印良品やニトリ、100円ショップのグッズを活用してデスクやキッチン周りをすっきりさせ、家事や作業効率を上げる工夫が紹介されています。"
+    "title": "狭いスペースの収納工夫",
+    "body": "無印良品のモニタースタンドやニトリのすべり止めシートを使い、デスク周りやキッチンの引き出しをすっきりと整える実例があります。"
    }
   ],
   "keywords": [
    "断捨離",
+   "手放し",
    "大掃除",
-   "ミニマリスト",
    "収納",
-   "手放す"
+   "アイテム"
   ]
  },
  "things": [
@@ -68,12 +68,12 @@
    "count": 7
   },
   {
-   "name": "iPhone",
+   "name": "バッグ",
    "count": 6
   },
   {
-   "name": "バッグ",
-   "count": 6
+   "name": "iPhone",
+   "count": 5
   },
   {
    "name": "スマートフォン",
@@ -148,6 +148,10 @@
    "count": 2
   },
   {
+   "name": "タオル",
+   "count": 2
+  },
+  {
    "name": "ノート",
    "count": 2
   },
@@ -173,6 +177,10 @@
   },
   {
    "name": "メール",
+   "count": 2
+  },
+  {
+   "name": "三角コーナー",
    "count": 2
   },
   {
@@ -327,6 +335,22 @@
  "count": 400,
  "items": [
   {
+   "id": "09a85f9bae1acada",
+   "url": "https://www.realsimple.com/minimalist-rules-for-clutter-free-living-room-12353837",
+   "title_original": "5 Habits Minimalists Swear By That Make It Easier to Keep Your Living Room Tidy",
+   "source": "Real Simple",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-20T19:30:00+00:00",
+   "title_ja": "リビングをすっきり保つミニマリストの5つの習慣",
+   "summary_ja": "リビングルームを常に片付いた状態に保つために、ミニマリストたちが実践している5つの習慣について紹介している。",
+   "category": "部屋・収納",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
    "id": "09d511221cfd3ecd",
    "url": "https://note.com/rorolabjp/n/n4c1f508f228b",
    "title_original": "年末年始に1時間で終わらせるスマホ整理｜写真・アプリ・通知・パスワードのデジタル断捨離チェックリスト",
@@ -431,6 +455,25 @@
     "ノート"
    ],
    "importance": 3
+  },
+  {
+   "id": "e6ded8c647db7607",
+   "url": "https://news.yahoo.co.jp/articles/c4af181ef7f439029f5550124471dbb91ba9fe17/images/000",
+   "title_original": "三角コーナーや洗面台のタオル…やめて家事ラクに。家がキレイな人が「水回りの収納で手放したもの」リスト (ESSE-online)",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4wnR8MHei_6EelNwVPX741nwCNi9wzRwVVhu8-MGanGXF1EU_C_8jrzt-iT_cYIcjpD9fpH5ed8oGOpruxCxdaSFVct4wFIXwBiAEN7-jnfx",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T11:56:37+00:00",
+   "title_ja": "家がキレイな人が水回りの収納で手放したもの",
+   "summary_ja": "家がキレイな人が三角コーナーや洗面台のタオルなどを手放して家事をラクにしている工夫を紹介している。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "三角コーナー",
+    "タオル"
+   ],
+   "importance": 4
   },
   {
    "id": "8d817237406c0a69",
@@ -574,6 +617,22 @@
    "importance": 3
   },
   {
+   "id": "3cf8fb34f5016f0c",
+   "url": "https://news.livedoor.com/article/detail/33109189",
+   "title_original": "【60代】「これもうやめました！」ライフさん、当たり前を見直して身軽に生きる手放しのコツ",
+   "source": "ライブドアニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T11:00:00+00:00",
+   "title_ja": "60代ライフさんが語る、身軽になる手放しのコツ",
+   "summary_ja": "60代のライフさんが、当たり前と考えていたものを見直し、不要なものを手放す具体的な方法や心構えを紹介する。身軽になることで得られる生活のゆとりや精神的な軽さについても語っている。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
+  {
    "id": "141bd88e4c6bcaa4",
    "url": "https://news.livedoor.com/article/image_detail/33109211/?img_id=58390476",
    "title_original": "【画像】三角コーナーや洗面台のタオル…やめて家事ラクに。家がキレイな人が「水回りの収納で手放したもの」リスト 2/5",
@@ -681,6 +740,22 @@
    "axis": "reduce",
    "things": [],
    "importance": 3
+  },
+  {
+   "id": "0a10f078f51d9af5",
+   "url": "https://note.com/haruno823/n/n8f2822aa713a",
+   "title_original": "ひとりごとのような振り返りと来年への想い。",
+   "source": "note #持たない暮らし",
+   "image": "https://assets.st-note.com/production/uploads/images/352703328/rectangle_large_type_2_83a91fc8644495c2b0e8b81ab7fbfdce.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-20T08:17:37+00:00",
+   "title_ja": "今年を振り返り来年への思いを巡らせる持たない暮らし",
+   "summary_ja": "残り少なくなった今年一年を振り返り、日々の暮らしや持たない暮らしにおける自身の考えを整理しながら、来年に向けた思いを綴っている。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 2
   },
   {
    "id": "db1aa5caeca0f566",
@@ -5355,24 +5430,6 @@
    "importance": 3
   },
   {
-   "id": "4085f8e6f40dd5e9",
-   "url": "https://note.com/holy_mole1734/n/n24e2652f9968",
-   "title_original": "ミニマリスト歴5年以上。少ない洋服で暮らす、私なりのルール。",
-   "source": "note #少ない服で暮らす",
-   "image": "https://assets.st-note.com/production/uploads/images/344472682/rectangle_large_type_2_43ebce1eec20d264a47e3e4600488c01.jpg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-10T11:00:08+00:00",
-   "title_ja": "少ない服で暮らすミニマリストのルール",
-   "summary_ja": "ミニマリスト歴5年の5人家族が、必要な枚数の服だけを持って暮らす工夫を紹介。毎日洗濯乾燥機を使うことで洗い替えを減らし、服の管理と家事を楽にしている。",
-   "category": "服・ファッション",
-   "axis": "reduce",
-   "things": [
-    "洗濯乾燥機"
-   ],
-   "importance": 4
-  },
-  {
    "id": "ae6fdaf23d6a4679",
    "url": "https://www.roomie.jp/2026/12/1953063",
    "title_original": "ポケットが多いバッグ好きの人必見。財布まで一体化した万能ショルダー",
@@ -5521,24 +5578,6 @@
    "category": "心・習慣",
    "axis": "reduce",
    "things": [],
-   "importance": 3
-  },
-  {
-   "id": "64ed0f3f862c5fe0",
-   "url": "https://note.com/modern_finch5834/n/na4df0c1fbb22",
-   "title_original": "【ミディマリスト計画⑤】自転車を廃棄するにも色々ある",
-   "source": "note #断捨離",
-   "image": "https://assets.st-note.com/production/uploads/images/345679707/rectangle_large_type_2_d1a3063c3fe87a4d943c019485150c04.jpg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-09T20:08:36+00:00",
-   "title_ja": "折り畳み自転車を廃棄した体験",
-   "summary_ja": "元彼からもらった折り畳み自転車はサビだらけでパンク。メルカリでの発送を試みたが使えず、最終的に廃棄を決断。廃棄手続きや感情的な整理のコツを紹介。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "折り畳み自転車"
-   ],
    "importance": 3
   },
   {
@@ -7276,40 +7315,6 @@
    "axis": "reduce",
    "things": [],
    "importance": 3
-  },
-  {
-   "id": "6e8b7c11d98cef74",
-   "url": "https://www.youtube.com/shorts/_QSyF8zYpR4",
-   "title_original": "Gold Leash of Consumerism",
-   "source": "The Minimalists",
-   "image": "https://i4.ytimg.com/vi/_QSyF8zYpR4/hqdefault.jpg",
-   "media": "youtube",
-   "region": "海外",
-   "published": "2026-12-04T17:20:17+00:00",
-   "title_ja": "消費主義という名のゴールドのリードについて",
-   "summary_ja": "物にあふれた現代の消費社会や、過剰な買い物を求める風潮について考える内容です。所有への執着を見直すきっかけになります。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "816f3c2f9304bf81",
-   "url": "https://lifehacker.com/tech/10-find-my-hacks-every-iphone-user-should-know",
-   "title_original": "10 'Find My' Hacks Every iPhone User Should Know",
-   "source": "Lifehacker",
-   "image": "https://lifehacker.com/imagery/articles/01M8VKXD3F6YTMQ9P3K1E6B4HH/hero-image.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-04T16:00:00+00:00",
-   "title_ja": "iPhoneの「探す」機能を使いこなす10の活用術",
-   "summary_ja": "持ち物をなくした時だけでなく日常生活でも役立つ、iPhoneの「探す」アプリを活用するための10のテクニックを紹介。大事な持ち物をスマートに管理し、紛失を防ぐための便利な使い方を解説している。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "iPhone"
-   ],
-   "importance": 2
   }
  ]
 }
