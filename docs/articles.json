@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T13:08:49.697015+09:00",
+ "updated_at": "2026-12-20T20:49:20.758302+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,41 +27,41 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-12-20T13:09:20.111792+09:00",
+  "generated_at": "2026-12-20T20:57:10.760118+09:00",
   "days": 3,
   "period": "12月19日〜12月20日",
   "count": 45,
-  "reduce_count": 29,
-  "own_count": 16,
-  "overview": "年末に向けた大掃除や持ち物の見直し、服や道具などの少ない暮らしに関する45件の記事が寄せられています。",
-  "reduce": "年末の大掃除や小さな引き出しからの片付け、不要品の手放し方やメルカリ出品のコツが多く語られています。",
-  "own": "腕時計や服、ガジェットなどの愛用品選びや、少ない持ち物で快適に暮らす工夫が紹介されています。",
+  "reduce_count": 27,
+  "own_count": 18,
+  "overview": "12月19日〜20日に集まった45件の記事では、年末の大掃除や片付けに向けた手放し方・収納の工夫から、暮らしを快適にする愛用品まで幅広く語られています。",
+  "reduce": "年末の大掃除を一気にやらず小さな引き出しや場所から始める方法や、洋服やデジタルデータなどの具体的な手放し基準についての話題が多く見られます。",
+  "own": "手間の少ない手帳や加湿器、汚れを落とすクロスなど、日常の負担を軽くしつつ生活を豊かにしてくれる愛用の道具やガジェットが紹介されています。",
   "points": [
    {
-    "title": "小さな引き出しからの片付け",
-    "body": "年末の大掃除で全体を片付けるのは無理だと感じた人が、扉の中や引き出し1つという小さな場所から始めて探し物を減らした体験談を語っています。"
+    "title": "小さな場所からの片付け",
+    "body": "年末の大掃除を一斉に行うのではなく、扉の中や引き出し1つなど小さな場所から手をつけることで探し物が減り、作業負担を軽くできるという体験談が語られています。"
    },
    {
-    "title": "服や持ち物の厳選と見直し",
-    "body": "服を200着から約40着に減らしたり、年間10着前後で暮らしたりする中で、流行を追うのをやめて自分の好きな服だけを厳選する様子が綴られています。"
+    "title": "服や持ち物の見直し基準",
+    "body": "服が多いのに着る服がないという悩みに対し、ときめきだけに頼らず手入れができる数にするなどの具体的な基準を設けて持ち物を減らす工夫が紹介されています。"
    },
    {
-    "title": "実用品やガジェットの活用",
-    "body": "超軽量のピーラーやふとん乾燥機、電動ワインオープナーなど、日常の家事や手間の負担を減らす便利なアイテムの使用感が紹介されています。"
+    "title": "家事や水仕事を楽にする道具",
+    "body": "水だけで汚れが落ちるクロスやウルトラファインバブル、電動オープナーなど、日々の家事や手間の負担を軽減してくれる便利なアイテムが多数取り上げられています。"
    }
   ],
   "keywords": [
    "大掃除",
-   "手放す",
-   "片付け",
+   "断捨離",
    "ミニマリスト",
-   "引き出し"
+   "収納",
+   "手放す"
   ]
  },
  "things": [
   {
    "name": "服",
-   "count": 12
+   "count": 13
   },
   {
    "name": "iPhone",
@@ -80,14 +80,6 @@
    "count": 4
   },
   {
-   "name": "バックパック",
-   "count": 4
-  },
-  {
-   "name": "充電器",
-   "count": 4
-  },
-  {
    "name": "スーツケース",
    "count": 3
   },
@@ -100,7 +92,19 @@
    "count": 3
   },
   {
+   "name": "バックパック",
+   "count": 3
+  },
+  {
+   "name": "充電器",
+   "count": 3
+  },
+  {
    "name": "家具",
+   "count": 3
+  },
+  {
+   "name": "手帳",
    "count": 3
   },
   {
@@ -140,10 +144,6 @@
    "count": 2
   },
   {
-   "name": "ダウン",
-   "count": 2
-  },
-  {
    "name": "バッテリー",
    "count": 2
   },
@@ -157,6 +157,10 @@
   },
   {
    "name": "メルカリ",
+   "count": 2
+  },
+  {
+   "name": "メール",
    "count": 2
   },
   {
@@ -177,10 +181,6 @@
   },
   {
    "name": "懐中電灯",
-   "count": 2
-  },
-  {
-   "name": "手帳",
    "count": 2
   },
   {
@@ -208,7 +208,6 @@
   "Better Homes & Gardens",
   "Carryology",
   "Community Impact",
-  "Country Living Magazine",
   "CubaHeadlines",
   "ElliotLakeToday.com",
   "FOX43",
@@ -238,7 +237,6 @@
   "Mindful",
   "Modern Ghana",
   "MonoMax",
-  "News18",
   "NewsBreak: Local News & Alerts",
   "NewsBytes",
   "No Sidebar",
@@ -254,7 +252,6 @@
   "Sentinel and Enterprise",
   "Simple Lionheart Life",
   "Southern Living",
-  "T3",
   "TODAY.com",
   "The Guardian（暮らし）",
   "The Korea Daily",
@@ -279,8 +276,6 @@
   "au Webポータル",
   "autoevolution",
   "lee.hpplus.jp",
-  "lovemoney.com",
-  "mai minimalism",
   "mi-mollet（ミモレ）",
   "note",
   "note #ミニマリスト",
@@ -319,6 +314,203 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "3441160ae96a55d7",
+   "url": "https://note.com/humble_toad6093/n/n14c89dc56c12",
+   "title_original": "受信トレイ38,000通をAI秘書に整理してもらった話｜会社員のメール断捨離記録",
+   "source": "note #断捨離",
+   "image": "https://assets.st-note.com/production/uploads/images/352816880/rectangle_large_type_2_1d13f8937c044297ff67220cfdcfdb5b.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-20T11:33:22+00:00",
+   "title_ja": "3万8千通溜まったメールをAIツールで整理した会社員の記録",
+   "summary_ja": "開くのが怖くなるほど受信トレイに溜まってしまった38,000通のメールを、AI秘書を活用して整理・断捨離した会社員の体験談。デジタル上の不要なデータや未読メールを片づける取り組みが綴られている。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "メール"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "d7512119f2efc911",
+   "url": "https://www.roomie.jp/2026/12/1956925",
+   "title_original": "2027年のサブ手帳は「ダイソーの110円ダイアリー」に決めた。文房具好きな私は、買い物記録に使う予定！",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/IMG_2515-scaled.jpeg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-20T11:30:05+00:00",
+   "title_ja": "買い物記録用としてダイソーの110円手帳を選んだ人の話",
+   "summary_ja": "文房具好きな筆者が、2027年のサブ手帳としてダイソーの110円ダイアリーを選んだ記録。主に1冊で管理しつつ、買い物記録用として安価な手帳を併用し、手間を減らしながら暮らしを楽しむ工夫を紹介している。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "ダイソーのダイアリー",
+    "手帳"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "0560d7f199af9ce5",
+   "url": "https://note.com/8mada/n/n3153af7089b6",
+   "title_original": "しわす",
+   "source": "note #ミニマリスト",
+   "image": "https://assets.st-note.com/production/uploads/images/352799600/rectangle_large_type_2_0e507e845714c8999676ebd643c6c892.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-20T11:08:33+00:00",
+   "title_ja": "服はあるのに着る服がないと毎年冬に悩む人の話",
+   "summary_ja": "寒くなってくる時期になると、服はたくさん持っているはずなのに着たい服が見つからないという悩みを抱える人の記録。持ち服の管理や本当に必要な服について見直すきっかけを綴っている。",
+   "category": "服・ファッション",
+   "axis": "reduce",
+   "things": [
+    "服"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "7f7a029fd8f01be1",
+   "url": "https://www.youtube.com/shorts/mhIxtwWOumI",
+   "title_original": "【ミニマリスト】2年連続愛用加湿器",
+   "source": "ミニマリスト Nozomi",
+   "image": "https://i2.ytimg.com/vi/mhIxtwWOumI/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-20T11:00:31+00:00",
+   "title_ja": "服3着で暮らすミニマリストが2年連続で愛用する加湿器",
+   "summary_ja": "服3着、持ち物40個で暮らすミニマリストが、2年連続で愛用している加湿器を紹介する動画。手放す基準を踏まえ、厳選して持ち続けている道具とその魅力を語っている。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "加湿器"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "354305c8c6b37459",
+   "url": "https://www.youtube.com/shorts/-GBuHrMUNOs",
+   "title_original": "【断捨離】なぜ同じことで悩み続けるのか？ #断捨離 #神保拓也#やましたひでこ",
+   "source": "やましたひでこ断捨離",
+   "image": "https://i2.ytimg.com/vi/-GBuHrMUNOs/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-20T11:00:25+00:00",
+   "title_ja": "片づけや断捨離で同じ悩みを繰り返し抱えてしまう理由",
+   "summary_ja": "断捨離の提唱者らが、片づけや暮らしの中でなぜ人は同じ悩みを繰り返し抱えてしまうのかについて対談形式で語る動画。不要な思考や執着を手放し、心をすっきり整えるための考え方を解説している。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "4e87516d62b27650",
+   "url": "https://www.roomie.jp/2026/12/1956462",
+   "title_original": "風呂床の凹凸汚れも、水だけでピカピカに！「ブラシがついたクロス」でこびりついた汚れを一掃できた",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/2612_azuma_brush_cloth_01.jpeg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-20T11:00:08+00:00",
+   "title_ja": "水だけでお風呂の凹凸汚れを一掃できるブラシ付きクロス",
+   "summary_ja": "手入れが楽な仕組みづくりを目指すライターが、お風呂場の凹凸汚れを水だけでピカピカにできるブラシ付きクロスを試したレビュー。こびりついた汚れを落とせた体験や愛用の理由をまとめている。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "ブラシがついたクロス"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "c95023f20f3a9af0",
+   "url": "https://balancethroughsimplicity.com/why-does-running-a-home-feel-so-hard",
+   "title_original": "Why Does Running a Home Feel Like Such Hard Work? 9 Things That Could Be Making It Harder",
+   "source": "Balance Through Simplicity",
+   "image": "https://balancethroughsimplicity.com/wp-content/uploads/2026/12/Why-Does-Running-Your-Home-Feel-So-Hard-3-683x1024.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-20T10:21:17+00:00",
+   "title_ja": "家事が大変になる9つの要因とシンプル化のコツ",
+   "summary_ja": "家事や生活の負担を増やす9つの原因と、その原因を取り除くシンプルな対策を紹介。忙しい人でも実践しやすい工夫がまとめられている。",
+   "category": "暮らしの実例",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "b79ccd389e3d76f8",
+   "url": "https://www.roomie.jp/2026/12/1957354",
+   "title_original": "浴室のリファにハマった私がキッチン用も導入。油汚れも手のカサつきも、これひとつでラクになった",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/20261217refa1.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-20T10:15:25+00:00",
+   "title_ja": "リファのキッチン用ウルトラファインバブルを導入した話",
+   "summary_ja": "浴室用を使って気に入った筆者が、キッチン用も導入した。食器の油汚れや水仕事による指先のカサつきの悩みをラクにしてくれたアイテムとして紹介している。",
+   "category": "キッチン・食",
+   "axis": "own",
+   "things": [
+    "リファウルトラファインバブルキッチン"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "71b7e029271c1447",
+   "url": "https://monomax.jp/archives/377605",
+   "title_original": "【ダナー初コラボ付録】平日はPC、休日はキャンプギア！「水に強い！BIGトートバッグ」の収納力と活用術をスタイリストが検証",
+   "source": "MonoMax",
+   "image": "https://monomax.jp/official/wp-content/uploads/2026/12/danner-water-resistant-tote.jpg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-20T10:00:45+00:00",
+   "title_ja": "ダナー初コラボのBIGトートバッグの収納力と活用術",
+   "summary_ja": "平日は13インチのPCや水筒、休日はキャンプギアを収納できる、水に強いダナー初コラボの付録トートバッグの活用術をスタイリストが検証している。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "BIGトートバッグ",
+    "PC",
+    "水筒",
+    "キャンプギア"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "726614f5eb366531",
+   "url": "https://www.roomie.jp/2026/12/1939564",
+   "title_original": "A5サイズの収納に掃除道具を一括管理したら、家族に「あれどこ？」と聞かれなくなった",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/7af4044c259a998daf9f5cdc317e567a.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-20T10:00:21+00:00",
+   "title_ja": "A5サイズの収納に掃除道具を一括管理して家族の疑問を解消",
+   "summary_ja": "A5サイズの収納スペースに掃除道具をまとめて一括管理するようにしたところ、家族から掃除用具の置き場所を聞かれることがなくなったという実例。",
+   "category": "部屋・収納",
+   "axis": "own",
+   "things": [
+    "掃除道具",
+    "A5サイズの収納"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "4a13c6b788e3a9a2",
+   "url": "https://www.youtube.com/watch?v=nPhkWPr1s3E",
+   "title_original": "【Vlog】31歳ミニマリスト 家賃4万円 何でもない日はなるべくお金を使わない",
+   "source": "ミニマリストK",
+   "image": "https://i3.ytimg.com/vi/nPhkWPr1s3E/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-20T10:00:16+00:00",
+   "title_ja": "31歳ミニマリスト家賃4万円の、お金を使わない日常Vlog",
+   "summary_ja": "家賃4万円の部屋で暮らす31歳のミニマリストが、何でもない日にはなるべくお金を使わないようにして過ごす日常の様子を紹介している。",
+   "category": "暮らしの実例",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
   {
    "id": "9d22ed7461f4ae6a",
    "url": "https://www.roomie.jp/2026/12/1957686",
@@ -5371,22 +5563,6 @@
    "importance": 4
   },
   {
-   "id": "21877468e7539e31",
-   "url": "https://note.com/yuki_minimallife/n/n61cf212548c0",
-   "title_original": "お出かけ用品、これだけ。",
-   "source": "note #ミニマリスト",
-   "image": "https://assets.st-note.com/production/uploads/images/344496476/rectangle_large_type_2_0bf0c9f6725366fae5e097b4b7e11ab0.jpg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-09T03:04:39+00:00",
-   "title_ja": "子どもとのお出かけで本当に必要な持ち物をまとめた人の話",
-   "summary_ja": "子どもとの外出時は荷物が多くなりがちですが、外出時間や子どもの成長に合わせて、本当に必要なものだけを選んで持ち歩いている日常を紹介しています。",
-   "category": "旅・持ち歩き",
-   "axis": "own",
-   "things": [],
-   "importance": 3
-  },
-  {
    "id": "52bd49913567cb63",
    "url": "https://www.roomie.jp/2026/12/1951451",
    "title_original": "腰は支えたいけど、お腹は締め付けたくない。こんなサポーターを待っていた",
@@ -5487,24 +5663,6 @@
     "バックパック"
    ],
    "importance": 2
-  },
-  {
-   "id": "ee8478c3ec7f02c4",
-   "url": "https://note.com/putarou0917/n/n5d4a98227a39",
-   "title_original": "断捨離①スマホアプリ",
-   "source": "note #断捨離",
-   "image": "https://assets.st-note.com/production/uploads/images/346782899/rectangle_large_type_2_04e2030083c71993361773a94c7af9d4.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-08T16:21:15+00:00",
-   "title_ja": "妊娠中に横になりながら不要なスマホアプリを削除した体験談",
-   "summary_ja": "妊娠中で体が動かしづらい著者が、ゴロゴロしながらできる断捨離として使っていないスマホアプリを削除した体験談。貯金のために片付けを始め、今後は写真やサブスク、メールの整理も目指しています。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "スマホアプリ"
-   ],
-   "importance": 3
   },
   {
    "id": "9db98e823126904f",
@@ -7136,165 +7294,6 @@
     "台所スポンジ"
    ],
    "importance": 4
-  },
-  {
-   "id": "174cc80e5452b809",
-   "url": "https://www.countryliving.com/uk/homes-interiors/interiors/a69642726/household-items-to-declutter-before-2027",
-   "title_original": "13 Household Items To Declutter Before 2027 For A Calmer Home",
-   "source": "Country Living Magazine",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/694fdcc8-31e8-4e44-9633-3ce056bedb16.jpg?crop=1.00xw:0.502xh;0,0.220xh&resize=1200:*",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-04T12:42:49+00:00",
-   "title_ja": "より穏やかな家にするための手放しリスト",
-   "summary_ja": "2027年に向けて、より落ち着いた家を作るために見直すべき13の家庭用品についての提案。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "dfb0c6fa04a49e27",
-   "url": "https://www.t3.com/luxury/style/i-tested-5-of-the-best-high-end-edc-backpacks-for-techies-heres-how-they-stacked-up",
-   "title_original": "I tested 7 of the best high-end EDC backpacks for techies – here's how they stacked up",
-   "source": "T3",
-   "image": "https://cdn.mos.cms.futurecdn.net/hxHK3NAx2ygu7WRnUDisiN-1920-80.jpg",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-04T12:02:20+00:00",
-   "title_ja": "ハイエンドなEDCバックパック7選の使い心地",
-   "summary_ja": "ガジェット愛好家向けの高級EDCバックパック7種類を実際にテストし、それぞれの使い勝手を比較検証した内容を紹介しています。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "バックパック"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "a8781b113f4e5ad5",
-   "url": "https://monomax.jp/archives/374793",
-   "title_original": "ワークマンで「2個買いもアリ」な2,990円バッグを発見！仕事も推し活もこなす“大人の二刀流トート”、PC＆うちわが入る収納力をマニアが解説",
-   "source": "MonoMax",
-   "image": "https://monomax.jp/official/wp-content/uploads/2026/11/7DSC05208-1-scaled.jpg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-04T11:30:28+00:00",
-   "title_ja": "ワークマンで見つけた仕事と推し活に使えるバッグ",
-   "summary_ja": "ワークマンで発見した2,990円のトートバッグについて紹介しています。パソコンやうちわが入り、仕事と推し活の両方で活躍する収納力が特徴です。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "トートバッグ",
-    "PC"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "68acc833d5f1d48c",
-   "url": "https://www.youtube.com/watch?v=y_xKkjKB1S0",
-   "title_original": "【年末の大掃除】新年を気持ちよく迎えるために家中をリセット",
-   "source": "mai minimalism",
-   "image": "https://i2.ytimg.com/vi/y_xKkjKB1S0/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-12-04T11:00:38+00:00",
-   "title_ja": "新年を気持ちよく迎えるための年末の家中リセット",
-   "summary_ja": "新年を快適に迎えるために、年末の大掃除を通して家の中をすっきりとリセットした時の様子や、心地よい暮らしのアイデアを共有しています。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "6d45f6e938e63bcf",
-   "url": "https://www.news18.com/photogallery/business/markets/inside-warren-buffetts-simple-lifestyle-five-bedroom-house-to-mcdonalds-breakfast-ws-l-10449729.html",
-   "title_original": "Inside Warren Buffett's Simple Lifestyle: Five-Bedroom House To McDonald's Breakfast",
-   "source": "News18",
-   "image": "https://images.news18.com/ibnlive/uploads/2026/12/Warren-Buffett-2026-12-60f908871ede57a99fce00991903b91a-1200x675.jpg",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-04T10:26:07+00:00",
-   "title_ja": "ウォーレン・バフェットのシンプルライフ",
-   "summary_ja": "5つの寝室を持つ家での暮らしやマクドナルドの朝食など、ウォーレン・バフェットの質素なライフスタイルを紹介する。",
-   "category": "暮らしの実例",
-   "axis": "own",
-   "things": [
-    "家"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "7073ab4678483707",
-   "url": "https://monomax.jp/archives/375753",
-   "title_original": "「ユニクロの1万円以下ダウンが暖かい」フィルパワー750+で許容最低温度約−15℃！その実力をスタイリスト解説、極暖タートル＆パンツにも注目",
-   "source": "MonoMax",
-   "image": "https://monomax.jp/official/wp-content/uploads/2027/12/07a238eb06865fb5cb6f1f9c3790ee78.jpeg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-04T09:00:33+00:00",
-   "title_ja": "ユニクロの1万円以下で暖かいダウン",
-   "summary_ja": "1万円以下で購入でき、フィルパワー750+で防寒性に優れるユニクロのダウンや極暖タートル、パンツの実力を紹介する。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "ダウン",
-    "極暖タートル",
-    "パンツ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "ca8a74c8c5aff037",
-   "url": "https://www.roomie.jp/2026/12/1946518",
-   "title_original": "自転車の盗難対策に、UGREENの紛失防止タグを導入。「ソーラー充電式」だから、電池管理の手間も減らせるんです",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/2612_ugreen_finetrackpro8.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-04T07:30:40+00:00",
-   "title_ja": "自転車の盗難対策にソーラー充電式のタグを導入した話",
-   "summary_ja": "移動手段である自転車の盗難対策として、UGREENのソーラー充電式紛失防止タグを導入。電池管理の手間を減らしつつ、安心して使い続けられるアイテムとして取り入れている。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "紛失防止タグ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "03e69ee200e5bd38",
-   "url": "https://www.roomie.jp/2026/12/1944245",
-   "title_original": "これはキーホルダー？ いいえ、CIOの3in1充電器です",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/20261204_cio_3in1.png?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-04T07:15:22+00:00",
-   "title_ja": "キーホルダー感覚で持ち歩ける超小型の3in1充電器",
-   "summary_ja": "CIOのNovaWave 3Way+ 3in1ワイヤレス充電器を導入。手のひらに収まるキーホルダーのような超小型設計により、荷物をコンパクトにまとめて持ち運ぶことができる。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "充電器"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "57cc146159bd085c",
-   "url": "https://www.lovemoney.com/news/578921/stop-believing-these-13-decluttering-myths-to-finally-reclaim-your-space",
-   "title_original": "Stop believing these 13 decluttering myths to finally reclaim your space | lovemoney.com",
-   "source": "lovemoney.com",
-   "image": "https://loveincorporated.blob.core.windows.net/contentimages/main/f0fb4044-d545-4001-a85b-6711c0bae4af-decluttering-mythsshutterstock2221048977.jpg",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-04T07:07:12+00:00",
-   "title_ja": "片付けにまつわる誤解を解いて空間を取り戻す",
-   "summary_ja": "スペースを取り戻すために、片付けや手放しに関してありがちな誤解を見直し、適切なアプローチを考えるための記事。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
   }
  ]
 }
