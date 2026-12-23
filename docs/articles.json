@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T07:52:02.789499+09:00",
+ "updated_at": "2026-12-23T14:18:21.677662+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,34 +27,36 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-12-23T07:53:05.578101+09:00",
+  "generated_at": "2026-12-23T14:19:16.001127+09:00",
   "days": 3,
-  "period": "12月21日〜12月23日",
+  "period": "12月22日〜12月23日",
   "count": 45,
-  "reduce_count": 29,
-  "own_count": 16,
-  "overview": "年末に向けた大掃除やクローゼットの棚卸しなど、持ち物や暮らしを見直す記事が多く見られます。",
-  "reduce": "年末に向けたクローゼットの棚卸しや冷蔵庫の整理、不要な物を手放すための具体的な基準や心理の解説が語られています。",
-  "own": "限られたスペースで快適に暮らすためのタイニーハウスの紹介や、厳選した道具やワードローブを活用する事例が語られています。",
+  "reduce_count": 25,
+  "own_count": 20,
+  "overview": "年末に向けた断捨離のコツや手放す基準、持ち物を減らして効率化する実例が多数語られています。掃除の時短術や少ない服での着回し、便利なガジェット活用術が紹介されています。",
+  "reduce": "売値ではなく手取り金額での判断基準や、専用洗剤・不要な買い物を手放す思考の癖を見直す実践的な方法が語られています。",
+  "own": "21着の服での着回しや、ガジェットや収納グッズを使って限られたスペースをすっきりと効率よく活用する実例が紹介されています。",
   "points": [
    {
-    "title": "年末の片づけと手放し",
-    "body": "洗剤を絞った大掃除や、冷蔵庫・クローゼットの棚卸しを通じて、新年をすっきりと迎えるための具体的な手放し方や整理のコツが紹介されています。"
+    "title": "年末の掃除と洗剤の見直し",
+    "body": "毎晩の短いリセットと3つの洗剤を活用して大掃除を10分で終わらせる方法や、専用洗剤を買うのをやめて掃除や洗濯の手間を減らした体験談が語られています。"
    },
    {
-    "title": "ワードローブの厳選",
-    "body": "手持ちの服を21着に絞って着回すルールや、クローゼットの服を見直すポイント、売却時の判断基準について語られています。"
+    "title": "クローゼットと服の断捨離",
+    "body": "手持ちの服を21着に絞って着回すルールや、メルカリでの売却時に売値ではなく実際に手に入る手取り金額で処分基準を決める方法が紹介されています。"
    },
    {
-    "title": "タイニーハウスでの暮らし",
-    "body": "移動式のタイニーハウスや小さな家の事例が紹介され、限られたスペースでコンパクトに暮らす実例が取り上げられています。"
+    "title": "持ち物を整えるガジェット活用",
+    "body": "ノートPCとスマホをすっきりまとめる折りたたみスタンドや、メガネの上から掛けられる瞬間調光サングラスなど、持ち物をコンパクトにする道具が紹介されています。"
    }
   ],
   "keywords": [
    "断捨離",
+   "ミニマリスト",
    "大掃除",
-   "ワードローブ",
-   "タイニーハウス"
+   "メルカリ",
+   "クローゼット",
+   "整理"
   ]
  },
  "things": [
@@ -64,7 +66,7 @@
   },
   {
    "name": "スマホ",
-   "count": 6
+   "count": 7
   },
   {
    "name": "バッグ",
@@ -75,12 +77,12 @@
    "count": 5
   },
   {
-   "name": "家具",
+   "name": "コート",
    "count": 4
   },
   {
-   "name": "コート",
-   "count": 3
+   "name": "家具",
+   "count": 4
   },
   {
    "name": "トレーラー",
@@ -127,15 +129,15 @@
    "count": 2
   },
   {
-   "name": "スマートフォン",
-   "count": 2
-  },
-  {
    "name": "スーツケース",
    "count": 2
   },
   {
    "name": "タオル",
+   "count": 2
+  },
+  {
+   "name": "タブレット",
    "count": 2
   },
   {
@@ -152,6 +154,10 @@
   },
   {
    "name": "マフラー",
+   "count": 2
+  },
+  {
+   "name": "メガネ",
    "count": 2
   },
   {
@@ -221,9 +227,9 @@
   "FOX43",
   "FUDGE.jp",
   "Fast Company（働き方）",
+  "FinanceBuzz",
   "Funliday",
   "Good Housekeeping",
-  "HGTV",
   "HOLR Magazine",
   "Her Campus",
   "Homes and Gardens",
@@ -258,7 +264,6 @@
   "Sarah Therese",
   "Simple Lionheart Life",
   "Southern Living",
-  "TODAY.com",
   "The Guardian（暮らし）",
   "The Korea Daily",
   "The Minimal Mom",
@@ -319,6 +324,97 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "7a634c0f7bc98a4a",
+   "url": "https://note.com/jasminesroom/n/nfc6e994ee82d",
+   "title_original": "部屋のリセットが続かない本当の理由／家にいる時間が長いママの方が、部屋が散らかりやすい？",
+   "source": "note #断捨離",
+   "image": "https://assets.st-note.com/production/uploads/images/354257764/rectangle_large_type_2_0d0925d452184b746d2c5a4757798a10.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-23T05:06:10+00:00",
+   "title_ja": "家にいる時間が長いと部屋が散らかる理由",
+   "summary_ja": "在宅時間が長いママたちの間で、なぜか以前より部屋が散らかりやすくなっているという悩みの会話から、部屋のリセットが続かない原因を振り返った人の話。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "cd5ccec9afa8d7e4",
+   "url": "https://www.roomie.jp/2026/12/1960763",
+   "title_original": "火吹き棒の出番がなかった。3次燃焼の焚火台ってこんなに快適なのか",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/ggubus2.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-23T04:45:44+00:00",
+   "title_ja": "火吹き棒がいらない3次燃焼の焚火台",
+   "summary_ja": "片付けが楽になり灰も少ないサイクロン焚火台を使って、焚き火の面倒な手間を減らして炎を眺める時間そのものを楽しんだ実例。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "サイクロン焚火台",
+    "火吹き棒"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "cc2adacbb9f43903",
+   "url": "https://www.roomie.jp/2026/12/1960734",
+   "title_original": "メガネの上にもう1本。それでも重さが気にならない瞬間調光サングラス",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/afos21lp2.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-23T02:45:16+00:00",
+   "title_ja": "メガネの上から装着できる瞬間調光サングラス",
+   "summary_ja": "メガネの上から掛けられ、明るさに応じて調光するサングラスの紹介。掛け替えの手間や重さの悩みを解消するアイテムです。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "サングラス",
+    "メガネ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "e7643f448acf1c31",
+   "url": "https://www.roomie.jp/2026/12/1960603",
+   "title_original": "ノートPCもスマホも定位置に。仕事道具がスッキリまとまる折りたたみスタンド",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/v327a2.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-23T00:45:41+00:00",
+   "title_ja": "ノートPCとスマホをすっきりまとめる折りたたみスタンド",
+   "summary_ja": "狭い作業スペースでもノートPCやスマホ、周辺機器の定位置を確保できる、折りたたみ式のドッキングステーション一体型スタンドを紹介しています。複数の機器をコンパクトにまとめたいときに役立つ道具です。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "ノートPC",
+    "スマホ",
+    "タブレット",
+    "ドッキングステーション一体型スタンド"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "44ed3847ca28af71",
+   "url": "https://minimalist-fudeko.com/declutter-grown-childs-room",
+   "title_original": "巣立った子どもの部屋が物置に。また使える部屋に戻す片づけ方",
+   "source": "筆子ジャーナル",
+   "image": "https://minimalist-fudeko.com/wp-content/uploads/2026/11/ex-kids-room.jpg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-23T00:10:45+00:00",
+   "title_ja": "子どもが独立した後の物置部屋を片づける方法",
+   "summary_ja": "子どもが独立して物置になってしまった部屋を、再び使える空間に戻すための片づけ方について解説しています。とりあえず詰め込んで増えてしまったモノの整理や、部屋を取り戻すための考え方が分かります。",
+   "category": "部屋・収納",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
   {
    "id": "3f54e2bb9061970c",
    "url": "https://note.com/migalu_minimal/n/n0f2f72914c71",
@@ -443,6 +539,22 @@
    "importance": 2
   },
   {
+   "id": "226d9e15867a6683",
+   "url": "https://financebuzz.com/news/costco-organizing-finds-experts-use",
+   "title_original": "4 Costco Organizing Finds Experts Use to Declutter Their Space",
+   "source": "FinanceBuzz",
+   "image": "https://cdn.financebuzz.com/images/2026/12/21/20301-costco-organizing-finds-experts-use-to-declutter-their-space.png",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-22T16:00:00+00:00",
+   "title_ja": "Costcoの整理グッズ4選でスペースをすっきり",
+   "summary_ja": "Costcoで手に入る4つの収納アイテムを専門家が活用し、部屋の片付けや物の減らし方を実践した事例を紹介しています。各アイテムの特徴と使い方を具体的に解説し、ミニマリスト向けの整理術のヒントを提供しています。",
+   "category": "部屋・収納",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
    "id": "2e259d1852c1870d",
    "url": "https://www.housebeautiful.com/lifestyle/organizing-tips/a74592769/decluttering-guilt-psychology",
    "title_original": "Psychologists Explain Why It’s So Hard to Get Rid of Old Things You Don’t Even Like",
@@ -457,6 +569,22 @@
    "axis": "reduce",
    "things": [],
    "importance": 3
+  },
+  {
+   "id": "cdeb79a92f7e9062",
+   "url": "https://news.infoseek.co.jp/article/prtimes_000000281_000009344",
+   "title_original": "年末の大掃除や断捨離で国際協力。不用品がケニアの子どもたちへの教育支援に｜AAR Japan［難民を助ける会］",
+   "source": "Infoseek",
+   "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-22T15:40:00+00:00",
+   "title_ja": "年末の断捨離でケニアの子ども支援へ寄付",
+   "summary_ja": "年末の大掃除や断捨離で出た不要品をケニアの子どもたちの教育支援に活用する取り組みを紹介し、手放すことで国際協力につながる方法を示しています。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
   },
   {
    "id": "37ff6c3804355cdf",
@@ -612,7 +740,7 @@
    "url": "http://lightnews.blog137.fc2.com/blog-entry-12244.html",
    "title_original": "断捨離支援サービス「For Sale」サービス開始！～ ハートのつぶやき（公式）より",
    "source": "https://lightnews.blog.fc2.com/",
-   "image": "",
+   "image": "https://blog-imgs-187.fc2.com/l/i/g/lightnews/HaIdEChakAAU1xZ.jpg",
    "media": "news",
    "region": "国内",
    "published": "2026-12-22T11:13:00+00:00",
@@ -743,6 +871,24 @@
    "axis": "reduce",
    "things": [],
    "importance": 2
+  },
+  {
+   "id": "3326d683273c40ca",
+   "url": "https://news.yahoo.co.jp/articles/a4d47105b3414752ec66ebf1835ec57a73d94b13/images/000",
+   "title_original": "46歳スタイリスト縄田恵里さんが「断捨離」して残したもの・手放したもの。10年前に購入したコートも！ (webマガジン mi-mollet)",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ424v1JI4f2lAijvYq5fXf4mmdNnmbFciJNOx0NqivJ0jvSfdNzmlBQuwF4ywuIz0qYQVOBczrCGhQFWcW7rovYbKWl1RxZyA8Zm3XGjweKEM1fa1WITEsiNEkmDq7fGihg==",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-22T10:03:14+00:00",
+   "title_ja": "46歳スタイリストが断捨離して残したものと手放したもの",
+   "summary_ja": "46歳のスタイリストが断捨離を行い、10年前に購入したコートなどを手放さずに残した実例を紹介しています。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "コート"
+   ],
+   "importance": 4
   },
   {
    "id": "799dbed7ab578b9b",
@@ -5411,22 +5557,6 @@
    "importance": 3
   },
   {
-   "id": "13e0d4cebebfd829",
-   "url": "https://note.com/kenn_noa/n/n7b44d023587d",
-   "title_original": "冬の肩こりと体の重さは、足す前に引く——整体師×ミニマリストの日曜リセット",
-   "source": "note #ミニマリスト",
-   "image": "https://assets.st-note.com/production/uploads/images/349162202/rectangle_large_type_2_6c10021d000aaaae39254ae15aa67322.jpeg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-13T12:05:21+00:00",
-   "title_ja": "冬の肩こりと体の重さを和らげる日曜リセット",
-   "summary_ja": "冬の冷えや肩こり、体の重さに対して、あれこれ足す前に引くことを意識した整体師の休日の体の整え方。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
    "id": "fe3970309dbc4d79",
    "url": "https://www.lifehacker.jp/article/2612-matome-how-to-deal-with-negative-emotions-klt",
    "title_original": "悩みや不安は無理に消さなくていい。自然体で乗り越える5つのヒント",
@@ -7189,122 +7319,6 @@
    "axis": "reduce",
    "things": [],
    "importance": 2
-  },
-  {
-   "id": "7a92209e42172a9d",
-   "url": "https://www.hgtv.com/lifestyle/clean-and-organize/things-you-should-declutter-and-donate-pictures",
-   "title_original": "Where to Donate Gently Used Items After Decluttering",
-   "source": "HGTV",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-07T21:11:01+00:00",
-   "title_ja": "片付けで使わなくなった物を寄付する方法",
-   "summary_ja": "家の中を片付けた後で、まだ使える状態の不用品をどこに寄付すればよいのかを紹介している。手放した後の行先を考える際に参考になる情報。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "07f9b86dcd686eba",
-   "url": "https://www.newsbreak.com/decluttering-mom-311255187/5054143132535-mom-starts-a-reverse-advent-calendar-for-her-soon-to-be-13-year-old-who-donates-one-item-a-day-until-december-23-after-a-thrift-store-cashier-said-toy-donations-are-needed-right-before-christmas",
-   "title_original": "Mom Starts A Reverse Advent Calendar For Her Soon To Be 13 Year Old, Who Donates One Item A Day Until December 23, After A Thrift Store Cashier Said Toy Donations Are Needed Right Before Christmas",
-   "source": "NewsBreak: Local News & Alerts",
-   "image": "https://img.particlenews.com/img/id/0Mx9TA_1HqffXKE00",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-07T20:43:09+00:00",
-   "title_ja": "1日1点手放すリバース・アドベントカレンダー",
-   "summary_ja": "子どもがクリスマス前まで毎日1点ずつ品物を手放して寄付していく取り組みについての話題。ものを減らす習慣を楽しく続ける工夫として参考になる。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "05ed218b728ecc13",
-   "url": "https://www.youtube.com/shorts/kFNJQuLP82c",
-   "title_original": "What do you think about OHIO, \"only handle it once\"?",
-   "source": "The Minimalists",
-   "image": "https://i4.ytimg.com/vi/kFNJQuLP82c/hqdefault.jpg",
-   "media": "youtube",
-   "region": "海外",
-   "published": "2026-12-07T16:48:54+00:00",
-   "title_ja": "一度きりで処理する「OHIO」の考え方",
-   "summary_ja": "物やタスクを何度も持ち越さず、「一度だけ扱う（Only Handle It Once）」という考え方について触れている。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "878dd105136a9321",
-   "url": "https://www.realsimple.com/things-organizers-say-you-should-never-store-just-in-case-12111561",
-   "title_original": "Still Holding On to These 7 Things “Just in Case”? Pro Organizers Say It’s Time to Let Go",
-   "source": "Real Simple",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-07T16:03:00+00:00",
-   "title_ja": "「万が一のため」に溜め込みがちな7つの物",
-   "summary_ja": "整理収納のプロが、「万が一」と思って保管し続けてしまいがちな物について、手放す時期だと指摘している。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "1a2a01fa05fdbc2a",
-   "url": "https://www.today.com/video/home-organization-tips-to-stay-neat-during-the-holidays-274772037505",
-   "title_original": "Holiday Hacks to Keep Your Home Decluttered and Neat",
-   "source": "TODAY.com",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/mpx/2704722219/2026_12/1796655868350_tdy_shop_9a_holiday_organization_261207_S3_1920x1080-q933px.jpg",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-07T15:16:49+00:00",
-   "title_ja": "ホリデーシーズンに家の中をすっきり保つコツ",
-   "summary_ja": "物が増えやすい休日に、家の中を散らかさず綺麗に保つための工夫やアイデアを紹介している。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "581b588c1fe2d6b1",
-   "url": "https://nosidebar.com/find-peace-in-being-unavailable",
-   "title_original": "Find Peace in Being Unavailable",
-   "source": "No Sidebar",
-   "image": "https://nosidebar.com/wp-content/uploads/getty-images-9mfon1h10KI-unsplash-scaled.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-07T15:00:00+00:00",
-   "title_ja": "24時間スマホを置いてみた体験",
-   "summary_ja": "著者はスマートフォンを家に置いたまま24時間過ごし、何も起きなかったことに驚きつつ、デバイスから離れることで得られる静けさと自分自身への新たな気づきを実感したと語る。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [
-    "スマートフォン"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "87bd98dd2906d0d9",
-   "url": "https://www.carryology.com/liking/the-case-for-blending-merino",
-   "title_original": "The Case for Blending Merino",
-   "source": "Carryology",
-   "image": "https://www.carryology.com/wp-content/uploads/2026/12/Testing-the-Ibex-Indie-Hoody.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-07T10:46:28+00:00",
-   "title_ja": "メリノウール混紡の衣服を選ぶ理由とメリット",
-   "summary_ja": "質の良いメリノウールTシャツのタグを確かめると、素材を混紡する理由が見えてきます。機能性に優れたメリノウール素材の特性と、日常の服選びにおける選び方の基準について解説しています。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "メリノウールTシャツ"
-   ],
-   "importance": 3
   }
  ]
 }
