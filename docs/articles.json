@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T14:24:07.842753+09:00",
+ "updated_at": "2026-12-24T22:30:47.329977+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,27 +27,27 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-12-24T14:24:29.149731+09:00",
+  "generated_at": "2026-12-24T22:31:35.835769+09:00",
   "days": 3,
-  "period": "12月22日〜12月24日",
+  "period": "12月23日〜12月24日",
   "count": 45,
-  "reduce_count": 26,
-  "own_count": 19,
-  "overview": "年末に向けた断捨離や不要品の処分方法、心を軽くする習慣づくりに加え、コンパクトで便利な愛用ガジェットや収納アイテムの実例が広く語られています。",
-  "reduce": "年末の大掃除や断捨離に向けた手放し方や、不要品を処分・寄付する工夫、日々の習慣で見直す暮らしのヒントが多く語られています。",
-  "own": "限られたスペースを有効活用するガジェットや、日常の作業を快適にするバッグ、小型家電、タイニーハウスでの実例が紹介されています。",
+  "reduce_count": 21,
+  "own_count": 24,
+  "overview": "年末年始を控え、持ち物や習慣を見直して生活をシンプルにする方法や、暮らしを快適にする愛用品に関する話題が多く語られています。",
+  "reduce": "ストイックに物を減らすことだけでなく、本当に必要なものを選び取る姿勢や、手放し方の工夫についての話題が多く見られます。",
+  "own": "限られたスペースを有効活用する収納グッズや、ガジェット、バッグなどの便利な愛用品に関する具体的な紹介が目立ちます。",
   "points": [
    {
-    "title": "年末の断捨離と手放し方",
-    "body": "不要品を一括で処分するのではなく分別や再利用を検討することや、メルカリでの売却時に手取り金額で判断する方法が紹介されています。年末に向けて家庭内のアイテムを見直す動きが見られます。"
+    "title": "手放す基準と工夫",
+    "body": "断捨離で出た不用品の一括処分を避けて活用する方法や、年賀状の残し方と手放し方の基準を考える話題が語られています。また、ストイックな手放しから、本当に必要なものを選び続ける暮らしへ変化したという意見も見られます。"
    },
    {
-    "title": "心と習慣を整える工夫",
-    "body": "新年を迎えるにあたって荷物ではなく習慣を1つだけ持ち込む作法や、持たない生き方を説いた古文の解説を通じて、ストイックに物を減らすことから心に余裕を持つ暮らしへシフトする考え方が語られています。"
+    "title": "愛用アイテムの活用",
+    "body": "山崎実業のマグネットシリコーンバンドやtowerシリーズ新作をはじめ、小物を浮かせて収納したり日々の暮らしをラクにする実用的なアイテムの活用事例が多数紹介されています。"
    },
    {
-    "title": "コンパクトな持ち物と収納",
-    "body": "ノートPCの裏に貼るオーガナイザーや、かさばらない本革製サコッシュ、充電器など、限られたスペースや移動中でもすっきりと暮らすための実用的なアイテムや工夫が紹介されています。"
+    "title": "心と習慣の整え方",
+    "body": "新年を迎えるにあたって物ではなく習慣を一つ持ち込む作法や、鴨長明の『方丈記』に学ぶ持たない生き方など、心に余裕を持たせるためのライフスタイルのヒントが共有されています。"
    }
   ],
   "keywords": [
@@ -55,17 +55,17 @@
    "ミニマリスト",
    "収納",
    "手放す",
-   "ノートPC"
+   "アイテム"
   ]
  },
  "things": [
   {
    "name": "服",
-   "count": 15
+   "count": 16
   },
   {
    "name": "スマホ",
-   "count": 7
+   "count": 6
   },
   {
    "name": "バッグ",
@@ -89,10 +89,6 @@
   },
   {
    "name": "トレーラー",
-   "count": 3
-  },
-  {
-   "name": "バックパック",
    "count": 3
   },
   {
@@ -136,6 +132,10 @@
    "count": 2
   },
   {
+   "name": "ジャケット",
+   "count": 2
+  },
+  {
    "name": "ジーンズ",
    "count": 2
   },
@@ -152,15 +152,15 @@
    "count": 2
   },
   {
-   "name": "テレビ",
-   "count": 2
-  },
-  {
    "name": "ノート",
    "count": 2
   },
   {
    "name": "ノートPC",
+   "count": 2
+  },
+  {
+   "name": "バックパック",
    "count": 2
   },
   {
@@ -193,10 +193,6 @@
   },
   {
    "name": "変換プラグ",
-   "count": 2
-  },
-  {
-   "name": "家電",
    "count": 2
   },
   {
@@ -236,7 +232,6 @@
   "Dengarden",
   "FOX43",
   "FUDGE.jp",
-  "Fast Company（働き方）",
   "FinanceBuzz",
   "Funliday",
   "Good Housekeeping",
@@ -244,7 +239,6 @@
   "Her Campus",
   "Homes and Gardens",
   "House Beautiful",
-  "HousingWire",
   "Howl.Link",
   "IMAGE Magazine",
   "Ideal Home",
@@ -261,6 +255,7 @@
   "Modern Ghana",
   "MonoMax",
   "New Atlas",
+  "NewVision.co.ug",
   "NewsBreak: Local News & Alerts",
   "NewsBytes",
   "No Sidebar",
@@ -278,7 +273,6 @@
   "The Korea Daily",
   "The Minimal Mom",
   "The Minimalists",
-  "The New York Times",
   "The Simplicity Habit",
   "The Spruce",
   "The Times of India",
@@ -302,6 +296,7 @@
   "note #持たない暮らし",
   "note #断捨離",
   "theopenpress.in",
+  "www.instyle.com",
   "うにのゆるシンプルな暮らし",
   "ぴーこ｜ゆるっとミニマルな日常",
   "やましたひでこ断捨離",
@@ -320,6 +315,7 @@
   "リンネル.jp",
   "レイの小さな暮らし",
   "千葉テレビ放送株式会社",
+  "女性セブンプラス",
   "小さな暮らしノート",
   "山陽新聞",
   "早稲田大学",
@@ -334,6 +330,236 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "ed7496d11682c799",
+   "url": "https://note.com/kuma_ayano/n/n7d18f8ae0edc",
+   "title_original": "100日note投稿チャレンジ・Day4ー職場で断捨離！ー",
+   "source": "note #断捨離",
+   "image": "https://assets.st-note.com/production/uploads/images/355044684/rectangle_large_type_2_5b12b31e29dc25cea6ad563c2e283165.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-24T13:20:41+00:00",
+   "title_ja": "職場で断捨離に取り組んだ人の記録",
+   "summary_ja": "100日投稿チャレンジの一環として、職場のデスク周りや身の回りの整理・断捨離を行ったエピソードを綴った記事。仕事環境の不要物を減らして整える取り組みが紹介されている。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "de6636c12bdf1dac",
+   "url": "https://www.instyle.com/how-to-build-a-capsule-wardrobe-12368763",
+   "title_original": "How to Curate Your Perfect Capsule Wardrobe, According to a Fashion Designer",
+   "source": "www.instyle.com",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-24T13:10:00+00:00",
+   "title_ja": "デザイナーが教える理想のカプセルワードローブの選び方",
+   "summary_ja": "ファッションデザイナーの助言をもとに、無駄のないカプセルワードローブを構築する方法を解説した記事。手持ちの服を絞り込み、自分にとって本当に必要な衣服だけを厳選する考え方を紹介している。",
+   "category": "服・ファッション",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "142c67d09fc5a0fd",
+   "url": "https://note.com/minimalist_life_/n/n2f9eca02a68a",
+   "title_original": "今年ミニマリストが役に立った書籍とアイテムをご紹介",
+   "source": "note #ミニマリスト",
+   "image": "https://assets.st-note.com/production/uploads/images/355033312/rectangle_large_type_2_c31a5330cdb7565a31c9f6542c4b0b50.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-24T13:02:12+00:00",
+   "title_ja": "ミニマリストが今年役に立った本やアイテムを紹介",
+   "summary_ja": "ミニマリストがこの一年間で生活に取り入れて役に立った書籍や愛用アイテムを紹介する記事。年末の片づけの時期に合わせて、暮らしをシンプルに整えるための愛用品がまとめられている。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "4a4c8dacf642ada0",
+   "url": "https://www.roomie.jp/2026/12/1960576",
+   "title_original": "山崎実業の「シリコーンバンド」に待望の小さいサイズが登場。もうなんでも浮かせられる！",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261224_yamajitsu02_top.png?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-24T13:00:08+00:00",
+   "title_ja": "山崎実業のマグネットシリコーンバンドを活用する話",
+   "summary_ja": "愛用している山崎実業の「マグネットシリコーンバンド タワー」に小さいサイズが登場。限られたキッチンスペースでも小物を浮かせて収納し、日々の暮らしをラクにする実用的なアイテムとして紹介している。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "シリコーンバンド"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "bb710a3c4c6588c9",
+   "url": "https://ure.pia.co.jp/articles/-/3603782",
+   "title_original": "【山崎実業】カプセルトイの収納にもめちゃ良い！「towerシリーズ新作アイテム」が家じゅうで大活躍した話（1/2） - ハピママ*",
+   "source": "ウレぴあ総研",
+   "image": "https://urepia.ismcdn.jp/mwimgs/9/2/-/img_9231e23aa830694434408b978f89ba59138261.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-24T12:40:00+00:00",
+   "title_ja": "山崎実業towerシリーズ新作の収納活用術",
+   "summary_ja": "山崎実業のtowerシリーズ新作アイテムが家中で大活躍している事例。カプセルトイの収納など、身の回りの細かなアイテムをすっきりと整理するためのアイデアを紹介している。",
+   "category": "部屋・収納",
+   "axis": "own",
+   "things": [
+    "towerシリーズ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "f874faf153910958",
+   "url": "https://www.roomie.jp/2026/12/1956125",
+   "title_original": "キャンプだけで使うのはもったいない。ZEN Campsの「黒いグローブ」が頼もしい理由",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/IMG_0449-2.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-24T12:00:59+00:00",
+   "title_ja": "キャンプ以外でも活躍するZEN Campsの黒いグローブ",
+   "summary_ja": "キャンプ用としてだけでなく普段使いにも便利なZEN Campsの黒い牛革グローブの紹介。炭汚れが目立ちにくく、テント設営から調理までこれ一双でこなせる愛用品としての使い心地を語っている。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "グローブ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "65785dd80bfb1ad5",
+   "url": "https://www.aslobcomesclean.com/2026/12/542-how-to-clean-your-room-or-any-room",
+   "title_original": "542: How to Clean Your Room! (Or Any Room)",
+   "source": "A Slob Comes Clean",
+   "image": "https://www.aslobcomesclean.com/wp-content/uploads/2026/08/New-Podcast-Art-2026-sm-size-1024x1024.png",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-24T12:00:15+00:00",
+   "title_ja": "部屋の片付けをスムーズに進める手法の紹介",
+   "summary_ja": "圧倒されがちな部屋の片付け作業を、独自のメソッドを使って小さなステップに分解しながら進める方法を解説している。散らかった空間を無理なく整えるための考え方を知ることができる。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "d5d910abc8ae0ed2",
+   "url": "https://www.roomie.jp/2026/12/1957636",
+   "title_original": "たった15㎝のベースで、70㎝の枝物を安定して飾れた！ 水替えも億劫にならないよ",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/a330e45708e5d77f129b6435f316d1cd.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-24T11:30:58+00:00",
+   "title_ja": "15cmのベースで70cmの枝物を飾る暮らし",
+   "summary_ja": "田舎の戸建てで子育てをするライターが、直径15cmのベースを使って70cmの枝物を安定して飾り、水替えの負担を減らしている事例。",
+   "category": "暮らしの実例",
+   "axis": "own",
+   "things": [
+    "ベース",
+    "枝物"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "56cb23166bfbeddc",
+   "url": "https://www.roomie.jp/2026/12/1957466",
+   "title_original": "洗濯のやらかし、なくせそう。ふわふわの洗濯ネットに替えたら、ニットもジャケットも洗えるようになった",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261217_daiya_flandry_01.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-24T11:00:49+00:00",
+   "title_ja": "洗濯ネットを替えてニットやジャケットを自宅で洗う",
+   "summary_ja": "コンパクトな2LDKで暮らすライターが、ふわふわの洗濯ネットに買い替えたことで、ニットやジャケットを自宅で洗えるようになった話。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "洗濯ネット",
+    "ニット",
+    "ジャケット"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "6a8a1fc6fd62df6f",
+   "url": "https://www.youtube.com/shorts/qW7zozVnEN8",
+   "title_original": "【ミニマリスト】大切にしたい子どもとの時間",
+   "source": "ミニマリスト Nozomi",
+   "image": "https://i2.ytimg.com/vi/qW7zozVnEN8/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-24T11:00:11+00:00",
+   "title_ja": "子どもとミニマルに暮らすミニマリストの習慣",
+   "summary_ja": "ミニマリスト歴12年で服3着、持ち物40個で暮らす主婦が、乳幼児がいてもスマートに暮らすための部屋の片付けや思考の整理について語る動画。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [
+    "服"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "22308a13bd9f3f57",
+   "url": "https://monomax.jp/archives/375915",
+   "title_original": "【ただの黒ニューバランスじゃない】秋冬限定USA製「U992」を試し履き！差し色が光るレザーの奥行きと快適な履き心地をレビュー",
+   "source": "MonoMax",
+   "image": "https://monomax.jp/official/wp-content/uploads/2026/12/IMG_2328.jpeg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-24T10:00:02+00:00",
+   "title_ja": "秋冬限定のUSA製ニューバランス「U992」の履き心地",
+   "summary_ja": "秋冬限定で作られたUSA製の黒いニューバランス「U992」を実際に試し履きし、レザーの質感や快適な履き心地についてレビューしている記事です。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "ニューバランス U992"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "14d2384bf543b8d4",
+   "url": "https://monomax.jp/archives/372543",
+   "title_original": "【歴史に残る名デザインが5.5万円】着けて確信した“ミニマリズムの極み”！ブラウン復刻腕時計に惚れた／No.1モノ雑誌編集長のお墨付き『コレ買いです』Vol.194",
+   "source": "MonoMax",
+   "image": "https://monomax.jp/official/wp-content/uploads/2026/12/braun-chronograph-watch.jpg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-24T09:00:36+00:00",
+   "title_ja": "ブラウンの復刻腕時計に惚れたミニマリズムの極み",
+   "summary_ja": "歴史に残る名デザインとされるブラウンの復刻腕時計を紹介。ミニマリズムの極みを感じさせる外観と、着けて確信した魅力をモノ雑誌編集長が語る。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "腕時計"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "46d3a73cc68660d4",
+   "url": "https://j7p.jp/189184",
+   "title_original": "《私が「やめた習慣」》川上麻衣子さん、40年続けた日記も、好きだった車の運転も、自宅のソファもやめてシンプルな生活に いまは身も心もすっきり (1/1)",
+   "source": "女性セブンプラス",
+   "image": "https://j7p.jp/wp-content/uploads/2026/12/teikyo_kawakami_maiko_01.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-24T07:00:00+00:00",
+   "title_ja": "川上麻衣子さんがやめた習慣とシンプルな暮らし",
+   "summary_ja": "40年続けた日記や車の運転、自宅のソファなどを思い切って手放した川上麻衣子さん。多くのものをやめて身も心もすっきりと暮らす現在のライフスタイル。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [
+    "ソファ",
+    "日記帳"
+   ],
+   "importance": 4
+  },
   {
    "id": "d8785911d27b0c69",
    "url": "https://note.com/natunattu/n/n11b699c1faff",
@@ -578,6 +804,38 @@
    "importance": 3
   },
   {
+   "id": "d0301e0677e9cdc4",
+   "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/woman-reaches-breaking-point-friend-133033632.html",
+   "title_original": "Woman Reaches Breaking Point After Friend Asks Her to Help Declutter Two Homes Before Christmas",
+   "source": "Yahoo",
+   "image": "https://s.yimg.com/lo/mysterio/api/78a01101348357d17fa97c406a88521dbf81cc353e941c68c32da7d5d676f0b4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbackyard_garden_lover_223%2F351ed63f02d10fa291e59a8762a6b075",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-23T13:30:33+00:00",
+   "title_ja": "クリスマス前に2つの家を片付けるよう頼まれ、限界に達した女性の体験",
+   "summary_ja": "友人に2軒の家の整理を依頼され、精神的に追い詰められた女性が、何を手放すか・どのように捨てたかを語ります。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "008cb2570181423d",
+   "url": "https://www.realsimple.com/amazon-storage-solutions-december-2026-12405904",
+   "title_original": "23 Amazon Storage Solutions That Will Tidy Up Every Room in Your Home This Month",
+   "source": "Real Simple",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-23T13:30:00+00:00",
+   "title_ja": "Amazonの収納アイテム23選で全室をすっきり整理",
+   "summary_ja": "Amazonで購入できる収納グッズ23点を紹介し、部屋ごとの整理に活かす方法を提示しています。",
+   "category": "部屋・収納",
+   "axis": "own",
+   "things": [],
+   "importance": 3
+  },
+  {
    "id": "9a083527c47a30f1",
    "url": "https://note.com/yashiropub88/n/na47e76428be3",
    "title_original": "【その部屋、重すぎませんか？】800年前のミニマリスト・鴨長明の『方丈記』をマンガでわかりやすく解説",
@@ -609,6 +867,22 @@
    "things": [
     "年賀状"
    ],
+   "importance": 3
+  },
+  {
+   "id": "26a77244b1a56da9",
+   "url": "https://www.newvision.co.ug/category/entertainment/build-a-wooden-cabin-and-enjoy-minimalist-liv-NV_155925_122026",
+   "title_original": "Ent. & Lifestyle: Build a wooden cabin and enjoy minimalist",
+   "source": "NewVision.co.ug",
+   "image": "https://newvision-media.s3.amazonaws.com/cms/07b19e0e-a7c4-4039-9662-e2ecc6850ab4.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-23T13:00:05+00:00",
+   "title_ja": "木製キャビンを建ててミニマリスト生活を楽しむ",
+   "summary_ja": "木の小屋を自作し、シンプルな暮らしを実践する様子を紹介しています。",
+   "category": "暮らしの実例",
+   "axis": "own",
+   "things": [],
    "importance": 3
   },
   {
@@ -7042,287 +7316,6 @@
    "axis": "reduce",
    "things": [],
    "importance": 3
-  },
-  {
-   "id": "f8674d45844df85e",
-   "url": "https://www.housebeautiful.com/lifestyle/organizing-tips/a74592763/sentimental-items-decluttering",
-   "title_original": "7 Sentimental Items Actually Worth Saving, According to Pro Organizers",
-   "source": "House Beautiful",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/144e8aef-06b8-4014-a682-d185e0a3f2b5.jpeg?crop=1xw:0.752xh;0xw,0.075xh&resize=1200:*",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-09T19:09:21+00:00",
-   "title_ja": "プロが選ぶ保存すべき7つの思い出の品",
-   "summary_ja": "プロの整理術士が、感情的価値が高く実際に残すべき7つの思い出の品を選出。ミニマリストが手放し基準を見直す参考になる内容。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "cafc75a6336bbbd9",
-   "url": "https://www.newsbreak.com/decluttering-mom-311255187/5058311349979-family-declutters-their-dvd-player-after-a-gifted-new-tv-refused-to-play-a-library-disc-then-keeps-the-basement-playstation-that-plays-beetlejuice-just-fine",
-   "title_original": "Family Declutters Their DVD Player After A Gifted New TV Refused To Play A Library Disc, Then Keeps The Basement PlayStation That Plays Beetlejuice Just Fine",
-   "source": "NewsBreak: Local News & Alerts",
-   "image": "https://img.particlenews.com/img/id/1j2jo7_1HusGGgt00",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-09T16:52:01+00:00",
-   "title_ja": "新しいテレビの不具合を機にDVDプレーヤーを手放した話",
-   "summary_ja": "もらった新しいテレビで図書館のディスクが再生されなかったためDVDプレーヤーを整理した。一方でプレステは地下に残している。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "DVDプレーヤー",
-    "テレビ",
-    "プレイステーション"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "1fdcb92533674e62",
-   "url": "https://www.fastcompany.com/91654059/friction-maxxing-why-a-little-inconvenience-is-good-for-you?partner=rss&amp%3Butm_source=rss&amp%3Butm_medium=feed&amp%3Butm_campaign=rss+fastcompany&amp%3Butm_content=rss",
-   "title_original": "‘Friction-maxxing’: Why a little inconvenience is good for you",
-   "source": "Fast Company（働き方）",
-   "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91654059-friction-maxxing-why-a-little-inconvenience-is-good-for-yo.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-09T16:00:00+00:00",
-   "title_ja": "あえて不便を取り入れる生産性の考え方",
-   "summary_ja": "テクノロジーに頼らず、あえて日常生活に少しの不便や摩擦を取り入れることで暮らしや生産性を見直す新しいトレンドについて解説しています。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "63ddf173318bf9f1",
-   "url": "https://www.roomie.jp/2026/12/1951485",
-   "title_original": "スライドカバーを閉じれば電源OFF。約7cmのミニマウスが、持ち歩きの正解かも",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/1-12.png?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-09T13:15:16+00:00",
-   "title_ja": "スライドカバーで電源OFF、約7cmミニマウスの持ち歩き術",
-   "summary_ja": "スライドカバーを閉じると電源が切れる約7cmのコンパクトミニマウスは、軽さとサイズで外出作業に最適だが、操作性にやや課題があると報告されている。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "ミニマウス"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "000ebf689712a753",
-   "url": "https://monomax.jp/archives/375440",
-   "title_original": "【500mLペットボトルより軽い!?】約300gの“黒いしずく型バッグ”新作！擦れに強いタイベック＆12ポケットの整理力をスタイリストが検証",
-   "source": "MonoMax",
-   "image": "https://monomax.jp/official/wp-content/uploads/2026/12/261010-167042.jpg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-09T13:00:40+00:00",
-   "title_ja": "約300gの黒いしずく型バッグが新登場、12ポケットで整理力UP",
-   "summary_ja": "500mLペットボトルより軽い約300gの黒いしずく型バッグは、耐摩耗タイベック素材で12ポケットを備え、軽量かつ整理しやすいとスタイリストが評価した。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "しずく型バッグ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "e67234b267407a09",
-   "url": "https://www.theguardian.com/food/2026/dec/09/christmas-cupboard-chutney-zero-waste-cooking",
-   "title_original": "Tom Hunt’s recipe for zero-waste Christmas cupboard chutney | Waste not",
-   "source": "The Guardian（暮らし）",
-   "image": "https://i.guim.co.uk/img/media/6c660528cd30d1d9bc8ae80a4cd4e3e16cdf87b4/96_0_2848_2279/master/2848.jpg?width=140&quality=85&auto=format&fit=max&s=9f37ca0eeadf47687772c8aeb22f8ba2",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-09T13:00:40+00:00",
-   "title_ja": "ゼロウェイスト・クリスマス用チャツネの作り方",
-   "summary_ja": "余った果物・野菜・スパイスを活用し、BakeCalcs.ukの計算ツールで比率を調整して作る、無駄を出さないクリスマス向けチャツネレシピを紹介。",
-   "category": "キッチン・食",
-   "axis": "reduce",
-   "things": [],
-   "importance": 2
-  },
-  {
-   "id": "a1072687b2612421",
-   "url": "https://www.roomie.jp/2026/12/1950854",
-   "title_original": "写真を撮っていたら、動画を撮り逃した…。この三脚なら、カメラとスマホで両方残せそう",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261207hanawa_main.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-09T12:30:35+00:00",
-   "title_ja": "カメラとスマホを両方使える三脚のレビュー",
-   "summary_ja": "旅行先の風景やイベントで、写真と動画をどちらも逃さず残すために役立つ三脚を紹介している。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "三脚",
-    "カメラ",
-    "スマホ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "44b7cfd222b163ad",
-   "url": "https://www.roomie.jp/2026/12/1951590",
-   "title_original": "あの亀の子束子のスポンジに、イチゴとミカンの冬限定カラーが登場！抗菌・防カビ機能もそのまま",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/20261208_kamenokowinter_eye.png?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-09T12:00:06+00:00",
-   "title_ja": "亀の子束子のスポンジに冬限定カラーが登場",
-   "summary_ja": "抗菌・防カビ機能を備えた亀の子束子のスポンジについて、イチゴとミカンの冬限定カラーを紹介している。",
-   "category": "キッチン・食",
-   "axis": "own",
-   "things": [
-    "スポンジ"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "84db03866f9615bf",
-   "url": "https://www.roomie.jp/2026/12/1952364",
-   "title_original": "リップクリームより小さいのに最大600ルーメン。純チタンボディの小型ライトが頼もしすぎた",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/rm261209_23.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-09T11:30:07+00:00",
-   "title_ja": "リップクリームサイズの小型ライトを使ってみた",
-   "summary_ja": "リップクリームより小さく、最大600ルーメンの明るさを持つ純チタンボディの小型ライトを紹介している。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "小型ライト"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "0a6a8964e4c40cab",
-   "url": "https://nosidebar.com/make-your-home-easier-to-live-in",
-   "title_original": "7 Ways to Make Your Home Easier to Live In",
-   "source": "No Sidebar",
-   "image": "https://nosidebar.com/wp-content/uploads/make-your-home-easier-to-live-in.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-09T09:00:00+00:00",
-   "title_ja": "調理器具を増やしすぎた経験から気づいた暮らしの整え方",
-   "summary_ja": "便利な調理器具を増やした結果かえって料理が複雑になった経験から、道具を減らして暮らしを楽にする方法について解説している。",
-   "category": "キッチン・食",
-   "axis": "reduce",
-   "things": [
-    "キッチンツール",
-    "家電"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "52bd49913567cb63",
-   "url": "https://www.roomie.jp/2026/12/1951451",
-   "title_original": "腰は支えたいけど、お腹は締め付けたくない。こんなサポーターを待っていた",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/slim1.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-09T00:45:13+00:00",
-   "title_ja": "腰をしっかり支えてお腹を締め付けないサポーター",
-   "summary_ja": "座ったときにお腹が圧迫されるストレスを解消しつつ、腰まわりをしっかり支えてくれるベルト幅を抑えた腰用サポーターの紹介。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "腰サポーター"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "2217b208fd9e5961",
-   "url": "https://minimalist-fudeko.com/year-end-small-declutter-projects",
-   "title_original": "家じゅうは無理でも、これなら年内に終わる。小さな片づけプロジェクト5つ",
-   "source": "筆子ジャーナル",
-   "image": "https://minimalist-fudeko.com/wp-content/uploads/2026/12/using-old-cell-phone.jpg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-09T00:10:30+00:00",
-   "title_ja": "年内に無理なく終わらせるための小さな片づけ術5選",
-   "summary_ja": "家じゅうを一気に片づけようとせず、範囲を絞った小さなプロジェクトを1つ選んで年末までに終わらせるための実践的な片づけのコツ。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "ffb425ab7a841e5e",
-   "url": "https://topics.smt.docomo.ne.jp/article/allaboutnews/life/allaboutnews-169499",
-   "title_original": "「パンパンに洋服を入れても安心」ニトリの“クリア収納バッグ”が年末の片づけにも活躍！中身が見えて誰の布団かすぐわかる",
-   "source": "ｄメニューニュース",
-   "image": "https://img.topics.smt.news.goo.ne.jp/picture/allaboutnews/m_allaboutnews-169499.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-09T00:10:00+00:00",
-   "title_ja": "中身が見えて収納しやすいニトリのクリア収納バッグ",
-   "summary_ja": "洋服や布団などをパンパンに入れても安心で、中身がひと目でわかるため誰の荷物かすぐわかるニトリのクリア収納バッグの活用法。",
-   "category": "部屋・収納",
-   "axis": "own",
-   "things": [
-    "クリア収納バッグ"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "05a465ab3c3df1b7",
-   "url": "https://www.housingwire.com/articles/pulte-design-trends-2027",
-   "title_original": "Warm minimalism, textured layers: Pulte’s 2027 design trends",
-   "source": "HousingWire",
-   "image": "https://www.housingwire.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-08T092500.992.jpg",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-08T21:52:45+00:00",
-   "title_ja": "温かみのあるミニマリズムと2027年のデザイントレンド",
-   "summary_ja": "2027年のデザイントレンドとして、温かみのあるミニマリズムやテクスチャーを重ねた空間づくりについて紹介している。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [],
-   "importance": 2
-  },
-  {
-   "id": "22788c4330386486",
-   "url": "https://www.southernliving.com/things-toss-before-new-year-12354882",
-   "title_original": "5 Things To Toss Now For A Less Cluttered Home In The New Year",
-   "source": "Southern Living",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-08T20:25:00+00:00",
-   "title_ja": "すっきりした家にするために今手放すべき5つの物",
-   "summary_ja": "新年をすっきりと迎えるために、家の中が散らかる原因となる物を手放して片付けるためのポイントを紹介している。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "dab01bad00ee022c",
-   "url": "https://www.nytimes.com/wirecutter/reviews/best-carry-on-travel-bags",
-   "title_original": "The 6 Best Carry-On Travel Backpacks for 2026 | Reviews by Wirecutter",
-   "source": "The New York Times",
-   "image": "https://cdn.thewirecutter.com/wp-content/media/2024/09/carryontravelbackpacks-2048px-7701-2x1-1.jpg?auto=webp&quality=75&crop=1.91:1&width=1200",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-08T18:06:15+00:00",
-   "title_ja": "2026年版・機内持ち込みにおすすめの旅行用バックパック6選",
-   "summary_ja": "2026年におすすめとされる機内持ち込み用の旅行用バックパックを6つ紹介した検証レビュー記事。旅の荷物をまとめて軽快に移動したい人に向けて、機能性に優れたバックパックの選択肢を提示している。",
-   "category": "旅・持ち歩き",
-   "axis": "own",
-   "things": [
-    "バックパック"
-   ],
-   "importance": 2
   }
  ]
 }
