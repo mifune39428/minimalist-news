@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T07:37:23.889325+09:00",
+ "updated_at": "2026-12-25T14:07:02.751121+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,33 +27,40 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-12-25T07:39:29.609504+09:00",
+  "generated_at": "2026-12-25T14:08:58.895055+09:00",
   "days": 3,
-  "period": "12月23日〜12月25日",
+  "period": "12月24日〜12月25日",
   "count": 45,
-  "reduce_count": 26,
-  "own_count": 19,
-  "overview": "年末に向けた片付けの手順や不要な物の手放し方、日々の持ち物を減らして効率化する工夫についての記事が多く語られています。",
-  "reduce": "年末の大掃除や断捨離に向けた手順や捨て方のコツ、数を減らすストイックさから自分に必要なものを選ぶ姿勢への変化が語られています。",
-  "own": "PCやバッグ周りの小物をまとめる収納グッズや、長く愛用できるカプレットワードローブなどの厳選された持ち物が紹介されています。",
+  "reduce_count": 23,
+  "own_count": 22,
+  "overview": "年末を控え、掃除や整理整頓の具体的な手順から、心の余白を生むための習慣の見直しまで、計45件の記事が公開されました。物や人間関係を単に減らすだけでなく、自分にとって本当に必要なものを選び取り、心地よい暮らしを整える姿勢が共通しています。",
+  "reduce": "無理なく片付けるための手順やメソッドの紹介に加え、物理的な物だけでなく惰性の人間関係や習慣を手放し、心の余裕を取り戻すことの重要性が語られています。",
+  "own": "機能性と手入れのしやすさを重視した衣類や、移動・作業効率を高めるガジェット、山崎実業のtowerシリーズを活用した省スペースな収納術が注目を集めています。",
   "points": [
    {
-    "title": "年末の大掃除と片付け手順",
-    "body": "掃除を始める前にエリアの順番や捨てるか残すかを紙に書き出す手順や、古い年賀状や家庭用品を見直すポイントが解説されています。"
+    "title": "無理のない片付け術",
+    "body": "大掃除や整理を挫折させないため、エリアを絞る、5つの質問で判断する、小さなステップに分解するなど、プロや経験者が具体的な手順やメソッドを解説しています。"
    },
    {
-    "title": "仕事道具の持ち運び効率化",
-    "body": "コクヨの貼るポーチやサンワダイレクトのオーガナイザーをPC裏に貼り、自宅と外出先で仕事道具を詰め替えない工夫が紹介されています。"
+    "title": "持ち物を見直す基準",
+    "body": "憧れの家電を買っても結局使わなかったという失敗談を教訓に、数にこだわらず自分のライフスタイルに本当に必要なものを選び取る大切さが語られています。"
    },
    {
-    "title": "手放す基準の意識の変化",
-    "body": "単に数を減らすストイックな手放しから、本当に必要なものを選び取る暮らしへの移行や、年賀状の残し方と手放す基準が提案されています。"
+    "title": "浮かせる収納の活用",
+    "body": "山崎実業のtowerシリーズなどを使用し、マグネットや専用ツールで小物を浮かせて収納することで、限られたスペースを有効活用する事例が多く見られます。"
+   },
+   {
+    "title": "移動と作業の効率化",
+    "body": "ノートPCにポーチやオーガナイザーを貼り付けて小物をまとめるなど、自宅と外出先で道具を詰め替える手間を省き、機動力を高める工夫が紹介されています。"
    }
   ],
   "keywords": [
-   "手放す",
+   "断捨離",
+   "ミニマリスト",
    "片付け",
-   "収納"
+   "山崎実業",
+   "手放す",
+   "暮らし"
   ]
  },
  "things": [
@@ -62,12 +69,12 @@
    "count": 17
   },
   {
-   "name": "スマホ",
+   "name": "バッグ",
    "count": 6
   },
   {
-   "name": "バッグ",
-   "count": 6
+   "name": "スマホ",
+   "count": 5
   },
   {
    "name": "洋服",
@@ -75,6 +82,10 @@
   },
   {
    "name": "コート",
+   "count": 4
+  },
+  {
+   "name": "ジャケット",
    "count": 4
   },
   {
@@ -86,11 +97,19 @@
    "count": 3
   },
   {
+   "name": "イヤホン",
+   "count": 3
+  },
+  {
+   "name": "ジーンズ",
+   "count": 3
+  },
+  {
    "name": "タブレット",
    "count": 3
   },
   {
-   "name": "トレーラー",
+   "name": "バックパック",
    "count": 3
   },
   {
@@ -98,19 +117,7 @@
    "count": 3
   },
   {
-   "name": "写真",
-   "count": 3
-  },
-  {
-   "name": "手帳",
-   "count": 3
-  },
-  {
    "name": "洗剤",
-   "count": 3
-  },
-  {
-   "name": "財布",
    "count": 3
   },
   {
@@ -126,27 +133,7 @@
    "count": 2
   },
   {
-   "name": "まな板",
-   "count": 2
-  },
-  {
-   "name": "アプリ",
-   "count": 2
-  },
-  {
-   "name": "イヤホン",
-   "count": 2
-  },
-  {
    "name": "カード",
-   "count": 2
-  },
-  {
-   "name": "ジャケット",
-   "count": 2
-  },
-  {
-   "name": "ジーンズ",
    "count": 2
   },
   {
@@ -154,11 +141,11 @@
    "count": 2
   },
   {
-   "name": "スーツケース",
+   "name": "タオル",
    "count": 2
   },
   {
-   "name": "タオル",
+   "name": "トレーラー",
    "count": 2
   },
   {
@@ -167,10 +154,6 @@
   },
   {
    "name": "ノートPC",
-   "count": 2
-  },
-  {
-   "name": "バックパック",
    "count": 2
   },
   {
@@ -186,10 +169,6 @@
    "count": 2
   },
   {
-   "name": "メール",
-   "count": 2
-  },
-  {
    "name": "ローラー定規",
    "count": 2
   },
@@ -202,6 +181,10 @@
    "count": 2
   },
   {
+   "name": "写真",
+   "count": 2
+  },
+  {
    "name": "収納用品",
    "count": 2
   },
@@ -210,11 +193,31 @@
    "count": 2
   },
   {
+   "name": "家電",
+   "count": 2
+  },
+  {
    "name": "懐中電灯",
    "count": 2
   },
   {
+   "name": "手帳",
+   "count": 2
+  },
+  {
    "name": "絵本",
+   "count": 2
+  },
+  {
+   "name": "菜箸",
+   "count": 2
+  },
+  {
+   "name": "財布",
+   "count": 2
+  },
+  {
+   "name": "靴",
    "count": 2
   }
  ],
@@ -222,6 +225,7 @@
   "41NBC News",
   "A Slob Comes Clean",
   "AOL.com",
+  "All About（オールアバウト）",
   "Apartment Therapy",
   "AsiaOne.com",
   "Balance Through Simplicity",
@@ -238,6 +242,7 @@
   "FinanceBuzz",
   "Funliday",
   "Good Housekeeping",
+  "Greater Good Magazine",
   "HOLR Magazine",
   "Her Campus",
   "Homes and Gardens",
@@ -265,12 +270,13 @@
   "Oak Ridger",
   "PRESIDENT Online（プレジデントオンライン）",
   "ROOMIE",
-  "Raptitude",
   "Real Simple",
   "SBS",
   "Sarah Therese",
   "Simple Lionheart Life",
   "Southern Living",
+  "T3",
+  "The Economic Times",
   "The Guardian（暮らし）",
   "The Korea Daily",
   "The Minimal Mom",
@@ -287,12 +293,13 @@
   "WIRED",
   "WTOP News",
   "Yahoo",
-  "Yahoo News UK",
   "Yahoo!ニュース",
   "au Webポータル",
+  "autoevolution",
   "https://lightnews.blog.fc2.com/",
   "lee.hpplus.jp",
   "mi-mollet（ミモレ）",
+  "note",
   "note #ミニマリスト",
   "note #少ない服で暮らす",
   "note #持たない暮らし",
@@ -333,6 +340,95 @@
  "count": 400,
  "items": [
   {
+   "id": "c589097c776ae323",
+   "url": "https://note.com/tender_hyssop593/n/na920f27e4b65",
+   "title_original": "ヒーリーで「いい人」卒業？！",
+   "source": "note #断捨離",
+   "image": "https://assets.st-note.com/production/uploads/images/355362617/rectangle_large_type_2_ff13ac72c4dc697504f7b463f1cec265.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-25T05:01:04+00:00",
+   "title_ja": "惰性の人間関係を手放した体験談",
+   "summary_ja": "他人の期待に応えるために演じていた「いい人」を卒業し、自分の心地よさを優先するために人間関係を見直した話。客観的な分析を取り入れ、自分に合わなくなった関係を整理することで、心の余白と清々しさを手に入れた過程が綴られている。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "edb30ff1cbd3784f",
+   "url": "https://www.lifehacker.jp/article/machi-ya-supieldjacket5671-star-997250",
+   "title_original": "冬の通勤着は、暖かさも手入れも重視したい。丸洗いできるエアロゲルジャケット",
+   "source": "ライフハッカー・ジャパン",
+   "image": "https://media.loom-app.com/loom/2026/12/16/fefe6c87-07cc-4f16-9e67-ecdc07d7aa1c/original.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-25T05:00:00+00:00",
+   "title_ja": "手入れが簡単な冬用ジャケット",
+   "summary_ja": "家庭で丸洗いでき、軽さと暖かさを両立した「SUPIELD 立ち襟ジャケット」の紹介。冬の通勤着として、手入れのしやすさと機能性を重視する人向けのアイテム。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "ジャケット"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "9544c00ce4397ab1",
+   "url": "https://www.roomie.jp/2026/12/1963186",
+   "title_original": "来年こそ仕事の生産性を爆上げしたい。今年最後の「自己投資」アイテム4選",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/work1.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-25T04:45:37+00:00",
+   "title_ja": "仕事の効率を上げるキーボード",
+   "summary_ja": "生産性向上を目指す自己投資として、肩幅に合わせて配置できる「分割キーボード」を紹介。トラックボール付きで、姿勢を改善しながら作業効率を高めるための道具。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "キーボード",
+    "トラックボール"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "a688d1b0ddcb55ee",
+   "url": "https://allabout.co.jp/gm/gc/523670",
+   "title_original": "おうちカフェに憧れて2万5000円…「もうコンビニのラテで十分」38歳女性が後悔した家電 [家計簿・家計管理] All About",
+   "source": "All About（オールアバウト）",
+   "image": "https://ix-aa.aacdn.jp/aa/gm/article/5/2/3/6/7/0/1797850636/topimg_original.jpeg?im=AspectCrop=(16,9);Resize=(1600,900)",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-25T04:00:07+00:00",
+   "title_ja": "おうちカフェ家電を買って後悔した話",
+   "summary_ja": "憧れて購入した2万5000円の家電が、結果的に不要となりコンビニのラテで十分だと感じたという体験談。物を持つことへの判断基準や、理想と現実のギャップについて考えさせられる内容です。",
+   "category": "お金・買い方",
+   "axis": "reduce",
+   "things": [
+    "家電"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "c6ba8d2f3e65b2ef",
+   "url": "https://www.roomie.jp/2026/12/1963175",
+   "title_original": "冬のアウターに求めていた暖かさと動きやすさ。この1着なら両立できそう",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/warmjacket2.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-25T03:45:17+00:00",
+   "title_ja": "冬の防寒と動きやすさを両立するジャケット",
+   "summary_ja": "厚さ2mmのエアロゲル中綿と遠赤外線蓄熱素材を使用した、薄手で高機能な防寒ジャケットの紹介。ダウンのようなボリュームを抑えつつ、断熱と蓄熱で冬の外出に対応できるアイテムです。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "ジャケット"
+   ],
+   "importance": 3
+  },
+  {
    "id": "6e56c004c391de5e",
    "url": "https://www.roomie.jp/2026/12/1960490",
    "title_original": "目元まですっぽり。ヨギボーの「アイマスク付きネックピロー」で長い移動が“休憩時間”になった",
@@ -347,6 +443,24 @@
    "axis": "own",
    "things": [
     "アイマスク付きネックピロー"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "0e2693a57d65065c",
+   "url": "https://monomax.jp/archives/379560",
+   "title_original": "【もはや走る秘密基地】全車2人乗り＆64PSターボの新型スペーシア・ベース！モンベルコラボまで揃う軽商用バンを自動車のプロが解説",
+   "source": "MonoMax",
+   "image": "https://monomax.jp/official/wp-content/uploads/2026/12/suzuki-spacia-base-van.jpg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-24T22:30:08+00:00",
+   "title_ja": "新型軽バン「スペーシア・ベース」の紹介",
+   "summary_ja": "2人乗りでターボエンジンを搭載した、軽商用バン「スペーシア・ベース」の解説記事。車内を自分好みの空間にカスタマイズできるため、移動や趣味の道具をミニマルに管理したい人にとって、新しい暮らしの選択肢となり得る一台です。",
+   "category": "暮らしの実例",
+   "axis": "own",
+   "things": [
+    "軽自動車"
    ],
    "importance": 3
   },
@@ -366,6 +480,24 @@
    "things": [
     "ゴミ袋",
     "洗剤"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "0d555be5002a5692",
+   "url": "https://www.autoevolution.com/news/lava-is-a-customizable-tiny-house-designed-for-modern-living-in-connection-with-nature-280391.html",
+   "title_original": "Lava Is a Customizable Tiny House Designed for Modern Living in Connection With Nature",
+   "source": "autoevolution",
+   "image": "https://s1.cdn.autoevolution.com/images/news/lava-is-a-customizable-tiny-house-designed-for-modern-living-in-connection-with-nature-280391_1.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-24T21:33:21+00:00",
+   "title_ja": "自然と調和するタイニーハウス「Lava」",
+   "summary_ja": "自然とのつながりを重視した、カスタマイズ可能なタイニーハウス「Lava」の紹介記事。限られたスペースで効率的に暮らすための設計や、ミニマルな住環境の構築に興味がある人にとって参考になる事例です。",
+   "category": "暮らしの実例",
+   "axis": "own",
+   "things": [
+    "タイニーハウス"
    ],
    "importance": 4
   },
@@ -468,6 +600,22 @@
    "importance": 3
   },
   {
+   "id": "94316ed6ec6741db",
+   "url": "https://www.goodhousekeeping.com/home/organizing/a74724454/pro-organizers-say-dont-need-duplicates",
+   "title_original": "Pro Organizers Agree: Most People Have Too Many of These Household Items",
+   "source": "Good Housekeeping",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/2917620d-98cd-486f-ab55-5836428efc23.jpg?crop=1xw:0.75xh;0xw,0.134xh&resize=1200:*",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-24T14:44:50+00:00",
+   "title_ja": "プロが教える、家庭で持ちすぎなものとは",
+   "summary_ja": "整理収納のプロが、多くの人がつい溜め込んでしまう家庭用品について解説した記事。物を減らす際の基準や、整理の考え方のヒントが得られる内容。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
    "id": "984a740fad702c2c",
    "url": "https://www.roomie.jp/2026/12/1961147",
    "title_original": "仕事道具を詰め直す必要なし。自宅でも外出先でも使いたいコクヨの「ハコビズ2」",
@@ -485,6 +633,24 @@
     "マウス",
     "充電器",
     "イヤホン"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "b910cce3bb4d048c",
+   "url": "https://www.t3.com/luxury/style/i-tested-7-of-the-best-high-end-edc-backpacks-for-techies-heres-how-they-stacked-up-2026",
+   "title_original": "I tested 7 of the best high-end EDC backpacks for techies – here's how they stacked up",
+   "source": "T3",
+   "image": "https://cdn.mos.cms.futurecdn.net/hxHK3NAx2ygu7WRnUDisiN-1920-80.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-24T14:00:00+00:00",
+   "title_ja": "テック系ミニマリスト向けバックパックの比較検証",
+   "summary_ja": "ガジェットを持ち歩く人向けの高機能なバックパック7種をテストした記事。持ち物を厳選する際の参考になる、機能性の高いバッグの比較情報がまとめられている。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "バックパック"
    ],
    "importance": 3
   },
@@ -720,6 +886,22 @@
    "importance": 3
   },
   {
+   "id": "ffe4f6e14d7dd403",
+   "url": "https://m.economictimes.com/news/videos/the-simple-living-socialist-behind-shriram-groups-2-lakh-crore-empire-r-thyagarajan-the-quest/videoshow/137007885.cms",
+   "title_original": "The Simple-Living Socialist Behind Shriram Group’s ₹2 Lakh Crore Empire | R. Thyagarajan | The Quest",
+   "source": "The Economic Times",
+   "image": "https://img.etimg.com/thumb/msid-137007885,width-1200,height-900,overlay-economictimes/news/videos/the-simple-living-socialist-behind-shriram-groups-2-lakh-crore-empire-r-thyagarajan-the-quest.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-24T08:14:05+00:00",
+   "title_ja": "巨大企業創業者のシンプルな暮らし",
+   "summary_ja": "数兆円規模の企業を築いた創業者の、質素な暮らしや生き方についての紹介。ミニマリズムに通じる哲学を学べる可能性があるため関連ありとする。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
+  {
    "id": "46d3a73cc68660d4",
    "url": "https://j7p.jp/189184",
    "title_original": "《私が「やめた習慣」》川上麻衣子さん、40年続けた日記も、好きだった車の運転も、自宅のソファもやめてシンプルな生活に いまは身も心もすっきり (1/1)",
@@ -769,6 +951,22 @@
    "axis": "reduce",
    "things": [],
    "importance": 3
+  },
+  {
+   "id": "3a0df6b72dfae2a5",
+   "url": "https://balancethroughsimplicity.com/reset-your-life",
+   "title_original": "14 Ways to Reset Your Life",
+   "source": "Balance Through Simplicity",
+   "image": "https://balancethroughsimplicity.com/wp-content/uploads/2023/03/3-6-683x1024.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-24T04:28:00+00:00",
+   "title_ja": "人生をリセットする14の方法",
+   "summary_ja": "日々の生活で疲弊を感じている人に向けて、本当に大切なものに立ち返るための14のステップを紹介。暮らしを簡素にし、心の余裕を取り戻すための考え方が網羅されている。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
   },
   {
    "id": "f0cdaedd5c5ae4d8",
@@ -977,6 +1175,22 @@
    "importance": 3
   },
   {
+   "id": "732c0c08994b21ca",
+   "url": "https://greatergood.berkeley.edu/article/item/can_you_get_happier_and_more_resilient_in_one_month",
+   "title_original": "Can You Get Happier and More Resilient in One Month?",
+   "source": "Greater Good Magazine",
+   "image": "https://greatergood.berkeley.edu/images/uploads/Virtues_Pathway_to_Happiness.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-23T16:12:00+00:00",
+   "title_ja": "1か月で幸福度を高める4つの習慣",
+   "summary_ja": "新しい目標を立てる時期に合わせ、幸福感や回復力を高めるための研究に基づいた4週間のプログラムを紹介。毎週異なる習慣を実践し、振り返りを行うことで、自分自身の成長や生きる意味を見出すための方法を提案している。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
+  {
    "id": "aadc1e8b69a56f32",
    "url": "https://www.roomie.jp/2026/12/1961100",
    "title_original": "Ankerの65W充電器、また「持ち歩きたくなる」方向に進化していた",
@@ -994,6 +1208,24 @@
     "スマートフォン",
     "タブレット",
     "ノートPC"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "0fd708cc69d49f52",
+   "url": "https://www.theguardian.com/fashion/2026/dec/23/jess-cartner-morley-on-fashion-low-slung-jeans-are-back-but-dont-panic",
+   "title_original": "Jess Cartner-Morley on fashion: low-slung jeans are back – but don’t panic",
+   "source": "The Guardian（暮らし）",
+   "image": "https://i.guim.co.uk/img/media/6167ebbfa8e29ea27f1ca491f8589675382db2a3/0_0_6147_4918/master/6147.jpg?width=140&quality=85&auto=format&fit=max&s=ea24c31db608046ffb47e4c53e7ff110",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-23T14:00:35+00:00",
+   "title_ja": "トレンドの変化とデニムの選び方",
+   "summary_ja": "ジーンズの流行の変化について解説。スキニーやバレルレッグなど、その時々のシルエットに悩むことは多いが、ワードローブの基準となるジーンズ選びの視点について触れている。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "ジーンズ"
    ],
    "importance": 3
   },
@@ -1643,6 +1875,24 @@
    "category": "心・習慣",
    "axis": "reduce",
    "things": [],
+   "importance": 3
+  },
+  {
+   "id": "02a16aea4410c361",
+   "url": "https://note.com/ddz_note/n/nd2374c3cf53f?hl=en",
+   "title_original": "HUAWEI FreeClip Review: A New Experience Combining Freedom Without Blocking Your Ears and Sound Quality Beyond Imagination｜ONIKU(オニク)/イヤホン・オーディオレビュー",
+   "source": "note",
+   "image": "https://assets.st-note.com/production/uploads/images/225653494/rectangle_large_type_2_c5cf6bae97f59b8f8975dc4e3df7d5cf.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-22T12:52:21+00:00",
+   "title_ja": "HUAWEI FreeClipの使用レビュー",
+   "summary_ja": "耳を塞がないオープンイヤー型のイヤホン、HUAWEI FreeClipのレビュー。音質や装着感など、新しい体験について紹介されている。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "イヤホン"
+   ],
    "importance": 3
   },
   {
@@ -5306,24 +5556,6 @@
    "importance": 3
   },
   {
-   "id": "4a882ae7e55d5f5f",
-   "url": "https://note.com/yohaku_1124/n/n20b959621f75",
-   "title_original": "手書きが好きな私が、それでも手帳を手放した理由",
-   "source": "note #持たない暮らし",
-   "image": "https://assets.st-note.com/production/uploads/images/351044897/rectangle_large_type_2_95ea3f38ce814e9ce6735391f3d0dc41.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-17T05:26:51+00:00",
-   "title_ja": "手書きが好きでも手帳を手放した理由",
-   "summary_ja": "紙に文字を書くことが好きでありながらも、あえて手帳を手放すことに至った理由について綴られたブログ記事。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "手帳"
-   ],
-   "importance": 3
-  },
-  {
    "id": "2c28d572cdd2be19",
    "url": "https://wtop.com/national/2026/12/one-tech-tip-tis-the-season-to-stop-scrolling-ideas-for-cutting-screen-time-over-the-holidays",
    "title_original": "One Tech Tip: ‘Tis the season to stop scrolling. Ideas for cutting screen time over the holidays",
@@ -5340,27 +5572,6 @@
     "スマートフォン"
    ],
    "importance": 3
-  },
-  {
-   "id": "e30a200bbda37adc",
-   "url": "https://note.com/essential_log/n/ndf3810500865",
-   "title_original": "40代のデジタル断捨離が終わらない理由。「登録は一瞬、解除は迷路」のノイズを地道に削る",
-   "source": "note #断捨離",
-   "image": "https://assets.st-note.com/production/uploads/images/351030435/rectangle_large_type_2_f9bdf26f85a1ae6c2d242277fa420798.jpeg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-17T04:59:44+00:00",
-   "title_ja": "デジタル断捨離が進まない理由と対策",
-   "summary_ja": "筆者は部屋の物を大幅に手放し、車やブランド品を処分、スマホの通知もオフにしたが、メール・アプリ・写真などのデジタルデータは未整理のまま増え続けている。デジタル断捨離の壁とその対策を語る。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "スマホ",
-    "メール",
-    "アプリ",
-    "写真"
-   ],
-   "importance": 4
   },
   {
    "id": "35f0b65095a9d64e",
@@ -7112,221 +7323,6 @@
    "axis": "own",
    "things": [],
    "importance": 2
-  },
-  {
-   "id": "9b5b4eaaa2a70fc3",
-   "url": "https://www.youtube.com/shorts/NRfvLO9k3ms",
-   "title_original": "Does money work for you, or do you work for money?",
-   "source": "The Minimalists",
-   "image": "https://i3.ytimg.com/vi/NRfvLO9k3ms/hqdefault.jpg",
-   "media": "youtube",
-   "region": "海外",
-   "published": "2026-12-10T17:00:35+00:00",
-   "title_ja": "お金のために働くかお金を働かせるかを問い直すミニマリスト",
-   "summary_ja": "ミニマリストが「お金のために自分が働いているのか、お金を自分のために働かせているのか」というテーマを提示。お金との付き合い方や、無駄を削ぎ落として豊かに暮らすための優先順位の考え方について問いかけています。",
-   "category": "お金・買い方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "0affd8f0241da4e8",
-   "url": "https://uk.news.yahoo.com/decluttering-house-move-could-save-155309744.html",
-   "title_original": "Decluttering before a house move could save London families money and reduce stress",
-   "source": "Yahoo News UK",
-   "image": "https://s.yimg.com/lo/mysterio/api/b280649c08cc64679648802be964b092a001845f072cbc8e3366ed7c1abb6190/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthis_is_local_london_627%2Fc50bffdc2c58c1e0a6d42d0edc648771.jpg_up.jpg",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-10T15:53:09+00:00",
-   "title_ja": "引っ越し前に持ち物を減らすことで費用節約とストレス軽減",
-   "summary_ja": "引っ越しをする前に不用品を整理して荷物を減らすことで、引っ越し費用を大幅に節約でき、精神的なストレスも軽減できると解説した記事です。新生活を始める前に物を手放すことの重要性とメリットを伝えています。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "3e8cbdc51675f0e1",
-   "url": "https://www.raptitude.com/2026/12/you-can-make-it-to-the-party-too",
-   "title_original": "You Can Make It to the Party Too",
-   "source": "Raptitude",
-   "image": "https://www.raptitude.com/wp-content/uploads/2026/12/lights-bokeh-1.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-10T15:31:03+00:00",
-   "title_ja": "ADHDの家事負担を軽減するコードレス掃除機の活用法",
-   "summary_ja": "掃除機がけは物理的な作業だけでなく、家具を避けるなどの認知的な負担が大きい。ADHDの傾向がある人に向けて、家事の心理的ハードルを下げるためにコードレス掃除機の導入を提案している。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "コードレス掃除機"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "ddf65a62381ffda9",
-   "url": "https://nosidebar.com/the-staycation-that-taught-me-less-is-more",
-   "title_original": "The Staycation That Taught Me Less Is More",
-   "source": "No Sidebar",
-   "image": "https://nosidebar.com/wp-content/uploads/getty-images-iCR1Sa1Dbtk-unsplash1-scaled.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-10T15:00:00+00:00",
-   "title_ja": "大量の準備や買い出しをやめたステイケーションの体験談",
-   "summary_ja": "膨大な準備や買い出し、家族分のスーツケースを抱えた従来の旅行に疲れ果てていた著者が、自宅近くで過ごすステイケーションを経験。手放すことで心身の疲労や出費を抑え、シンプルな過ごし方の良さに気づいた体験談。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [
-    "スーツケース"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "4f1c9aa95ce284bc",
-   "url": "https://www.lifehacker.jp/article/2612-lht-fuuno",
-   "title_original": "資料とメモがひとつになる。次にやるべきことまで見えてくる、情報整理のヒント",
-   "source": "ライフハッカー・ジャパン",
-   "image": "https://media.loom-app.com/loom/2025/12/16/fecfefcb-2d0c-4ede-b006-3f1805255073/original.png?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-10T13:15:00+00:00",
-   "title_ja": "ノートやファイルを1冊に集約できる多機能文具「Fuuno」の使用感",
-   "summary_ja": "ノート、ファイル、バインダーの役割を1つにまとめられる若草印刷の多機能文具「Fuuno」の使用感を解説した記事。特殊なリフィルにより、散らかりがちな資料やメモを一冊に整理でき、次にやるべき作業を明確にする情報整理のヒントを紹介する。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "Fuuno",
-    "リングノート",
-    "ファイル",
-    "バインダー"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "58f6525ebd356632",
-   "url": "https://tinyhousetalk.com/towing-parking-leveling-tiny-house-tiny-project",
-   "title_original": "Towing, Parking and Leveling a Tiny House: Gear and Trailer Lessons",
-   "source": "Tiny House Talk",
-   "image": "https://tinyhousetalk.com/wp-content/uploads/aaa-diy-mortgage-free-tiny-home-002.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-10T12:30:00+00:00",
-   "title_ja": "タイニーハウスの移動と設営をスムーズにする道具とトレーラーの選び方",
-   "summary_ja": "タイニーハウスの設計者アレク・リセフスキー氏が、タイニーハウスを牽引・駐車し、水平に設置するために頼りにしている9つの道具を紹介。安全かつスムーズに移動させるためのトレーラー選びのポイントや実用的なノウハウを解説している。",
-   "category": "暮らしの実例",
-   "axis": "own",
-   "things": [
-    "タイニーハウス",
-    "トレーラー"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "709facb56724f4eb",
-   "url": "https://tinyhousetalk.com/off-grid-cabin-ouachita-mountains-oklahoma",
-   "title_original": "An Off-Grid Cabin in Oklahoma’s Ouachita Mountains With Solar, Rainwater, and a Walk-Down Loft",
-   "source": "Tiny House Talk",
-   "image": "https://tinyhousetalk.com/wp-content/uploads/2026/11/ouachita-off-grid-cabin-green-metal-exterior-porch.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-10T12:15:00+00:00",
-   "title_ja": "ソーラーと雨水利用で暮らすオクラホマのオフグリッド小屋",
-   "summary_ja": "オクラホマ州の山中にある小さな小屋の紹介。屋根のソーラーパネル、ポータブル電源、雨水システムを利用してオフグリッド生活を送っている。",
-   "category": "暮らしの実例",
-   "axis": "own",
-   "things": [
-    "ソーラーパネル",
-    "ポータブル電源",
-    "雨水システム"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "d71d30f0a390a830",
-   "url": "https://news.livedoor.com/article/detail/33032043",
-   "title_original": "【シニアの断捨離】60歳を過ぎてライフさんが手放した7つのモノ！今の暮らしに合わせたシンプルな生活",
-   "source": "ライブドアニュース",
-   "image": "",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-10T12:15:00+00:00",
-   "title_ja": "60歳を過ぎてシニアライフさんが手放した7つのモノ",
-   "summary_ja": "60代を迎えたライフさんが、今の暮らしに合わせて手放した7つのモノについての記事。シニア世代のシンプルな生活の整え方を知ることができる。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "d35b3b7a069bac32",
-   "url": "https://www.aslobcomesclean.com/2026/12/23170",
-   "title_original": "540: Dealing with Imposter Syndrome",
-   "source": "A Slob Comes Clean",
-   "image": "https://www.aslobcomesclean.com/wp-content/uploads/2026/08/New-Podcast-Art-2026-sm-size-1024x1024.png",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-10T12:00:50+00:00",
-   "title_ja": "散らかった部屋の片づけで直面する葛藤との向き合い方",
-   "summary_ja": "長年散らかった家を片づけようとする中で感じる、周囲の反応や不自然さといった複雑な気持ちを乗り越えて片づけを進めるための考え方について。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "c5e497b848f88322",
-   "url": "https://www.roomie.jp/2026/12/1950537",
-   "title_original": "キャプテンスタッグの「新作薪ストーブ」、冬キャンプに連れて行ったら絶対楽しい",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/UG-105_11-2.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-10T12:00:01+00:00",
-   "title_ja": "アウトドア用品を厳選するキャンプ好きの道具選び",
-   "summary_ja": "長く使える機能的な道具を大切にする暮らしの中で、冬キャンプに向けた薪ストーブなどのギア選びを追求している人の事例です。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "薪ストーブ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "053bb6edf5091f46",
-   "url": "https://www.roomie.jp/2026/12/1946316",
-   "title_original": "まな板を小さくしたら、洗う・乾かすが劇的にラクに！ 作業効率も上がったよ",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/773c9a4d242f135efec9e3d0dc9ad7e2.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-10T11:30:03+00:00",
-   "title_ja": "まな板を小さくして家事をラクにした人の話",
-   "summary_ja": "料理の洗い物という面倒な作業を減らすため、まな板のサイズを小さく見直したところ、洗う・乾かす作業がラクになり作業効率も上がったという体験談です。",
-   "category": "キッチン・食",
-   "axis": "reduce",
-   "things": [
-    "まな板"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "ae6fdaf23d6a4679",
-   "url": "https://www.roomie.jp/2026/12/1953063",
-   "title_original": "ポケットが多いバッグ好きの人必見。財布まで一体化した万能ショルダー",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/woodybelly91.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-10T10:45:54+00:00",
-   "title_ja": "財布機能も備えた9ポケットの軽量ショルダーバッグ",
-   "summary_ja": "バッグの中で小物やスマホ迷子を防ぐ、9ポケット付きの帆布製ショルダーバッグ。財布の機能も一体化しており、手荷物を少なくして身軽に出かけたい場面に役立ちます。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "ショルダーバッグ",
-    "財布"
-   ],
-   "importance": 3
   }
  ]
 }
