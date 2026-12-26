@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T14:05:10.430650+09:00",
+ "updated_at": "2026-12-26T21:40:21.202955+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,35 +27,36 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-12-26T14:05:42.351722+09:00",
+  "generated_at": "2026-12-26T21:45:14.688906+09:00",
   "days": 3,
   "period": "12月25日〜12月26日",
   "count": 45,
-  "reduce_count": 30,
-  "own_count": 15,
-  "overview": "年末に向けた片付けや不要品の手放し方、日々の持ち物を厳選して心地よく暮らす工夫について、多くの具体的な体験談や専門家のアドバイスが語られています。",
-  "reduce": "年末の片付けや不要品の手放し方を見直し、自分に合った適正量や手放す基準を考える記事が多く見られます。",
-  "own": "限られた空間を快適にする収納グッズや、手入れしやすく機能性に優れた防寒着などの厳選されたアイテムが紹介されています。",
+  "reduce_count": 27,
+  "own_count": 18,
+  "overview": "年末に向けた片づけや手放し方の具体的な工夫から、日々の暮らしを快適にするための持ち物の見直しまで、多様なアプローチが語られています。",
+  "reduce": "新年を迎える前の不用品処分や、通販アプリの削除など、モノや手間の減らし方に関する実践的なアイデアが多数寄せられています。",
+  "own": "冬の防寒着や機能的なバッグ、ガジェットのメンテナンス道具など、厳選されたお気に入りの愛用品や収納の工夫が紹介されています。",
   "points": [
    {
-    "title": "年末の片付けと手放し方",
-    "body": "プロの整理収納アドバイザーや経験者が、年末に手放すべきアイテムの紹介や、大掃除が挫折しないための具体的なエリアごとの手順、無理せず片付けるコツを解説しています。"
+    "title": "年末の片づけ習慣",
+    "body": "プロのアドバイザーが新年を迎える前に手放すべき7つのアイテムを提案し、すっきりとした状態でスタートするための片づけ習慣を解説しています。"
    },
    {
-    "title": "買い物や習慣の見直し",
-    "body": "通販アプリの削除や散財グセを投資へ変える試み、家電のレンタル活用などを通じて、お金の使い方や無駄な買い物を減らす工夫が語られています。"
+    "title": "手間を減らす視点",
+    "body": "荷物の総量を減らすだけでなく、改札前でのスマホ出しや鍵探しなど、外出中の細かな手間を解消することが身軽さにつながると語られています。"
    },
    {
-    "title": "機能的な防寒着と持ち物",
-    "body": "厚着を避けて宇宙服素材や遠赤外線蓄熱素材を用いた薄手で高機能なジャケットやベストを活用し、冬の防寒と動きやすさを両立させる事例が紹介されています。"
+    "title": "冬の服装と適正量",
+    "body": "スタイリストが提案する冬のカプセルワードローブや、年間10着を目標にする低身長の服選びなど、最小限の服で着回す工夫が紹介されています。"
    }
   ],
   "keywords": [
-   "断捨離",
-   "片付け",
-   "収納",
-   "ミニマリスト",
-   "服"
+   "減らし方",
+   "手放す",
+   "片づけ",
+   "持ち物",
+   "服",
+   "収納"
   ]
  },
  "things": [
@@ -72,12 +73,8 @@
    "count": 6
   },
   {
-   "name": "洋服",
-   "count": 5
-  },
-  {
    "name": "イヤホン",
-   "count": 4
+   "count": 5
   },
   {
    "name": "コート",
@@ -85,6 +82,10 @@
   },
   {
    "name": "ジャケット",
+   "count": 4
+  },
+  {
+   "name": "洋服",
    "count": 4
   },
   {
@@ -104,6 +105,10 @@
    "count": 3
   },
   {
+   "name": "充電器",
+   "count": 3
+  },
+  {
    "name": "家具",
    "count": 3
   },
@@ -120,6 +125,10 @@
    "count": 2
   },
   {
+   "name": "キーボード",
+   "count": 2
+  },
+  {
    "name": "スマートフォン",
    "count": 2
   },
@@ -129,6 +138,10 @@
   },
   {
    "name": "タブレット",
+   "count": 2
+  },
+  {
+   "name": "ドリップケトル",
    "count": 2
   },
   {
@@ -152,7 +165,7 @@
    "count": 2
   },
   {
-   "name": "充電器",
+   "name": "下着",
    "count": 2
   },
   {
@@ -168,7 +181,15 @@
    "count": 2
   },
   {
+   "name": "小型冷蔵庫",
+   "count": 2
+  },
+  {
    "name": "手帳",
+   "count": 2
+  },
+  {
+   "name": "紫シャンプー",
    "count": 2
   },
   {
@@ -193,7 +214,6 @@
   "A Slob Comes Clean",
   "AOL.com",
   "All About（オールアバウト）",
-  "Apartment Therapy",
   "Balance Through Simplicity",
   "Be More with Less",
   "Better Homes & Gardens",
@@ -206,10 +226,8 @@
   "FinanceBuzz",
   "Good Housekeeping",
   "Greater Good Magazine",
-  "HOLR Magazine",
   "Her Campus",
   "House Beautiful",
-  "Howl.Link",
   "IMAGE Magazine",
   "Ideal Home",
   "InStyle",
@@ -220,9 +238,7 @@
   "Lifestyle Asia",
   "Los Angeles Times",
   "MANTAN WEB",
-  "Martha Stewart",
   "Matt D'Avella",
-  "Modern Ghana",
   "MonoMax",
   "New Atlas",
   "NewVision.co.ug",
@@ -230,9 +246,9 @@
   "No Sidebar",
   "Oak Ridger",
   "PRESIDENT Online（プレジデントオンライン）",
+  "Parade Magazine",
   "ROOMIE",
   "Real Simple",
-  "SBS",
   "Sarah Therese",
   "Simple Lionheart Life",
   "Southern Living",
@@ -259,13 +275,13 @@
   "autoevolution",
   "https://lightnews.blog.fc2.com/",
   "lee.hpplus.jp",
+  "mai minimalism",
   "mi-mollet（ミモレ）",
   "note",
   "note #ミニマリスト",
   "note #少ない服で暮らす",
   "note #持たない暮らし",
   "note #断捨離",
-  "theopenpress.in",
   "www.instyle.com",
   "うにのゆるシンプルな暮らし",
   "やましたひでこ断捨離",
@@ -298,6 +314,321 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "4011b81ba010e4cc",
+   "url": "https://parade.com/home/things-to-declutter-before-new-year",
+   "title_original": "7 Things Professional Organizers Say You Should Declutter Before January 1",
+   "source": "Parade Magazine",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-26T12:17:00+00:00",
+   "title_ja": "新年を迎える前にプロのアドバイザーが手放すべきと語る7つの物",
+   "summary_ja": "整理収納のプロフェッショナルが提案する、1月1日を迎える前に家の中から片づけて減らしておくべき7つのアイテムについて解説。新年をすっきりとした状態でスタートさせるための手放し方のポイントを紹介する。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "ae73919100d01693",
+   "url": "https://note.com/kenn_noa/n/ndccbd9040d39",
+   "title_original": "イヤホンで1曲だけ聴く。好きな音楽を長く好きでいる小さな決め方",
+   "source": "note #ミニマリスト",
+   "image": "https://assets.st-note.com/production/uploads/images/356163123/rectangle_large_type_2_e2b57613ebba6256ff3ce76b64478204.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-26T12:06:21+00:00",
+   "title_ja": "好きな音楽を長く楽しむためにあえて1曲だけ聴く習慣の工夫",
+   "summary_ja": "イヤホンで音楽を聴く際にあえて1曲だけに絞ることで、お気に入りの曲への新鮮な喜びを保つ工夫についての記事。過剰に消費するのではなく、好きなものを大切に味わうためのシンプルで心地よい習慣を提案している。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [
+    "イヤホン"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "c40364e6493be2c4",
+   "url": "https://www.lifehacker.jp/article/machi-ya-tandem-review2-994486",
+   "title_original": "普段は小さく、買い物帰りは大きく。レコードも入る2WAYバッグが便利だった",
+   "source": "ライフハッカー・ジャパン",
+   "image": "https://media.loom-app.com/loom/2026/12/23/251330e9-07d7-4af7-8126-32286670e671/original.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-26T12:00:00+00:00",
+   "title_ja": "荷物が増えたらトートに変形する190gの2WAYバッグの使い心地",
+   "summary_ja": "普段はスリングバッグとして貴重品をコンパクトに持ち歩き、荷物が増えた際にはトートバッグに変形できる約190gの「Tandem」の使用レビュー。出先で予定外の買い物をして荷物が増えても柔軟に対応できる便利さを紹介している。",
+   "category": "旅・持ち歩き",
+   "axis": "own",
+   "things": [
+    "Tandem",
+    "スリングバッグ",
+    "トートバッグ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "bcede5465fb925af",
+   "url": "https://www.realsimple.com/stylist-approved-winter-capsule-wardrobe-december-2026-12406304",
+   "title_original": "The Only Fashion Staples You Need to Put Together the Ultimate Winter Capsule Wardrobe, According to Stylists",
+   "source": "Real Simple",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-26T12:00:00+00:00",
+   "title_ja": "スタイリストが提案する冬のカプセルワードローブに必要な定番服",
+   "summary_ja": "スタイリストの助言をもとに、冬のワードローブを厳選するために必要な定番ファッションアイテムを紹介する記事。不要な服を増やさず、最小限のアイテムで冬の着回しを完成させるための基本アイテムを提案している。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "35b4ff65d60f7e20",
+   "url": "https://www.roomie.jp/2026/12/1961223",
+   "title_original": "濡れた除菌シートどこに捨ててる？ 携帯ゴミ箱「POY」のおかげでポケットにゴミを入れなくてすんでる！",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261223_POY_01-scaled-1.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-26T11:30:08+00:00",
+   "title_ja": "使用済みの除菌シートを持ち歩ける携帯ゴミ箱「POY」の活用法",
+   "summary_ja": "外出時に使用した濡れた除菌シートなどのゴミを、ポケットに入れずに清潔に持ち帰ることができる携帯ゴミ箱「POY」の活用レビュー。外出先での小さなゴミ処理に悩みたくない人に向けて、持ち歩きやすさと実用性を紹介している。",
+   "category": "旅・持ち歩き",
+   "axis": "own",
+   "things": [
+    "POY",
+    "携帯ゴミ箱",
+    "除菌シート"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "83f8ce360508aaa1",
+   "url": "https://news.yahoo.co.jp/articles/aa0c9df82ab0eccabaa7070cea5810c920363fbc",
+   "title_original": "古タオル、ゴムが伸びた下着…年末ギリギリでもOK！ゆるミニマリストが「手放して快適になったもの」10選（ESSE-online）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00039558-esse-000-1-view.jpg?exp=10800",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-26T11:00:38+00:00",
+   "title_ja": "ゆるミニマリストが手放して生活が快適になった10個のアイテム",
+   "summary_ja": "古くなったタオルやゴムが伸びた下着など、ゆるミニマリストが実際に手放すことで生活が快適になった10個のアイテムを紹介する記事。年末などの時期でも無理なく取り組める不用品の処分アイデアを解説している。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "古タオル",
+    "下着"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "b3a76c33d19b4050",
+   "url": "https://www.youtube.com/watch?v=J9IGTbB4RSA",
+   "title_original": "ズボラミニマリストが本当にやめてよかったと実感してるコト6選｜やめると人生が楽になる",
+   "source": "私だけミニマリスト｜南さやか",
+   "image": "https://i3.ytimg.com/vi/J9IGTbB4RSA/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-26T11:00:34+00:00",
+   "title_ja": "ズボラミニマリストが暮らしを楽にするためにやめてよかった6つのこと",
+   "summary_ja": "ズボラなミニマリストが、人生を楽にするためにやってよかった「やめること」6選を紹介する動画。白色ワセリンでのシンプルな保湿やKindle Paperwhiteでの電子書籍活用など、生活や習慣を簡素化して身軽に暮らすアイデアを語っている。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [
+    "白色ワセリン",
+    "紫シャンプー",
+    "Kindle Paperwhite"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "26858b5a12d24f75",
+   "url": "https://www.roomie.jp/2026/12/1940906",
+   "title_original": "何度もパスワードを入力するのが面倒…。約4万円かけてたどり着いた、Apple純正キーボードの「じゃない使い方」",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261128_magickeyboard_11.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-26T11:00:31+00:00",
+   "title_ja": "Macのパスワード入力を快適にするApple純正キーボードの活用法",
+   "summary_ja": "持ち物を小さく軽くすっきりさせ、ケーブル1本で暮らすことを目指すライターによる工夫。MacBook Proの指紋認証などのパスワード入力をスムーズにするため、約4万円をかけてたどり着いたApple純正キーボードの活用法を紹介している。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "MacBook Pro",
+    "キーボード",
+    "ケーブル",
+    "充電器"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "e655496fa892ce03",
+   "url": "https://www.youtube.com/shorts/-buKq0R6aP8",
+   "title_original": "【ミニマリスト】かさばらない綺麗めなおすすめ冬小物",
+   "source": "ミニマリスト Nozomi",
+   "image": "https://i2.ytimg.com/vi/-buKq0R6aP8/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-26T11:00:14+00:00",
+   "title_ja": "服3着のミニマリストが選ぶ、かさばらない綺麗めな冬小物",
+   "summary_ja": "服3着・持ち物40個で子どもと暮らすミニマリストが、冬でもかさばらず綺麗めに着こなせるおすすめの防寒アイテムを紹介する。コーデュロイパンツや靴下、インナーなど、防寒性とスマートさを兼ね備えた冬小物を紹介している。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "コーデュロイパンツ",
+    "靴下",
+    "インナー"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "9111ec926915f92c",
+   "url": "https://www.youtube.com/watch?v=5DHNVK1rPBA",
+   "title_original": "我が家のこだわりの“リビング”をお見せします【まとめ】",
+   "source": "やましたひでこ断捨離",
+   "image": "https://i2.ytimg.com/vi/5DHNVK1rPBA/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-26T11:00:13+00:00",
+   "title_ja": "大掃除をラクにする断捨離流リビングのこだわりと整え方",
+   "summary_ja": "断捨離提唱者のやましたひでこが、自身のこだわりが詰まったリビングを公開。大掃除の手間を減らし、頑張らなくてもきれいな住まいを維持するための掃除の順番や不要なアイテムの見直しなど、暮らしを快適に整えるコツを解説する。",
+   "category": "部屋・収納",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "b0054c821c545e60",
+   "url": "https://www.youtube.com/watch?v=hJx1EhjQy7A",
+   "title_original": "vlog | 浪費しなくても人生は最高に楽しい！ しぶさんとご飯,26歳ミニマリストの趣味5選 | 休日2日間【Vol.68】",
+   "source": "ミニマリストじゅん",
+   "image": "https://i1.ytimg.com/vi/hJx1EhjQy7A/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-26T11:00:10+00:00",
+   "title_ja": "26歳ミニマリストの休日Vlogと買ってよかった愛用品紹介",
+   "summary_ja": "浪費をせずに生活を楽しむ26歳ミニマリストの休日密着Vlog。ミニマリストしぶとの食事やおすすめの趣味を紹介しつつ、部屋で愛用している弁当箱型炊飯器、ドリップケトル、寝袋、小型冷蔵庫などのお気に入り家具や家電を取り上げている。",
+   "category": "暮らしの実例",
+   "axis": "own",
+   "things": [
+    "弁当箱型炊飯器",
+    "ドリップケトル",
+    "寝袋",
+    "小型冷蔵庫"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "a5aafacc11d60c84",
+   "url": "https://www.thespruce.com/tips-for-stress-free-decluttering-12351909",
+   "title_original": "These Are the 4 Decluttering Habits Minimalists Rely on for a Stress-Free Home",
+   "source": "The Spruce",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-26T10:48:00+00:00",
+   "title_ja": "ミニマリストがストレスのない家を保つために実践する4つの片づけ習慣",
+   "summary_ja": "ストレスのない快適な住空間を維持するために、ミニマリストたちが普段から取り入れている4つの片づけ習慣を紹介している。物を増やさずスッキリとした部屋を保つための具体的な行動や考え方を学べる。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "f2576776ce94e76a",
+   "url": "https://www.roomie.jp/2026/12/1960527",
+   "title_original": "増え続けるガチャ、どこに飾る？山崎実業の新作なら壁が「推し棚」になる",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261222_yamajitsu_capsuletoy-shelf_01.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-26T10:30:19+00:00",
+   "title_ja": "増え続けるカプセルトイを壁に飾れる山崎実業の新作収納ラック",
+   "summary_ja": "増え続けるカプセルトイの収納に悩む人に向けて、壁面をディスプレイ棚にできる山崎実業の新作ラックを紹介する。コンパクトな部屋でも限られたスペースを活用し、お気に入りの持ち物をすっきり整理できる。",
+   "category": "部屋・収納",
+   "axis": "own",
+   "things": [
+    "カプセルトイ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "286dfc3a813a4d9e",
+   "url": "https://timesofindia.indiatimes.com/astrology/horoscope/spiritual-quote-of-the-day-december-26-shani-pushya-teaches-that-simple-living-protects-lasting-peace/articleshow/137010751.cms",
+   "title_original": "Spiritual Quote of the Day, December 26: Shani Pushya Teaches That Simple Living Protects Lasting Peace",
+   "source": "The Times of India",
+   "image": "https://static.toiimg.com/thumb/msid-137010797,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-26T10:15:00+00:00",
+   "title_ja": "簡素な暮らしが持続的な平和を守ることを教える本日のスピリチュアルな言葉",
+   "summary_ja": "簡素な暮らしを実践することが、心に持続的な平和と安らぎをもたらすという教えを紹介している。物質的な執着を減らしてシンプルに生きることが、精神的な安定と心穏やかな日常を保つ鍵であることを説いている。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "4eb307acb97b1062",
+   "url": "https://www.youtube.com/watch?v=2DTZRk3ypQY",
+   "title_original": "【BEST BUY 2026】もっと早く買えばよかった！暮らしを快適にする11選",
+   "source": "mai minimalism",
+   "image": "https://i3.ytimg.com/vi/2DTZRk3ypQY/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-26T10:00:07+00:00",
+   "title_ja": "暮らしを快適にするミニマリストの買ってよかった愛用品11選",
+   "summary_ja": "ミニマリズムを取り入れた暮らしの中で、もっと早く買えばよかったと感じるおすすめのアイテム11選を紹介。フライパンやプロテインケース、キャリータンブラーなど、実際に活用している生活道具を紹介している。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "フライパン",
+    "プロテインケース",
+    "フェイクグリーン",
+    "キャリータンブラー"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "d83ca06d6f1811c0",
+   "url": "https://monomax.jp/archives/378180",
+   "title_original": "「コンビニで服を買う」をポジティブな選択肢へ。落合宏理氏の直撃取材で見えた哲学と、配色や生地に唸るファミマ「コンビニエンスウェア」注目3選",
+   "source": "MonoMax",
+   "image": "https://monomax.jp/official/wp-content/uploads/2026/12/img119-1.jpg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-26T09:00:12+00:00",
+   "title_ja": "コンビニで服を買う新習慣。ファミマ「コンビニエンスウェア」注目3選",
+   "summary_ja": "ファミリーマートが展開する「コンビニエンスウェア」について、デザイナーの落合宏理氏への取材をもとに制作哲学を解説。優れた配色や生地感を持つ注目のアパレルアイテム3選を紹介している。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "コンビニエンスウェア"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "2966d1c87f4133b0",
+   "url": "https://note.com/famous_salvia186/n/n9d78a5492153",
+   "title_original": "UNIQLOとコムデギャルソン。普通の服に、少しの違和感を。",
+   "source": "note #少ない服で暮らす",
+   "image": "https://assets.st-note.com/production/uploads/images/355998674/rectangle_large_type_2_3f026719d6a6c2fa268d41a5fb8fb4bc.jpg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-26T06:44:18+00:00",
+   "title_ja": "ユニクロと個性を楽しむ服の組み合わせ方",
+   "summary_ja": "ユニクロのような日常着に、感性を刺激する少し個性的な服を組み合わせるスタイルについて語っています。全身を高価なブランドで固めずとも、お気に入りの一着を取り入れることで自分らしさを表現できるという考え方です。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "UNIQLO",
+    "コムデギャルソン"
+   ],
+   "importance": 3
+  },
   {
    "id": "9ad5cde0a3511d68",
    "url": "https://note.com/the_jitty/n/n32bd4bd736c2",
@@ -6985,290 +7316,6 @@
     "山崎実業の新作"
    ],
    "importance": 2
-  },
-  {
-   "id": "819b2115344b999a",
-   "url": "https://www.youtube.com/watch?v=vY7_w5uGHDw",
-   "title_original": "【-⚫︎kg減量】脱・ドパガキ。煩悩まみれの私がお寺に泊まった結果…",
-   "source": "ミニマリストK",
-   "image": "https://i3.ytimg.com/vi/vY7_w5uGHDw/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-12-13T10:00:01+00:00",
-   "title_ja": "煩悩まみれのミニマリストがお寺に泊まった体験談",
-   "summary_ja": "お寺での宿泊や座禅を通して、過去や未来を考えず今ここに没頭する修行を体験した話です。緊張と緩和のある環境で、心を見つめ直した暮らしの習慣に関する記録となっています。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "fd0d20a652a2116f",
-   "url": "https://t.co/NsBDVvgybG",
-   "title_original": "【クローゼット】人間関係のように簡単にはいかない断捨離【大量洋服紹介】",
-   "source": "Howl.Link",
-   "image": "",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T09:07:09+00:00",
-   "title_ja": "人間関係のように簡単にはいかないクローゼットの断捨離",
-   "summary_ja": "クローゼットに眠る大量の洋服を手放す難しさについて語った記事。人間関係の整理とは異なる、服ならではの向き合い方に悩む様子が伺えます。",
-   "category": "服・ファッション",
-   "axis": "reduce",
-   "things": [
-    "洋服"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "1075d156ec07017e",
-   "url": "https://www.roomie.jp/2026/12/1954156",
-   "title_original": "2026年、一番塗り直したトリデンの「リップエッセンス」。ベタつきにくさと保湿感のバランスが絶妙なんだ",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261211_torriden_03.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-13T09:00:42+00:00",
-   "title_ja": "ベタつかず潤う愛用リップエッセンス",
-   "summary_ja": "日常の動作を減らしてシンプルに暮らす編集部員が、今年一番使い続けたリップエッセンスを紹介。ベタつきにくさと保湿感のバランスが絶妙な愛用品です。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "リップエッセンス"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "83e4a9df59f05969",
-   "url": "https://www.instyle.com/gwyneth-paltrow-merino-wool-quince-sweater-december-2026-12368557",
-   "title_original": "A Stylist Shares Why This Gwyneth Paltrow-Worn Sweater Style Deserves a Spot in Your Capsule Wardrobe",
-   "source": "InStyle",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-12T23:00:00+00:00",
-   "title_ja": "カプセルワードローブに入れるべき定番セータースタイル",
-   "summary_ja": "スタイリストが、厳選した少数の服で構成するカプセルワードローブに一着加える価値のあるセータースタイルについて、その特徴や選ぶべき理由を語っている。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "セーター"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "4832f162c3433899",
-   "url": "https://www.sbs.com.au/news/dateline/article/nonnamaxxing-simple-living-longevity-italian-grandmothers-gen-z/c777x8b11",
-   "title_original": "At 79, Nonna Fina is an internet star. Here’s why young people want to live like her",
-   "source": "SBS",
-   "image": "https://assets.sbs.com.au/dims4/default/4b198e5/2147483647/strip/true/crop/1920x1080+0+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fae%2F39%2F17b8366646368c946ebfe2667982%2Fgfx-101226-nonnamaxxing-header.png",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-12T19:38:16+00:00",
-   "title_ja": "79歳の女性のシンプルな暮らしに若者が惹かれる理由",
-   "summary_ja": "ネットで人気の79歳女性のライフスタイルについて紹介する海外のニュース記事。多くの若者が彼女のようなシンプルな暮らしに憧れている。",
-   "category": "暮らしの実例",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "84ba213e466dd6a7",
-   "url": "https://www.goodhousekeeping.com/home/renovation/a74677165/declutter-after-kids-move-out",
-   "title_original": "5 Things to Get Rid of After Your Kids Move Out, According to an Organizer",
-   "source": "Good Housekeeping",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/52777d23-222e-4774-96a4-0e37e5b3a4ce.jpeg?crop=0.889xw:1xh;0.111xw,0xh&resize=1200:*",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-12T19:02:01+00:00",
-   "title_ja": "子どもが巣立った後に手放すべき5品目",
-   "summary_ja": "整理のプロが、子どもが独立した後に処分すべき5つのアイテムを提案。不要になったベビー用品や子ども用家具など、生活をすっきりさせるポイントを解説。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "73abb329fc31da24",
-   "url": "https://www.marthastewart.com/holiday-decorations-to-always-keep-12361468",
-   "title_original": "Don’t Toss These 7 Holiday Decorations When Decluttering—You’ll Wish You Kept Them",
-   "source": "Martha Stewart",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-12T19:00:00+00:00",
-   "title_ja": "ホリデー装飾7選、捨てずに残すべき理由",
-   "summary_ja": "ホリデーシーズンの飾りで、捨てると後悔する7つのアイテムを紹介し、ミニマリストでも残す価値がある装飾の選び方を解説しています。",
-   "category": "部屋・収納",
-   "axis": "own",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "f5ba1f263ca53b16",
-   "url": "https://www.youtube.com/shorts/JddxmvxAqMY",
-   "title_original": "You can choose peace in your own house.",
-   "source": "The Minimal Mom",
-   "image": "https://i3.ytimg.com/vi/JddxmvxAqMY/hqdefault.jpg",
-   "media": "youtube",
-   "region": "海外",
-   "published": "2026-12-12T18:18:38+00:00",
-   "title_ja": "自宅で心穏やかな暮らしを選ぶための考え方",
-   "summary_ja": "海外のミニマリズム関連の動画。自分の家の中でどのように心の平穏を選択し、整えていくかについての考え方を語っている。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "2c987e5a9d0b6ab4",
-   "url": "https://www.modernghana.com/videonews/cititv/1/770763",
-   "title_original": "Declutter Your Home Before Christmas –Amma Boachie-Danquah Shares Tips | Breakfast daily Weekend",
-   "source": "Modern Ghana",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-12T17:10:00+00:00",
-   "title_ja": "クリスマス前の自宅の片づけと整理のコツ",
-   "summary_ja": "クリスマスの時期を迎える前に、自宅の空間をすっきりと片づけて整えるための具体的なアプローチや整理整頓のヒントを紹介する内容です。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 2
-  },
-  {
-   "id": "ddaad86d16bc29d4",
-   "url": "https://theopenpress.in/article/elon-musk-400-square-feet-house-texas-lifestyle",
-   "title_original": "Elon Musk’s 400-Square-Foot Home: Why the World’s Richest Man Chooses a Simple Lifestyle",
-   "source": "theopenpress.in",
-   "image": "https://theopenpress.in/assets/uploads/up_7dd5e4d681385b43.webp",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-12T14:53:00+00:00",
-   "title_ja": "イーロン・マスクが選ぶ小さな家での暮らし",
-   "summary_ja": "世界一の富豪とされる人物が、あえて400平方フィートのコンパクトな自宅を選び、物質的な豊かさにとらわれないシンプルな生活を送る理由を伝えています。",
-   "category": "暮らしの実例",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "a933fb7c011d2728",
-   "url": "https://www.apartmenttherapy.com/decluttering-after-retirement-37701361",
-   "title_original": "7 Things No One Needs in Retirement, According to Real Retirees",
-   "source": "Apartment Therapy",
-   "image": "https://cdn.apartmenttherapy.info/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_1500,ar_3:2/at%2Fhouse%20tours%2F2025%2Fnovember%2Falba-p%2Ftours-paris-alba-p-24",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-12T13:30:00+00:00",
-   "title_ja": "リタイア後に不要と感じた7つのものについて",
-   "summary_ja": "リタイア生活を送る人々が、実際の経験をもとに不要だと判断した7つのものについて語っています。今後の暮らしや持ち物を見直すヒントが得られる内容です。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "c4c67ea37ff0d61b",
-   "url": "https://www.lifehacker.jp/article/2612-lht-yamajitsu-apto-magnet-set",
-   "title_original": "マグネットひとつにも自分の「好き」を。小さなアイテムから楽しむインテリア",
-   "source": "ライフハッカー・ジャパン",
-   "image": "https://media.loom-app.com/loom/2026/12/09/77bd9018-2ba3-4192-b770-b73ca0757524/original.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-12T13:15:00+00:00",
-   "title_ja": "小さな雑貨からこだわりを取り入れるインテリアの実例",
-   "summary_ja": "山崎実業のマグネットセットを活用し、家族の伝言スペースをおしゃれなインテリアの一部として楽しむ工夫を紹介しています。身の回りの小さな日用品の選び方にこだわった事例です。",
-   "category": "部屋・収納",
-   "axis": "own",
-   "things": [
-    "マグネットセット"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "dca719cb342b9bf5",
-   "url": "https://www.travelandleisure.com/amazon-winter-travel-capsule-wardrobe-expert-picks-december-2026-12364799",
-   "title_original": "A Stylist Says These Are the Only 9 Pieces You Need to Build a Winter Capsule Wardrobe—All Under $100",
-   "source": "Travel + Leisure",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-12T13:00:00+00:00",
-   "title_ja": "スタイリストが提案する冬のカプセルワードローブ9点（全て100ドル以下）",
-   "summary_ja": "スタイリストが厳選した、全て100ドル以下の冬用カプセルワードローブの必需品9点を紹介。コートやセーター、パンツなど基本的なアイテムが中心で、シンプルなコーデを実現し、ミニマリスト向けの冬のクローゼットを手軽に作れる。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "931ab62a458066b5",
-   "url": "https://holrmagazine.com/how-to-build-a-carolyn-bessette-kennedy-capsule-wardrobe-today",
-   "title_original": "Carolyn Bessette-Kennedy Capsule Wardrobe Guide",
-   "source": "HOLR Magazine",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-12T12:55:46+00:00",
-   "title_ja": "キャロリン・ベッセット＝ケネディ流 カプセルワードローブガイド",
-   "summary_ja": "キャロリン・ベッセット＝ケネディのスタイルにヒントを得たカプセルワードローブの作り方を解説。必要最低限の服を選び、シンプルで洗練された日常を提案する。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [],
-   "importance": 2
-  },
-  {
-   "id": "e7b89294e44dfc8a",
-   "url": "https://tinyhousetalk.com/what-a-tiny-house-taught-its-builder-about-living-with-less",
-   "title_original": "What a Tiny House Taught Its Builder About Living With Less",
-   "source": "Tiny House Talk",
-   "image": "https://tinyhousetalk.com/wp-content/uploads/aaa-diy-mortgage-free-tiny-home-0027.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-12T12:45:00+00:00",
-   "title_ja": "ミニハウス建築者が学んだ「少なく暮らす」教訓",
-   "summary_ja": "ミニハウスの建築者が、わずかな空間でパートナーと暮らす中で学んだ「少なく生きる」実践法を語る。ダウンサイジングや共有、シンプル化の具体的な取り組みが紹介される。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "31f83d180ff1eb33",
-   "url": "https://www.roomie.jp/2026/12/1951087",
-   "title_original": "カバンにつけて持ち歩きたい「ゲーム機風のトイカメラ」。大人になっても、こういうのに弱いのよ",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261207_snappad39_sam1.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-12T12:30:36+00:00",
-   "title_ja": "ゲーム機風トイカメラをカバンに忍ばせて持ち歩く",
-   "summary_ja": "大人になっても魅了されるゲーム機風トイカメラを、カバンに付けて常に持ち歩く作者のこだわりを紹介。小さくてレトロなデザインが日常に彩りを添える。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "トイカメラ"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "946b7ea07544e64a",
-   "url": "https://www.roomie.jp/2026/12/1949015",
-   "title_original": "ありそうでなかった！ コーナーにフィットするセンサーライトなら、邪魔にならない場所に置けるよ",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261205_cornerlight_00.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-12T12:00:49+00:00",
-   "title_ja": "コーナーに合わせ置けるセンサーライトで邪魔なく照明",
-   "summary_ja": "コーナーにぴったり収まるコンパクトなセンサーライトを紹介。邪魔にならず暗い廊下を自動点灯させ、スマートホーム要素で暮らしの手間を減らすミニマルな照明アイテムだ。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "センサーライト"
-   ],
-   "importance": 3
   }
  ]
 }
