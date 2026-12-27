@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T13:53:57.640514+09:00",
+ "updated_at": "2026-12-27T21:52:28.883624+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,35 +27,36 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-12-27T13:54:44.111715+09:00",
+  "generated_at": "2026-12-27T21:55:33.202776+09:00",
   "days": 3,
   "period": "12月26日〜12月27日",
   "count": 45,
   "reduce_count": 29,
   "own_count": 16,
-  "overview": "年末年始に向けた大掃除や片付け、不要な物の手放し方に関する話題が多く見られます。また、コンパクトな持ち物や収納の工夫で快適に暮らす実践例も紹介されています。",
-  "reduce": "年末の大掃除や新年に向けた片付けの計画をはじめ、来客用布団などの大物や古い下着を手放して快適に暮らす工夫が数多く紹介されています。",
-  "own": "靴下の共用や山崎実業の収納アイテムの活用、かさばらない冬小物やコンパクトなバッグなど、持ち物を厳選してすっきりと暮らす工夫が語られています。",
+  "overview": "年末に向けた断捨離や持ち物の見直しをはじめ、手放す基準や収納の工夫、日々の習慣について様々な視点から語られています。",
+  "reduce": "年末の片付けや全出し計画、捨てるタイミングを見極めるルールなど、持ち物を手放してすっきりと暮らすための工夫や基準が多く紹介されています。",
+  "own": "無印良品や山崎実業のアイテムを活用した収納術や、服やバッグ、ノートなどの厳選した持ち物を大切に使う工夫が語られています。",
   "points": [
    {
-    "title": "年末の大掃除と片付け",
-    "body": "大掃除や新年を迎える前に、家の中の物を見直して手放すための具体的な手順やルールが紹介されています。プロのアドバイザーが提案する手放すべきアイテムの解説や、カテゴリー別に進める片付けのコツが取り上げられています。"
+    "title": "年末に向けた断捨離と手放し方",
+    "body": "年末の時期に合わせ、自宅の全出し片付けや、一生必要かを基準にした本の選別、来客用布団などの大物を手放す工夫が語られています。また、プロが提案する手放すべきアイテムの解説もみられます。"
    },
    {
-    "title": "収納と生活感の工夫",
-    "body": "山崎実業のマスク収納やデスク下のケーブルラックなどを使って、家の中の生活感をすっきりとなくす工夫が紹介されています。限られたスペースを活用し、増えがちな小物を整理するアイデアが語られています。"
+    "title": "収納グッズによる暮らしの工夫",
+    "body": "山崎実業やIKEA、無印良品のアイテムを活用し、キッチンやデスク周り、玄関の生活感をなくしてすっきりと整える具体的な収納方法やアイデアが紹介されています。"
    },
    {
-    "title": "少数精鋭の持ち物選び",
-    "body": "冬でもかさばらずに着こなせる防寒アイテムや、トートバッグに変形する2WAYバッグなど、厳選した持ち物で身軽に暮らす実践例が紹介されています。日常の家事や移動をラクにするための工夫が注目されています。"
+    "title": "服とワードローブの厳選",
+    "body": "ワンピースやサロペットで服の数を絞りタイパコーデを実践する例や、冬のカプセルワードローブに必要な定番服、50代に向けたクローゼットの整理術が語られています。"
    }
   ],
   "keywords": [
-   "大掃除",
-   "手放す",
+   "断捨離",
+   "ミニマリスト",
    "収納",
    "片付け",
-   "ミニマリスト"
+   "山崎実業",
+   "無印良品"
   ]
  },
  "things": [
@@ -64,11 +65,11 @@
    "count": 16
   },
   {
-   "name": "バッグ",
-   "count": 7
+   "name": "スマホ",
+   "count": 6
   },
   {
-   "name": "スマホ",
+   "name": "バッグ",
    "count": 6
   },
   {
@@ -76,19 +77,15 @@
    "count": 5
   },
   {
+   "name": "PC",
+   "count": 4
+  },
+  {
    "name": "コート",
    "count": 4
   },
   {
    "name": "ジャケット",
-   "count": 4
-  },
-  {
-   "name": "洋服",
-   "count": 4
-  },
-  {
-   "name": "PC",
    "count": 3
   },
   {
@@ -97,6 +94,14 @@
   },
   {
    "name": "手帳",
+   "count": 3
+  },
+  {
+   "name": "本",
+   "count": 3
+  },
+  {
+   "name": "洋服",
    "count": 3
   },
   {
@@ -113,6 +118,10 @@
   },
   {
    "name": "キーボード",
+   "count": 2
+  },
+  {
+   "name": "ゴミ袋",
    "count": 2
   },
   {
@@ -133,6 +142,10 @@
   },
   {
    "name": "ドリップケトル",
+   "count": 2
+  },
+  {
+   "name": "ニット",
    "count": 2
   },
   {
@@ -211,10 +224,10 @@
   "Better Homes & Gardens",
   "Bitdefender",
   "Brit + Co",
-  "Carryology",
   "CubaHeadlines",
   "Dengarden",
   "FOX43",
+  "Fast Company（働き方）",
   "FinanceBuzz",
   "Good Housekeeping",
   "Greater Good Magazine",
@@ -246,7 +259,6 @@
   "T3",
   "The Economic Times",
   "The Guardian（暮らし）",
-  "The Korea Daily",
   "The Minimal Mom",
   "The Minimalists",
   "The Simplicity Habit",
@@ -275,6 +287,7 @@
   "note #断捨離",
   "www.instyle.com",
   "うにのゆるシンプルな暮らし",
+  "むぎの頑張らない暮らし",
   "やましたひでこ断捨離",
   "りくと｜ミニマリスト",
   "ウレぴあ総研",
@@ -299,11 +312,304 @@
   "私だけミニマリスト｜南さやか",
   "筆子ジャーナル",
   "西スポWEB OTTO!",
-  "헬스조선",
   "ｄメニューニュース"
  ],
  "count": 400,
  "items": [
+  {
+   "id": "e39768cde3d8e66a",
+   "url": "https://note.com/fancy_heron7547/n/n833069d289cb",
+   "title_original": "本の断捨離 残ったもの/手放したもの",
+   "source": "note #断捨離",
+   "image": "https://assets.st-note.com/production/uploads/images/356765444/rectangle_large_type_2_fc73b371135bb64372d4b04cea4d01d1.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-27T12:38:24+00:00",
+   "title_ja": "一生必要かを基準に本を選別し断捨離した話",
+   "summary_ja": "年末の断捨離で、これまで手元に残してきた本を一生必要かという基準で見直した記録。時代が経過しても価値が薄れない一次情報に着目し、これからの自分に必要な本と手放す本を分類する考え方を綴っている。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "本"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "51c30db820fbaa41",
+   "url": "https://note.com/maro_poncho/n/nc073964838cd",
+   "title_original": "服の数は減ったけど、愛は増えた！タイパコーデで変わったこと",
+   "source": "note #ミニマリスト",
+   "image": "https://assets.st-note.com/production/uploads/images/356761667/rectangle_large_type_2_cc6922391fe6d45fa178a455dd48d3b4.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-27T12:18:45+00:00",
+   "title_ja": "服を減らして1着を大切にするタイパコーデの実践例",
+   "summary_ja": "ワンピースやサロペットを中心に服の数を絞り、コーディネートや手入れの手間を減らした人の話。所有する服を限定したことで、1着ごとの状態に目を配れるようになり、以前よりも愛着を持って服とおしゃれに向き合える変化を実感している。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "ワンピース",
+    "サロペット",
+    "ニット"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "6d1c944a6f3586d5",
+   "url": "https://www.roomie.jp/2026/12/1962110",
+   "title_original": "IKEAの木箱が単行本にジャストフィット！ 重ねても立てても“それ用”の収納みたい",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261224_ikeabox_10-scaled-1.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-27T11:30:25+00:00",
+   "title_ja": "単行本収納にぴったりなIKEAの木箱の活用法",
+   "summary_ja": "パイン無垢材で作られたIKEAの木箱「クナッグリグ」を単行本の収納に活用した事例。重ねたり立てたりしても専用の収納家具のように馴染み、手間を減らしたシンプルな暮らしに役立つアイテムとして紹介している。",
+   "category": "部屋・収納",
+   "axis": "own",
+   "things": [
+    "IKEAの木箱",
+    "単行本"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "02c034b63c14367c",
+   "url": "https://www.youtube.com/shorts/KW9WDTIdSlU",
+   "title_original": "【ミニマリスト】フリマアプリでものを手放す方法",
+   "source": "ミニマリスト Nozomi",
+   "image": "https://i4.ytimg.com/vi/KW9WDTIdSlU/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-27T11:00:33+00:00",
+   "title_ja": "フリマアプリを活用して部屋の物を手放すコツ",
+   "summary_ja": "ミニマリストとして暮らす著者が、フリマアプリを利用して部屋の物を手放す方法を解説する動画です。不用品をスムーズに整理・処分するための考え方や、持ち物を減らしてスマートな暮らしを整える工夫を紹介しています。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "d2216ae4f8a39563",
+   "url": "https://www.youtube.com/watch?v=q1Ot1KXxvrY",
+   "title_original": "【2026年】買ってよかった物ともやっとした物｜捨て活1年の総括｜ゆるミニマリストの30代一人暮らし",
+   "source": "うにのゆるシンプルな暮らし",
+   "image": "https://i2.ytimg.com/vi/q1Ot1KXxvrY/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-27T11:00:12+00:00",
+   "title_ja": "捨て活に取り組む一人暮らしが買って良かった物と失敗した物",
+   "summary_ja": "ミニマリストを目指して捨て活を続けてきた30代一人暮らしの著者が、この1年で買って良かった物ともやっとした物を紹介します。物を増やしすぎずに買い物の失敗を防ぐ視点や、試行錯誤の経験を振り返っています。",
+   "category": "暮らしの実例",
+   "axis": "own",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "600b1c9faa03e1ea",
+   "url": "https://www.youtube.com/shorts/xZW3QL07zjQ",
+   "title_original": "【断捨離】（やましたひでこ×水野由美トレーナー）散らからないキッチン収納の4つのコツ #断捨離 #収納 #やましたひでこ",
+   "source": "やましたひでこ断捨離",
+   "image": "https://i1.ytimg.com/vi/xZW3QL07zjQ/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-27T11:00:09+00:00",
+   "title_ja": "散らからないキッチン収納を作る4つのコツ",
+   "summary_ja": "断捨離提唱者のやましたひでことトレーナーが、キッチンが散らからなくなる収納のコツを4つ解説する動画です。不要な物を減らして整ったキッチンを維持するための考え方や、具体的な片づけのポイントを語っています。",
+   "category": "キッチン・食",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "146d2df6800edfb7",
+   "url": "https://www.roomie.jp/2026/12/1959875",
+   "title_original": "窓についた指の跡や曇りが351円で解決。拭き跡がスッと消えて、窓のザラザラが無くなった",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/20261221_wazasyokunin_glass_01.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-27T11:00:08+00:00",
+   "title_ja": "351円のアイテムで窓の曇りやザラザラを解消した話",
+   "summary_ja": "自宅の窓掃除に351円のアイテムを取り入れ、気になっていた指の跡や曇り、ザラザラをすっきりと解消した事例。無理なく続けられる手入れの仕組み作りの工夫を紹介している。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "8339db286b0a11f6",
+   "url": "https://thetv.jp/news/detail/1462873/19359405",
+   "title_original": "画像・写真 【漫画】「理系夫の減らせる！整理収納術」まとめ読み(12/56)",
+   "source": "WEBザテレビジョン",
+   "image": "https://thetv.jp/i/nw/1462873/19359405.jpg?w=1284",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-27T10:55:10+00:00",
+   "title_ja": "理系夫の減らせる整理収納術を描いた漫画のまとめ読み",
+   "summary_ja": "理系夫による独自の整理収納術や、モノを減らすための工夫を描いた漫画のまとめ読み記事。暮らしをシンプルに整えるためのヒントが詰まった内容となっている。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "298c6fba7d16a965",
+   "url": "https://www.thespruce.com/things-in-home-youll-regret-throwing-away-12351917",
+   "title_original": "We Asked Organizing Pros If They Ever Regret Throwing Something Away—7 Items You Should Hold Onto",
+   "source": "The Spruce",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-27T10:43:00+00:00",
+   "title_ja": "プロが教える手放して後悔しないための7つの持ち物",
+   "summary_ja": "整理収納のプロたちに聞いた、ものを処分した際の後悔に関する実態と、手放さずに取っておくべき7つのアイテムについての解説。捨てる基準を見直すための参考になる。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "cf01540ff6d11478",
+   "url": "https://www.roomie.jp/2026/12/1960995",
+   "title_original": "冷蔵庫で「調味料を眠らせない定位置」が完成。山崎実業の2つがあれば、2027年は無駄なく使い切れそう！",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261227_yamajitsu_02_top.png?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-27T10:30:48+00:00",
+   "title_ja": "山崎実業のアイテムを活用した冷蔵庫の調味料収納",
+   "summary_ja": "冷蔵庫内で調味料を眠らせないための定位置を、山崎実業の製品を使って完成させた工夫。期限切れを防ぎ、食材や調味料を無駄なく使い切るための具体的な収納方法を紹介している。",
+   "category": "キッチン・食",
+   "axis": "own",
+   "things": [
+    "山崎実業の収納アイテム"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "00a98ccb4326aa79",
+   "url": "https://news.livedoor.com/article/detail/33167911",
+   "title_original": "ミニマリスト宣言も止まらぬ物欲と衝動買い",
+   "source": "ライブドアニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-27T10:22:48+00:00",
+   "title_ja": "ミニマリスト宣言をしたあとも続く物欲との向き合い方",
+   "summary_ja": "ミニマリストを宣言したものの、抑えきれない物欲や衝動買いに直面した際の葛藤をつづった記事。理想の暮らしと実際の買い物の間で揺れ動く様子を取り上げている。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "84af056e3eb057a9",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-resolution-i-kept-i-found-the-secret-to-reading-more-books",
+   "title_original": "The resolution I kept: I found the secret to reading more books",
+   "source": "The Guardian（暮らし）",
+   "image": "https://i.guim.co.uk/img/media/d853d13e225602630a00b52fcd055b815944eff4/0_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=f0c76a538fe3e02f932ef38ada142603",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-27T10:00:48+00:00",
+   "title_ja": "画面を見る時間を減らし年間41冊の読書を達成した人の話",
+   "summary_ja": "PCやスマホを眺めてばかりの生活から脱却し、読書習慣を取り入れることで年間の読書数を14冊から41冊に増やした筆者の体験談。画面を見る時間を減らして脳を刺激することで、自分の好みや自己理解を深めることができた過程が語られている。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [
+    "PC",
+    "スマホ",
+    "本"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "16aa85c9c866ddd0",
+   "url": "https://www.youtube.com/watch?v=kOsOCVeojWM",
+   "title_original": "【総費用も公開】散財するために、節約してます。｜31歳ミニマリストの韓国旅行",
+   "source": "ミニマリストK",
+   "image": "https://i4.ytimg.com/vi/kOsOCVeojWM/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-27T10:00:32+00:00",
+   "title_ja": "散財するために日頃から節約する31歳ミニマリストの韓国旅行",
+   "summary_ja": "旅行でしっかりお金を使うために普段から節約に取り組む、31歳ミニマリストによる韓国旅行の様子と総費用を紹介する動画。市場やカフェなどを巡りながら、メリハリのあるお金の使い方や日々の暮らしに対する考え方を明かしている。",
+   "category": "旅・持ち歩き",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "5d8ea5033b7c61fd",
+   "url": "https://www.roomie.jp/2026/12/1964810",
+   "title_original": "ゴミ箱の底にストックするのが正解だった！無印良品の99円のゴミ袋に替えたら、日々の交換がラクになりました",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261227_gomibukuro_01.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-27T10:00:13+00:00",
+   "title_ja": "無印良品のゴミ袋をゴミ箱底に仕込んで交換をラクにした人の話",
+   "summary_ja": "持ち物を小さく軽いですっきり保ちたい筆者が、無印良品の99円のゴミ袋をゴミ箱の底にストックして日々の交換作業を楽にした工夫を紹介。ゴミ出しのたびに袋を出し入れする作業の手間を減らし、暮らしを快適にする方法を伝えている。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "ゴミ箱",
+    "ゴミ袋"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "ac7345117ba7f23e",
+   "url": "https://www.realsimple.com/quince-stylist-approved-winter-fashion-over-50-december-2026-12406851",
+   "title_original": "If You’re Over 50, a Stylist Wants You to Ditch These Outdated Pieces in Your Closet—Shop These 10 Instead",
+   "source": "Real Simple",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-27T10:00:00+00:00",
+   "title_ja": "50代に向けてスタイリストが提案するクローゼットの服の減らし方",
+   "summary_ja": "50歳以上の人に向けて、クローゼットにある時代遅れの洋服を手放し、代わりに買い替えるべき10個の基本アイテムをスタイリストがアドバイスする記事。年齢に合わせたワードローブの整理と見直しのコツを解説している。",
+   "category": "服・ファッション",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "112196caf0434c92",
+   "url": "https://www.youtube.com/watch?v=z6TWNX7cAoo",
+   "title_original": "【ミニマリスト】身軽でいたいミニマリスが愛用するかばんの中身紹介 | What's in my bag? | かばんの中身",
+   "source": "むぎの頑張らない暮らし",
+   "image": "https://i3.ytimg.com/vi/z6TWNX7cAoo/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-27T09:45:23+00:00",
+   "title_ja": "ミニマリストが選んだ1000円以下ショルダーバッグの中身",
+   "summary_ja": "1000円以下で購入できるショルダーバッグに、ミニマリストが実際に入れている必需品や、家計管理・衣類・メイクをシンプルに保つポイントを具体的に紹介しています。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "ショルダーバッグ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "80b23ff2227fc0ee",
+   "url": "https://news.infoseek.co.jp/article/fudge_415488",
+   "title_original": "北欧家具が好きなシンプリストが選ぶ、キッチン雑貨3選。秋を蒸して、盛って、味わう、お気に入りの道具って？ 【あの人の愛用品】",
+   "source": "Infoseek",
+   "image": "https://media.image.infoseek.co.jp/isnews/photos/fudge/fudge_415488_0.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-27T06:30:46+00:00",
+   "title_ja": "北欧家具好きシンプリストが選ぶ秋のキッチン雑貨3選",
+   "summary_ja": "北欧家具を好むシンプリストが、秋の食事を蒸して盛って味わうためのお気に入りのキッチン道具を厳選して紹介しています。",
+   "category": "キッチン・食",
+   "axis": "own",
+   "things": [
+    "キッチン雑貨"
+   ],
+   "importance": 3
+  },
   {
    "id": "c1a29f3f08406af2",
    "url": "https://note.com/real_beetle5046/n/nee37c18d239d",
@@ -367,6 +673,24 @@
    "axis": "reduce",
    "things": [],
    "importance": 2
+  },
+  {
+   "id": "bd841de4f58383dc",
+   "url": "https://news.yahoo.co.jp/articles/6acab71e03ec98010c136530ab811b88c05f09d4/images/000",
+   "title_original": "【ダイソー】映えより実用性！整理収納アドバイザーが本気でリピ買いする「地味だけど優秀な日用品」5選 (サンキュ！)",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ41gX_8P84UE3zFDZCKMmgDm92qlMH2n7gsB2hvc2BmXtEAZbK-LvyX268Rdg7KdubASCb9OTuScDcuFR5VE1jJ8ybshcplL7mQNclfAwMUdulZs04RfC4JqzeDQJjh6K9g==",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-27T03:28:52+00:00",
+   "title_ja": "整理収納アドバイザーがリピート買いするダイソーの日用品",
+   "summary_ja": "整理収納アドバイザーが、映えよりも実用性を重視して本気で愛用しているダイソーの優れた日用品を紹介しています。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "日用品"
+   ],
+   "importance": 3
   },
   {
    "id": "ca8ea36604a45247",
@@ -553,6 +877,22 @@
    "axis": "own",
    "things": [],
    "importance": 2
+  },
+  {
+   "id": "2ba0067d22e04351",
+   "url": "https://www.fastcompany.com/91662758/doing-absolutely-nothing-holiday-season?partner=rss&amp%3Butm_source=rss&amp%3Butm_medium=feed&amp%3Butm_campaign=rss+fastcompany&amp%3Butm_content=rss",
+   "title_original": "The case for embracing boredom this holiday season",
+   "source": "Fast Company（働き方）",
+   "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-91662758-do-nothing-to-restore-yourself.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-26T16:00:00+00:00",
+   "title_ja": "何もしない時間を楽しむオランダの暮らし方",
+   "summary_ja": "テクノロジーの普及により常に退屈を避けて生きる現代人に向けて、あえて何もしない時間を受け入れてスローライフを楽しむ重要性を説いています。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
   },
   {
    "id": "0e87141194f4ad34",
@@ -5418,24 +5758,6 @@
    "importance": 3
   },
   {
-   "id": "be25ce13d0e93e8e",
-   "url": "https://note.com/masacloud/n/nbc332568a407",
-   "title_original": "ミニマリストの冬支度｜着たい服を、必要な分だけ。",
-   "source": "note #少ない服で暮らす",
-   "image": "https://assets.st-note.com/img/1797668626-md50IQraKBEhGqZOlAVHsvcn.png",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-19T08:24:20+00:00",
-   "title_ja": "ミニマリストの冬支度、少ない服で暮らす",
-   "summary_ja": "休日の日差しのもとで、ハンガーに掛けた洋服を見直し、着たい服を必要な分だけ厳選して冬支度を整えた様子について綴っています。",
-   "category": "服・ファッション",
-   "axis": "reduce",
-   "things": [
-    "洋服"
-   ],
-   "importance": 3
-  },
-  {
    "id": "6e2da3d5548a8526",
    "url": "https://news.infoseek.co.jp/article/fudge_415448",
    "title_original": "シンプリストの「自分をいたわる、夜の習慣に必要なもの」3選。ひんやりクレイペースト、ネイル、お香 【あの人の愛用品】",
@@ -6963,323 +7285,6 @@
     "五徳"
    ],
    "importance": 3
-  },
-  {
-   "id": "deb262ef9322fc25",
-   "url": "https://tinyhousetalk.com/a-20-foot-shipping-container-retreat-with-a-river-rock-shower-in-new-zealand",
-   "title_original": "A 20-Foot Shipping Container Retreat with a River-Rock Shower in New Zealand",
-   "source": "Tiny House Talk",
-   "image": "https://tinyhousetalk.com/wp-content/uploads/Luxury-Tiny-House-Retreat-with-Breathtaking-Views-near-Oue-North-Island.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-16T12:00:00+00:00",
-   "title_ja": "ニュージーランドのコンテナハウス体験談",
-   "summary_ja": "ニュージーランドの丘陵地帯に設置された、川石を使ったシャワーを備える20フィートのコンテナハウスを紹介している記事です。自然に囲まれたコンパクトな空間での暮らしを伝えています。",
-   "category": "暮らしの実例",
-   "axis": "own",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "0968b341c4380fb7",
-   "url": "https://monomax.jp/archives/375768",
-   "title_original": "【上下3,780円リカバリーウェア、他社と何が違う？】コメリ新作を1週間着て寝た本音！寝返り快適＆足首が冷えない一般医療機器の実力",
-   "source": "MonoMax",
-   "image": "https://monomax.jp/official/wp-content/uploads/2026/12/IMG_9729_result.jpg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-16T11:00:41+00:00",
-   "title_ja": "コメリの新作リカバリーウェアを着た感想",
-   "summary_ja": "ホームセンターで購入できる上下セットのリカバリーウェアを1週間着用した感想。寝返りがしやすく足首が冷えない機能を持つ。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "リカバリーウェア"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "8fe05550a2ccc81c",
-   "url": "https://www.youtube.com/shorts/3taDQ-1CRmc",
-   "title_original": "『〜したい』は詐欺！行動できない人の共通点 #断捨離 #やましたひでこ #神保拓也",
-   "source": "やましたひでこ断捨離",
-   "image": "https://i4.ytimg.com/vi/3taDQ-1CRmc/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-12-16T11:00:36+00:00",
-   "title_ja": "行動できない人の共通点について語る動画",
-   "summary_ja": "「〜したい」という言葉の裏にある行動できない理由について解説している。片づけや断捨離を進めるうえでの心構えを知ることができる内容。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "70a71406b275d449",
-   "url": "https://www.roomie.jp/2026/12/1945343",
-   "title_original": "「スマホ、どこに置いて撮ろう？」そんなときは、バッグにぶら下げた「銀色のリング」の出番です",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/cats-107.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-16T11:00:21+00:00",
-   "title_ja": "バッグにぶら下げて使うマグネット式スマホスタンド",
-   "summary_ja": "旅先やジムなどで三脚が置けない場所にスマホを固定するため、バッグにぶら下げて持ち運べるマグネット式のスマホスタンドを活用している事例です。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "スマホスタンド",
-    "バッグ",
-    "スマホ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "aede76a006a1f299",
-   "url": "https://en.koreadaily.com/miryo-7-pyeong-studio-apartment",
-   "title_original": "Miryo 7-pyeong studio apartment — Brown Eyed Girls Star Explains Why She Downsized",
-   "source": "The Korea Daily",
-   "image": "https://en.koreadaily.com/wp-content/uploads/2026/12/202612161904770897_6b2267b324a16.png",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-16T10:40:18+00:00",
-   "title_ja": "Brown Eyed Girlsのミリョ、スタジオに住み替えた理由",
-   "summary_ja": "Brown Eyed Girlsのミリョが、7坪のスタジオアパートに住み替えた理由と、ミニマルな暮らしへの考えを語ります。ミリョは空間をコンパクトにし、所有物を減らすことで生活のシンプルさを追求したと説明しています。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "81c81dd212527f23",
-   "url": "https://www.roomie.jp/2026/12/1950042",
-   "title_original": "暖冬だからダウンは手放してしまった昨年。今年は流行関係なく着られる「パタゴニアの定番」を迎えた",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/patagonia-outer_01.png?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-16T10:00:46+00:00",
-   "title_ja": "暖冬でダウン手放し、パタゴニアの定番ジャケットに切り替え",
-   "summary_ja": "暖冬の影響で厚手ダウンを手放し、流行に左右されないパタゴニアの定番ジャケットへ切り替えた経緯と、選び方のポイントを紹介しています。",
-   "category": "服・ファッション",
-   "axis": "reduce",
-   "things": [
-    "パタゴニアのジャケット"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "951b8703085ea8ac",
-   "url": "https://monomax.jp/archives/376404",
-   "title_original": "【ワークマン2500円発熱ブーツ】ユニクロのヒートテック手袋＆無印のネックウォーマーも！“3つの首”を温める最新防寒ギア3選を識者が紹介",
-   "source": "MonoMax",
-   "image": "https://monomax.jp/official/wp-content/uploads/2027/12/black-winter-insulated-boots-scaled.jpeg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-16T09:00:53+00:00",
-   "title_ja": "2500円の発熱ブーツとヒートテック手袋・無印ネックウォーマー防寒3選",
-   "summary_ja": "識者が2500円のワークマン発熱ブーツ、ユニクロのヒートテック手袋、無印良品のネックウォーマーの3点を取り上げ、首や手首の防寒に役立つ使い方を提案しています。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "ワークマン 発熱ブーツ",
-    "ユニクロ ヒートテック手袋",
-    "無印良品 ネックウォーマー"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "1237c564efc5eba6",
-   "url": "https://www.youtube.com/watch?v=VEvMnjaBlf8",
-   "title_original": "【全部で4着】7年間、黒い服しか着ない生活を続けてわかったメリットとデメリット",
-   "source": "Tokuno | Minimalist",
-   "image": "https://i3.ytimg.com/vi/VEvMnjaBlf8/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-12-16T09:00:24+00:00",
-   "title_ja": "7年間黒い服だけで暮らすミニマリストのメリットとデメリット",
-   "summary_ja": "服をすべて黒一色に統一し、全部で4着だけを所有して暮らす生活を7年間続けて分かった良い点や悪い点について語っている。持ち物を徹底的に絞ったライフスタイルに関する内容。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "黒い服"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "9fe4991f9e93469c",
-   "url": "https://nosidebar.com/christmas-to-do-list",
-   "title_original": "7 Things You Can Cross Off Your Christmas To-Do List",
-   "source": "No Sidebar",
-   "image": "https://nosidebar.com/wp-content/uploads/simplify-christmas-to-do-list.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-16T09:00:00+00:00",
-   "title_ja": "クリスマスのやることリストから省ける7つのこと",
-   "summary_ja": "クリスマスの準備で負担に感じやすいタスクを見直し、本当に必要なこと以外をやめてリストを短縮するアプローチを提案する記事。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "64a8725231e95d08",
-   "url": "https://www.roomie.jp/2026/12/1956952",
-   "title_original": "こんなスーツケースが欲しかった。旅の小さなストレスを減らす工夫がいっぱいだった",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/jpulasi2.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-16T08:45:49+00:00",
-   "title_ja": "旅行ストレスを減らすJ PULASi スマートフロントオープンスーツケース",
-   "summary_ja": "ROOMIEがJ PULASiのスマートフロントオープンスーツケースを実際に試し、開閉のしやすさや内部構造の工夫が旅行中の小さなストレスを減らす点を評価しています。",
-   "category": "旅・持ち歩き",
-   "axis": "own",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "f07e026aa0b2deb4",
-   "url": "https://monomax.jp/archives/377169",
-   "title_original": "【パジャマなのに部屋着感ゼロ】シップス エニィ×迷迭香の別注フリースパンツ！あえて防風なしだからムレにくく暖かい",
-   "source": "MonoMax",
-   "image": "https://monomax.jp/official/wp-content/uploads/2026/12/olive-fleece-trousers.jpg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-16T06:00:50+00:00",
-   "title_ja": "シップス エニィと迷迭香の別注フリースパンツ",
-   "summary_ja": "パジャマのような着心地でありながら部屋着感を抑えた、シップス エニィと迷迭香の別注フリースパンツ。あえて防風フィルムを入れないことでムレにくさと暖かさを両立させている。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "フリースパンツ"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "b94cc501d857d708",
-   "url": "https://health.chosun.com/english/site/data/html_dir/2026/12/16/2026121600839.html",
-   "title_original": "December Home Decluttering May Improve Well-Being Through Visual Stimulus Reduction and Cortisol Regulation",
-   "source": "헬스조선",
-   "image": "https://health.chosun.com/english/site/data/img_dir/2026/12/16/2026121600836_0.jpg",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-16T00:30:00+00:00",
-   "title_ja": "12月の片付けがストレス軽減と幸福感向上につながる理由",
-   "summary_ja": "12月に自宅の片付けやガラクタ整理を行うことで、部屋の中の視覚的刺激が減少する。これによりストレスホルモンであるコルチゾールの分泌が調整され、メンタルの安定や幸福感の向上につながる可能性を伝えている。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "5c0dc651d9cc35b4",
-   "url": "https://minimalist-fudeko.com/do-you-really-want-to-declutter",
-   "title_original": "「いつか捨てなきゃ」と思っている本やゲーム、本当に捨てたいですか？",
-   "source": "筆子ジャーナル",
-   "image": "https://minimalist-fudeko.com/wp-content/uploads/2026/11/old-games.jpg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-16T00:10:30+00:00",
-   "title_ja": "「いつか捨てよう」と考えている本やゲームとの向き合い方",
-   "summary_ja": "断捨離を進めても押し入れに残ってしまう、読み終えたコミックスや遊ばなくなったゲームなどの持ち物について、「いつか捨てなければ」と思い悩む気持ちを紐解き、片づけを進めるための考え方を解説している。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "コミックス",
-    "ゲーム"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "bbad6931e8a546ab",
-   "url": "https://www.roomie.jp/2026/12/1949311",
-   "title_original": "部屋干しラックは「必要なときだけ出せる」が大正解。山﨑実業の工夫が詰まった新作に助けられた",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261205_yamazakizitsugyou_kaidannuekoshikabeoritatamimonohosi-pole-holder_1-scaled.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-16T00:00:22+00:00",
-   "title_ja": "狭い家でも邪魔にならない山崎実業の折りたたみ部屋干しラック",
-   "summary_ja": "廊下が狭く洗濯物の干し場所に悩む家庭で、かさばるラックを置かずに「必要なときだけ出せる」山崎実業の部屋干しラックを活用したレビュー。階段上などの限られた空間を活かし、部屋のごちゃつきを抑える工夫を紹介している。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "部屋干しラック"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "7f394ef548266da7",
-   "url": "https://www.roomie.jp/2026/12/1955604",
-   "title_original": "ニトリの「指先にフィットする手袋」で、今年の大掃除は乗り切る。すぐズレない＆タフな仕様が素敵",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/IMG_2427-scaled.jpeg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-15T23:00:33+00:00",
-   "title_ja": "大掃除で活躍するニトリのフィット手袋",
-   "summary_ja": "家事のストレスを減らすため、今年の年末の大掃除に向けてニトリの「指先にフィットする手袋」を導入したという紹介。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "手袋"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "f62acdb39df5b30b",
-   "url": "https://www.roomie.jp/2026/12/1956562",
-   "title_original": "長距離を走るサイクリストのための前後ライト。着脱も簡単、カフェ休憩が充電時間に変わるよ",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/lightbuds3.png?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-15T22:45:31+00:00",
-   "title_ja": "簡単に着脱できる自転車用の充電式前後ライト",
-   "summary_ja": "自転車の長距離移動に便利な、専用ケースで同時充電ができるツイストマグネット式の前後ライトを紹介している。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "自転車用ライト"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "5f59c806d03b3a13",
-   "url": "https://www.carryology.com/projects/carry-collaborations/unbound-merino-x-carryology-meili-travel-hoodie-2",
-   "title_original": "Unbound Merino x Carryology Meili Travel Hoodie",
-   "source": "Carryology",
-   "image": "https://www.carryology.com/wp-content/uploads/2024/01/Unbound-Merino-x-Carryology-Meili-Travel-Hoodie-12-533x800.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-15T21:36:37+00:00",
-   "title_ja": "アンバウンド メリノとキャリオロジーの旅用フーディ",
-   "summary_ja": "旅行者に向けた機能的なアパレルとして、アンバウンド メリノとキャリオロジーが共同で開発したトラベルフーディが再び登場。旅での快適性を高めるアイテムとして展開されている。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "フーディ"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "ec8f02efc62a1d33",
-   "url": "https://monomax.jp/archives/376565",
-   "title_original": "【オン・オフ無双の冬アウター、狙い目は？】ニューバランス「NB GREY」の軽量撥水ジャケット！仕事から休日スポーツまで着回し自在",
-   "source": "MonoMax",
-   "image": "https://monomax.jp/official/wp-content/uploads/2027/12/new-balance-beige-jacket.jpeg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-15T11:00:51+00:00",
-   "title_ja": "ニューバランスの軽量撥水ジャケットを着回す",
-   "summary_ja": "仕事から休日のスポーツまで幅広く着回せる、ニューバランスの「NB GREY」軽量撥水ジャケットを紹介している。オンオフ問わず活躍する冬アウターとして活用できる。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "ジャケット"
-   ],
-   "importance": 2
   }
  ]
 }
