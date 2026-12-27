@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T06:33:17.218971+09:00",
+ "updated_at": "2026-12-27T13:53:57.640514+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,40 +27,41 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-12-27T06:33:44.787954+09:00",
+  "generated_at": "2026-12-27T13:54:44.111715+09:00",
   "days": 3,
-  "period": "12月25日〜12月27日",
+  "period": "12月26日〜12月27日",
   "count": 45,
   "reduce_count": 29,
   "own_count": 16,
-  "overview": "年末年始に向けた片付けや断捨離の計画、持ち物の見直しに関する話題が多くの記事で語られています。",
-  "reduce": "年末の大掃除や片付けに向けて、不用品を手放す具体的な手順や、買わない生活へのシフトなど減らし方の工夫が多数語られています。",
-  "own": "ケーブルの整理やデスク周りの快適化、カプセルトイを飾る収納ラックの活用など、持ち物をすっきりさせる工夫が語られています。",
+  "overview": "年末年始に向けた大掃除や片付け、不要な物の手放し方に関する話題が多く見られます。また、コンパクトな持ち物や収納の工夫で快適に暮らす実践例も紹介されています。",
+  "reduce": "年末の大掃除や新年に向けた片付けの計画をはじめ、来客用布団などの大物や古い下着を手放して快適に暮らす工夫が数多く紹介されています。",
+  "own": "靴下の共用や山崎実業の収納アイテムの活用、かさばらない冬小物やコンパクトなバッグなど、持ち物を厳選してすっきりと暮らす工夫が語られています。",
   "points": [
    {
-    "title": "年末の断捨離計画",
-    "body": "年末の休日に合わせて家の中の物をすべて出し、必要な物と不要な物を見直す計画や、プロのアドバイザーが提案する手放すべきアイテムについて複数の記事で語られています。"
+    "title": "年末の大掃除と片付け",
+    "body": "大掃除や新年を迎える前に、家の中の物を見直して手放すための具体的な手順やルールが紹介されています。プロのアドバイザーが提案する手放すべきアイテムの解説や、カテゴリー別に進める片付けのコツが取り上げられています。"
    },
    {
-    "title": "服の適正量と選び方",
-    "body": "スタイリストやミニマリストが冬のワードローブに必要な定番服や防寒小物を紹介し、少ない服で暮らすための適正量の決め方や手放し方について言及しています。"
+    "title": "収納と生活感の工夫",
+    "body": "山崎実業のマスク収納やデスク下のケーブルラックなどを使って、家の中の生活感をすっきりとなくす工夫が紹介されています。限られたスペースを活用し、増えがちな小物を整理するアイデアが語られています。"
    },
    {
-    "title": "収納と配線の工夫",
-    "body": "山崎実業のデスク下ケーブルラックや新作の収納ラックなどを使い、配線をまとめてすっきりさせたり限られたスペースを活用したりする実例が紹介されています。"
+    "title": "少数精鋭の持ち物選び",
+    "body": "冬でもかさばらずに着こなせる防寒アイテムや、トートバッグに変形する2WAYバッグなど、厳選した持ち物で身軽に暮らす実践例が紹介されています。日常の家事や移動をラクにするための工夫が注目されています。"
    }
   ],
   "keywords": [
-   "持ち物",
-   "断捨離",
+   "大掃除",
+   "手放す",
+   "収納",
    "片付け",
-   "収納"
+   "ミニマリスト"
   ]
  },
  "things": [
   {
    "name": "服",
-   "count": 17
+   "count": 16
   },
   {
    "name": "バッグ",
@@ -91,19 +92,11 @@
    "count": 3
   },
   {
-   "name": "ノート",
-   "count": 3
-  },
-  {
-   "name": "バックパック",
-   "count": 3
-  },
-  {
    "name": "充電器",
    "count": 3
   },
   {
-   "name": "家具",
+   "name": "手帳",
    "count": 3
   },
   {
@@ -120,10 +113,6 @@
   },
   {
    "name": "キーボード",
-   "count": 2
-  },
-  {
-   "name": "ジーンズ",
    "count": 2
   },
   {
@@ -147,7 +136,15 @@
    "count": 2
   },
   {
+   "name": "ノート",
+   "count": 2
+  },
+  {
    "name": "ノートPC",
+   "count": 2
+  },
+  {
+   "name": "バックパック",
    "count": 2
   },
   {
@@ -175,7 +172,7 @@
    "count": 2
   },
   {
-   "name": "収納用品",
+   "name": "家具",
    "count": 2
   },
   {
@@ -184,10 +181,6 @@
   },
   {
    "name": "小型冷蔵庫",
-   "count": 2
-  },
-  {
-   "name": "手帳",
    "count": 2
   },
   {
@@ -200,6 +193,10 @@
   },
   {
    "name": "財布",
+   "count": 2
+  },
+  {
+   "name": "靴下",
    "count": 2
   }
  ],
@@ -268,7 +265,6 @@
   "au Webポータル",
   "autoevolution",
   "https://lightnews.blog.fc2.com/",
-  "lee.hpplus.jp",
   "mai minimalism",
   "mamagirl [ママガール]",
   "mi-mollet（ミモレ）",
@@ -309,6 +305,208 @@
  "count": 400,
  "items": [
   {
+   "id": "c1a29f3f08406af2",
+   "url": "https://note.com/real_beetle5046/n/nee37c18d239d",
+   "title_original": "大掃除で捨てられないのは、物じゃなくて「まだ終わってない感じ」かもしれない",
+   "source": "note #断捨離",
+   "image": "https://assets.st-note.com/production/uploads/images/356528184/rectangle_large_type_2_5d5e3252c9b804413f64b093c3aae2dc.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-27T04:49:49+00:00",
+   "title_ja": "大掃除で捨てられないのは未完了感が原因かも",
+   "summary_ja": "大掃除中に捨てるか迷う小さなものは、価値や性能よりも「まだ終わっていない」という感覚が影響していると筆者は指摘する。手放すと過去が終わったように感じ、残すと安心感が得られると述べている。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "57787f944bcf2b52",
+   "url": "https://thesimplicityhabit.com/decluttering-rules-to-help-you-decide-time-let-go",
+   "title_original": "5 Decluttering Rules to Help You Decide When It’s Time to Let Things Go",
+   "source": "The Simplicity Habit",
+   "image": "https://thesimplicityhabit.com/wp-content/uploads/2025/10/horizontal-blog-post-2025-10-29T163159.993-1024x683.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-27T04:29:07+00:00",
+   "title_ja": "捨てるタイミングを判断する5つのルール",
+   "summary_ja": "Cora Gold が提案する5つの片付けルールは、アイテムを手に取ったときに『本当に必要か』を問う質問例や、捨てるタイミングを判断する具体的な基準を示す。実践しやすく、ミニマリストの整理に役立つ内容だ。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "fece5dbd7e2c2e4d",
+   "url": "https://timesofindia.indiatimes.com/astrology/horoscope/ketu-in-cancer-in-2027-the-spiritual-connection-between-decluttering-and-emotional-freedom/articleshow/137063575.cms",
+   "title_original": "Ketu in Cancer in 2027: The Spiritual Connection Between Decluttering and Emotional Freedom",
+   "source": "The Times of India",
+   "image": "https://static.toiimg.com/thumb/msid-137063575,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-27T04:00:00+00:00",
+   "title_ja": "2027年カンクンのケトゥ：片付けと感情解放の関係",
+   "summary_ja": "記事は、2027年にカンクンで起こるとされるケトゥの位置が、片付けと感情の自由とのスピリチュアルなつながりを示すと述べている。占星術的視点から、整理が心の解放に寄与する可能性を示唆している。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "ba8679981a01c874",
+   "url": "https://note.com/monomalistlog/n/ne8e3c1878460",
+   "title_original": "2026年本気の振り返り術",
+   "source": "note #ミニマリスト",
+   "image": "https://assets.st-note.com/production/uploads/images/356402684/rectangle_large_type_2_90ac5856c91dd05a9299b132c88e48d0.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-27T03:57:07+00:00",
+   "title_ja": "2026年に本気でやる振り返り術",
+   "summary_ja": "ミニマリスト向けに、2026年に向けた本格的な振り返り手法を紹介する記事で、生活や持ち物を見直すポイントや実践ステップが提示され、不要品を減らすヒントが得られる。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "ca8ea36604a45247",
+   "url": "https://news.livedoor.com/article/detail/33164876",
+   "title_original": "「ここさぁ、モデルルームの方が物あるよ？」そう言われるキッチンを生んだ、執念の“しまいまくり作戦”",
+   "source": "ライブドアニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-27T01:05:00+00:00",
+   "title_ja": "モデルルームよりも物が少ないキッチンの収納術",
+   "summary_ja": "徹底的に物をしまい込む作戦を実行し、モデルルームよりも物がないすっきりとしたキッチンを実現した事例について語っています。",
+   "category": "キッチン・食",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "7fd1e7a4383c9e93",
+   "url": "https://minimalist-fudeko.com/avoid-mindless-eating",
+   "title_original": "年末年始のだらだら食べを防ぐ、「食べない時間」のつくり方",
+   "source": "筆子ジャーナル",
+   "image": "https://minimalist-fudeko.com/wp-content/uploads/2026/12/new-year-dish.jpg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-27T00:10:57+00:00",
+   "title_ja": "年末年始のだらだら食いを防ぐ食べない時間づくり",
+   "summary_ja": "年末年始についつい食べすぎてしまう生活の乱れを防ぐため、あえて「食べない時間」を作る工夫や考え方を紹介しています。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "3b9694149beeceb5",
+   "url": "https://www.roomie.jp/2026/12/1963088",
+   "title_original": "「あ、マスク忘れた」を山崎実業のコレで解決！玄関扉に貼って、生活感までなくせるとはね",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/20251205-mio-yamajitsu-maskcase-05-2.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-27T00:00:54+00:00",
+   "title_ja": "山崎実業のマスク収納で玄関の生活感をなくす方法",
+   "summary_ja": "玄関扉に山崎実業のマスク収納を貼り付けることで、マスクの忘れ物を防ぎつつ箱の生活感をすっきりとなくした工夫を紹介しています。",
+   "category": "部屋・収納",
+   "axis": "own",
+   "things": [
+    "マスク収納"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "952de0c7bb1b7131",
+   "url": "https://www.roomie.jp/2026/12/1950036",
+   "title_original": "手帳好きの私がたどり着いた、100均グッズで「かさばらないシール帳」をつくる方法",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/20261219seriafile014.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-26T23:30:04+00:00",
+   "title_ja": "100均グッズで作るかさばらないシール帳の工夫",
+   "summary_ja": "手帳好きのライフオーガナイザーが、かさばりがちなシールをすっきりと持ち歩きやすくするために100均グッズで作る方法を紹介しています。",
+   "category": "部屋・収納",
+   "axis": "reduce",
+   "things": [
+    "シール帳",
+    "手帳"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "1402d01841124461",
+   "url": "https://bemorewithless.com/hush-the-rush/?adt_ei=%7B%7B+subscriber.email_address+%7D%7D",
+   "title_original": "How to Stop Rushing: Simple Ways to Slow Down and Thrive",
+   "source": "Be More with Less",
+   "image": "https://bemorewithless.com/wp-content/uploads/2025/06/ways-to-slow-down-featured-image.png",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-26T23:12:00+00:00",
+   "title_ja": "時間に追われる生活を手放して心に余裕を持つ方法",
+   "summary_ja": "常に時間に追われて忙しい日々を送る生活を見直し、ペースを落として心豊かに暮らすためのシンプルな方法を紹介しています。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "9833d7956dcb739b",
+   "url": "https://allabout.co.jp/gm/gc/523474",
+   "title_original": "夫婦2人で「赤い靴下8足」を共用する理由とは。25㎡に暮らす50代主婦の“家事を減らす”工夫 [節約] All About",
+   "source": "All About（オールアバウト）",
+   "image": "https://ix-aa.aacdn.jp/aa/gm/article/5/2/3/4/7/4/1797909764/topimg_original.jpeg?im=AspectCrop=(16,9);Resize=(1600,900)",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-26T23:00:06+00:00",
+   "title_ja": "25平米の50代夫婦が赤い靴下8足を共用して家事を減らす話",
+   "summary_ja": "25平米のコンパクトな部屋で暮らす50代の夫婦が、赤い靴下8足を2人で共用することで家事の負担を減らしている工夫を紹介しています。",
+   "category": "暮らしの実例",
+   "axis": "own",
+   "things": [
+    "靴下"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "d236ac8f842048db",
+   "url": "https://thesimplicityhabit.com/frugal-living-tips-to-help-you-save-more-2027",
+   "title_original": "10 Top Frugal Living Tips (to Help You Save More In 2027)",
+   "source": "The Simplicity Habit",
+   "image": "https://thesimplicityhabit.com/wp-content/uploads/2025/01/horizontal-blog-post-2025-01-08T195121.265-1024x683.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-26T22:10:07+00:00",
+   "title_ja": "節約生活でより重要なことに集中するためのヒント",
+   "summary_ja": "生活コストの上昇に向き合い、単なる我慢ではなく意図的な選択を通じてお金を節約し、本当に大切なことに集中するための生活の知恵です。",
+   "category": "お金・買い方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "225d0a1be70130f4",
+   "url": "https://www.roomie.jp/2026/12/1963138",
+   "title_original": "風が強い日も1枚で暖かい！モンベルの「もこもこフリースアウター」は胸ポケットが優秀すぎる",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/20261218_mb_fleece6.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-26T22:00:38+00:00",
+   "title_ja": "モンベルのフリースアウターの使い心地",
+   "summary_ja": "かさばるダウンを避けたい冬に活躍する、風が強い日でも1枚で暖かいモンベルのフリースアウター。コンパクトで機能的なデザインと、使い勝手の良い胸ポケットがお気に入りポイント。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "フリースアウター",
+    "胸ポケット付きアウター"
+   ],
+   "importance": 3
+  },
+  {
    "id": "526136296e2caf2c",
    "url": "https://note.com/chiisana_hana/n/n6a1ecd1aa0c8",
    "title_original": "【仲間募集】今日、一緒にお片付けしませんか？",
@@ -320,6 +518,22 @@
    "title_ja": "年末に自宅の全出し片付けを行う計画",
    "summary_ja": "年末の休日に合わせて午前と午後に時間を分け、家の中の物をすべて出して必要な物と不要な物を見直す断捨離の計画について書いています。",
    "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "3bb34a0ea6485bae",
+   "url": "https://www.sanyonews.jp/article/2034089?kw=.vqnt",
+   "title_original": "「今をときめくアイドルの…」佐野勇斗、自宅クローゼット大公開＆本気の断捨離にファン歓喜「全部見せてくれるじゃん」",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/1/1/8/8/11888374ec0bcd32850fda0d4e6860a9_1.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-26T17:26:59+00:00",
+   "title_ja": "自宅のクローゼット公開と本気の断捨離を行った人の話",
+   "summary_ja": "自宅のクローゼットを公開し、本気の断捨離を行った有名人のエピソード。クローゼットの整理や持ち物の見直しに関する話題。",
+   "category": "暮らしの実例",
    "axis": "reduce",
    "things": [],
    "importance": 3
@@ -5222,24 +5436,6 @@
    "importance": 3
   },
   {
-   "id": "35fcea87eb56fc7f",
-   "url": "https://note.com/light_jacana444/n/nea48f4cc7561",
-   "title_original": "流行を追うのを3年やめて、取り戻した「これが好き」",
-   "source": "note #少ない服で暮らす",
-   "image": "https://assets.st-note.com/production/uploads/images/352117117/rectangle_large_type_2_00a03098a2b4cc09875add82ad986019.jpeg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-19T07:12:55+00:00",
-   "title_ja": "流行を追うのをやめて自分の好きを取り戻した話",
-   "summary_ja": "年間10着前後の服で暮らす主夫が、3年間にわたり流行を追うのをやめたことで、自分の本当に好きなものや今の暮らしに合う服選びを取り戻した経験を語る。",
-   "category": "服・ファッション",
-   "axis": "reduce",
-   "things": [
-    "服"
-   ],
-   "importance": 4
-  },
-  {
    "id": "6e2da3d5548a8526",
    "url": "https://news.infoseek.co.jp/article/fudge_415448",
    "title_original": "シンプリストの「自分をいたわる、夜の習慣に必要なもの」3選。ひんやりクレイペースト、ネイル、お香 【あの人の愛用品】",
@@ -5290,25 +5486,6 @@
    "axis": "own",
    "things": [
     "服"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "0d1570b67d149742",
-   "url": "https://note.com/ugetsu_369/n/n95579c1a17fc",
-   "title_original": "ホットプレートとミキサーは、使うのが年に数回でした【家電を買う前の3つの問い】",
-   "source": "note #ミニマリスト",
-   "image": "https://assets.st-note.com/production/uploads/images/352005426/rectangle_large_type_2_7d8716930365206f9ab99402bb15cdd8.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-19T03:32:03+00:00",
-   "title_ja": "年に数回しか使わなかった家電を手放した人の話",
-   "summary_ja": "ホットプレートやミキサーなど、年に数回しか使っていなかった家電の存在を振り返り、新たな家電を買う前に自問すべき3つの問いについて考える。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "ホットプレート",
-    "ミキサー"
    ],
    "importance": 3
   },
@@ -7103,199 +7280,6 @@
     "ジャケット"
    ],
    "importance": 2
-  },
-  {
-   "id": "92de850c83670b7e",
-   "url": "https://www.roomie.jp/2026/12/1954351",
-   "title_original": "アイロンもサボれる。シワ伸ばしできる乾燥機で、乾きがイマイチな冬の部屋干しがラクになったよ",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/launbot-5TOP16-9RV.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-15T06:45:50+00:00",
-   "title_ja": "冬の室内干しとアイロンがけを楽にする小型乾燥機「Launbot」",
-   "summary_ja": "冬の洗濯物の乾きにくさやアイロンがけの手間を減らすために導入した、ハンガー吊り下げ式の小型乾燥機「Launbot」の使用体験。厚手の服でも乾かしやすく、家事の負担軽減に役立つ道具として紹介している。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "小型乾燥機",
-    "Launbot"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "7d2e0e8750086e6b",
-   "url": "https://news.infoseek.co.jp/article/fudge_415436",
-   "title_original": "PR職・一人暮らし｜ホテルライクに楽しむ猫との暮らし【私らしく暮らす】",
-   "source": "Infoseek",
-   "image": "https://media.image.infoseek.co.jp/isnews/photos/fudge/fudge_415436_0.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-15T06:30:41+00:00",
-   "title_ja": "猫と一人暮らしするPR職のホテルライクな部屋づくり事例",
-   "summary_ja": "PR職として一人暮らしをする人物が、猫とともに過ごす自宅での暮らし方を紹介。ホテルライクですっきりと洗練された空間づくりを楽しみながら、自分らしい暮らしを実践するスタイルについて取り上げている。",
-   "category": "暮らしの実例",
-   "axis": "own",
-   "things": [],
-   "importance": 2
-  },
-  {
-   "id": "99f95563031f089a",
-   "url": "https://topics.smt.docomo.ne.jp/article/lettuceclub/life/lettuceclub-1465328?page=3",
-   "title_original": "その大掃除、また元どおりになるかも!? 散らかる部屋に共通する原因とプロの解決法【お片付け漫画3選】（レタスクラブ）",
-   "source": "ｄメニューニュース",
-   "image": "https://img.topics.smt.news.goo.ne.jp/picture/lettuceclub/m_lettuceclub-1465328.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-15T04:00:00+00:00",
-   "title_ja": "部屋が散らかる原因とプロの片付け解決法",
-   "summary_ja": "大掃除をしても部屋が元通りになってしまう原因と、プロが教える解決策をマンガ形式で解説した記事。リバウンドを防ぎ、整った空間を保つための片づけの考え方を学べます。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "0f8d7811b0f3b487",
-   "url": "https://bemorewithless.com/the-benefits-of-journaling/?adt_ei=%7B%7B+subscriber.email_address+%7D%7D",
-   "title_original": "The Benefits of Journaling: 13 Reasons Why It’s a Powerful Habit",
-   "source": "Be More with Less",
-   "image": "https://bemorewithless.com/wp-content/uploads/2023/02/JOURNAL-IMAGE.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-15T01:16:33+00:00",
-   "title_ja": "1日5分のジャーナリングが心身の健康をもたらす理由",
-   "summary_ja": "1日わずか5分間ノートに向き合うだけでも心身の健康に良い影響を与えるというジャーナリング習慣のメリットを紹介。思考を整理して感情を整えることで、日常のストレスを減らし暮らしの質を高めるアプローチについてまとめられている。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [
-    "ノート"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "b4ad149bc063894a",
-   "url": "https://news.infoseek.co.jp/article/mynavi_3256015",
-   "title_original": "山田祥平のニュース羅針盤 第572回 ガジェット好きが仕事でも使えるバックパックを考える",
-   "source": "Infoseek",
-   "image": "https://media.image.infoseek.co.jp/isnews/photos/mynavi/mynavi_3256015_0-enlarge.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-14T21:00:01+00:00",
-   "title_ja": "仕事でも使いやすいバックパックについて考察した話",
-   "summary_ja": "ガジェット好きの著者が、仕事でも快適に使えるバックパックの条件や選び方について考察した記事。仕事や日常で使う道具を機能的に持ち運ぶための視点が語られている。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "バックパック"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "17ec2e7bd2572b86",
-   "url": "https://www.youtube.com/shorts/FSwBmwWdNPQ",
-   "title_original": "Stop saving your nice things for someday",
-   "source": "The Minimalists",
-   "image": "https://i3.ytimg.com/vi/FSwBmwWdNPQ/hqdefault.jpg",
-   "media": "youtube",
-   "region": "海外",
-   "published": "2026-12-14T17:02:44+00:00",
-   "title_ja": "「いつか使う」とお気に入りの物をしまい込むのをやめる提案",
-   "summary_ja": "特別な物やお気に入りの道具を「いつかのため」と使わずに保管するのをやめ、今すぐ日常で使う大切さを伝える動画。物の持ち方や活かし方に対する考え方の見直しを促している。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "670a5fa7d2f006bb",
-   "url": "https://nosidebar.com/a-growing-appetite-for-less",
-   "title_original": "A Growing Appetite for Less",
-   "source": "No Sidebar",
-   "image": "https://nosidebar.com/wp-content/uploads/getty-images-XAmKuUs4IPA-unsplash1-scaled.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-14T15:00:00+00:00",
-   "title_ja": "大幅な減量をきっかけに身の回りの物も減らしたくなった話",
-   "summary_ja": "体重が大幅に減り身軽になったことをきっかけに、身の回りの物も減らしたいという欲求が高まった体験談。自分が軽くなるにつれて周囲の環境もシンプルに整えたくなったという、減量を機に芽生えたミニマリズムへの心境の変化を綴る。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [
-    "ジーンズ",
-    "指輪"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "efb508a430609a9f",
-   "url": "https://www.southernliving.com/one-thing-should-declutter-every-room-before-christmas-12361072",
-   "title_original": "The 1 Thing You Should Declutter In Every Room Before Christmas",
-   "source": "Southern Living",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-14T15:00:00+00:00",
-   "title_ja": "クリスマス前に家中の各部屋で真っ先に片づけるべき1つのこと",
-   "summary_ja": "クリスマスを迎える前に、家中のすべての部屋で優先的に手放すべき1つの物について解説する記事。イベント前に効率よく片づけを進め、スッキリとした空間で休日を過ごすためのポイントを紹介している。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "4a90ff0825f65dc3",
-   "url": "https://www.realsimple.com/what-every-tidy-kitchen-has-in-common-12278204",
-   "title_original": "4 Simple Habits That Keep Kitchen Clutter From Taking Over, According to Pro Organizers",
-   "source": "Real Simple",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-14T12:30:00+00:00",
-   "title_ja": "キッチンの散らかりを防ぐプロ直伝の4つのシンプル習慣",
-   "summary_ja": "整理収納のプロが実践している、キッチンが物で溢れかえるのを防ぐための4つの簡単な習慣を紹介する記事。無理なくすっきりとした状態をキープするための片づけの考え方や日々の工夫について解説している。",
-   "category": "キッチン・食",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "b957cd2eb4579428",
-   "url": "https://lee.hpplus.jp/channel/3837172",
-   "title_original": "【ルームツアー】整理収納コンサルタント・本多さおりさん／こだわりのリノベマンションから賃貸にお引っ越し。動線にあわせた家具配置、収納を補うDIY…",
-   "source": "lee.hpplus.jp",
-   "image": "https://lee.hpplus.jp/wp-content/uploads/2026/12/14/hondasansamune-scaled.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-14T07:25:43+00:00",
-   "title_ja": "賃貸での家具配置と収納を工夫する本多さおりさんの暮らし",
-   "summary_ja": "整理収納コンサルタントの本多さおりさんが、賃貸マンションへ引っ越した後の暮らしを紹介。動線に合わせた家具の配置や、収納を補うためのDIYなど、限られた空間を快適に使う工夫が見られます。",
-   "category": "部屋・収納",
-   "axis": "own",
-   "things": [
-    "家具",
-    "収納用品"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "f73cd350a13404d2",
-   "url": "https://www.lifehacker.jp/article/machi-ya-s51r-start-996741",
-   "title_original": "充電切れにも備えられる。毎日持ち歩くなら、こんな懐中電灯がいい",
-   "source": "ライフハッカー・ジャパン",
-   "image": "https://media.loom-app.com/loom/2026/12/01/50fa2501-91c5-4651-aa59-7223944ac7dd/original.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-14T07:00:00+00:00",
-   "title_ja": "日常使いと防災に役立つ小型LED懐中電灯の持ち歩き",
-   "summary_ja": "毎日持ち歩くのに適した小型LED懐中電灯を紹介。付属充電池での高輝度点灯や長時間の使用に対応し、単3形乾電池も使えるため、日常のちょっとした備えや防災用としても活用できるアイテムです。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "懐中電灯",
-    "充電池",
-    "乾電池"
-   ],
-   "importance": 3
   }
  ]
 }
