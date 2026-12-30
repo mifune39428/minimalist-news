@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T22:53:17.959310+09:00",
+ "updated_at": "2026-12-31T08:25:29.276609+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,39 +27,38 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-12-30T22:57:47.926045+09:00",
+  "generated_at": "2026-12-31T08:26:17.758051+09:00",
   "days": 3,
-  "period": "12月29日〜12月30日",
+  "period": "12月30日〜12月31日",
   "count": 45,
-  "reduce_count": 26,
-  "own_count": 19,
-  "overview": "全45件の記事では、年末に合わせた服やコスメの整理、SNS休止といった「減らし方」と、タイニーハウスや多機能な道具の活用など「持ち物」の工夫が語られています。収納を増やすことよりも、持ち物や行動の量を抑えて心身の負担を減らす取り組みが多く紹介されています。",
-  "reduce": "年末の片付けや服・コスメの選別だけでなく、SNSの休止や紙への書き出しなど思考や習慣を整えて心を軽くする工夫が語られています。",
-  "own": "タイニーハウスでのコンパクトな住まい方や、旅行・冬の外出を快適にしつつ持ち物を兼ねられる多機能な道具の活用法が語られています。",
+  "reduce_count": 29,
+  "own_count": 16,
+  "overview": "年末年始を控え、持ち物やお金、SNSなどのデジタル環境を見直して心を軽くする片付け術や、タイニーハウスでの小さな暮らしの実例が語られています。",
+  "reduce": "金融口座やSNS、蓄積した荷物などを手放して心を整える具体的な減らし方や、大掃除をきっかけにした生活の見直しに関する記事が多く見られます。",
+  "own": "限られた空間を有効活用するタイニーハウスの実例や、長く愛用できるカメラやモニターライト、効率的な書類整理や出張で活躍するポーチなどの道具が紹介されています。",
   "points": [
    {
-    "title": "冬服の手放しと着回し工夫",
-    "body": "スタイリストが手放す基準を語る一方、手持ちの冬服を買い足さずに組み合わせで活用する方法や、7着の服で10日分の旅行を着回す工夫が提案されています。"
+    "title": "年末年始の片付けと心の整理",
+    "body": "年末の大掃除や1月の片付けを機に、デスク炬燵の設置や銀行口座・アプリの断捨離、さらに頭の中の悩みややりたいことを紙に書き出すことで思考を整理し、心を軽くするアプローチが語られています。"
    },
    {
-    "title": "無理のない片付けと思考整理",
-    "body": "理系夫が一日で終わらせず段階的に進めるコツを提案するほか、頭の中の悩みを紙に書き出して整理する方法や、無理なく管理できる物の量を知る重要性が語られています。"
+    "title": "タイニーハウスでの小さな暮らし",
+    "body": "タイニーハウスやバン、ボートなどで小さな暮らしを始めた人々が、長時間労働や高い家賃といった負担の大きい生活を手放し、シンプルな生活へ移行した実例や工夫を紹介しています。"
    },
    {
-    "title": "タイニーハウスの住まいと工夫",
-    "body": "広い家や高い家賃などの負担を手放した人々が、床下にベッドを収納したり家具を工夫したりして、コンパクトな住宅でシンプルに暮らす様子が紹介されています。"
+    "title": "長く愛用できる道具やガジェット",
+    "body": "FUJIFILMのカメラやBenQのモニターライトなど、デザインや質感を吟味して選び、仕事やプライベートで長く大切に使い続けている愛用品の実体験が綴られています。"
    },
    {
-    "title": "兼業・多機能な持ち物の活用",
-    "body": "モバイルバッテリー機能を備えた充電式カイロや、仕事着と部屋着を兼用できるウェア、電子レンジで同時に調理できる土鍋など、物の数を減らせる道具が紹介されています。"
+    "title": "散らかりを防ぐ手放しのコツ",
+    "body": "コスメの使用期限に合わせた処分や荷造りパーティーのルールを活用し、「もったいない」という感情や迷いを断ち切ってクローゼットの服などをスムーズに手放すテクニックが紹介されています。"
    }
   ],
   "keywords": [
    "断捨離",
-   "タイニーハウス",
-   "着回し",
+   "ミニマリスト",
    "大掃除",
-   "使い捨てないカイロ"
+   "タイニーハウス"
   ]
  },
  "things": [
@@ -84,10 +83,6 @@
    "count": 3
   },
   {
-   "name": "コート",
-   "count": 3
-  },
-  {
    "name": "ソファ",
    "count": 3
   },
@@ -108,6 +103,10 @@
    "count": 3
   },
   {
+   "name": "洋服",
+   "count": 3
+  },
+  {
    "name": "洗剤",
    "count": 3
   },
@@ -120,11 +119,19 @@
    "count": 2
   },
   {
+   "name": "iPhone",
+   "count": 2
+  },
+  {
    "name": "キッチン",
    "count": 2
   },
   {
    "name": "キーボード",
+   "count": 2
+  },
+  {
+   "name": "コート",
    "count": 2
   },
   {
@@ -153,10 +160,6 @@
   },
   {
    "name": "タブレット",
-   "count": 2
-  },
-  {
-   "name": "テレビ",
    "count": 2
   },
   {
@@ -216,11 +219,7 @@
    "count": 2
   },
   {
-   "name": "小型冷蔵庫",
-   "count": 2
-  },
-  {
-   "name": "洋服",
+   "name": "家具",
    "count": 2
   }
  ],
@@ -252,6 +251,7 @@
   "Infoseek",
   "JIJICO",
   "KSNB",
+  "Lifehacker",
   "MANTAN WEB",
   "MadeForMums",
   "Martha Stewart",
@@ -267,6 +267,7 @@
   "People.com",
   "ROOMIE",
   "Real Simple",
+  "Realtor.com",
   "SAPeople",
   "Shropshire Star",
   "Simply + Fiercely",
@@ -286,6 +287,8 @@
   "Us Weekly",
   "WEBザテレビジョン",
   "WKEF",
+  "WWLP",
+  "Woman's World",
   "Yahoo",
   "Yahoo!ニュース",
   "au Webポータル",
@@ -319,11 +322,235 @@
   "山陽新聞",
   "私だけミニマリスト｜南さやか",
   "筆子ジャーナル",
-  "西スポWEB OTTO!",
-  "ｄメニューニュース"
+  "西スポWEB OTTO!"
  ],
  "count": 400,
  "items": [
+  {
+   "id": "cc6f622e1fabd7eb",
+   "url": "https://note.com/nishino_hisako/n/n9d7c38c73301",
+   "title_original": "デスク炬燵を出したら、年末の大掃除になった！",
+   "source": "note #断捨離",
+   "image": "https://assets.st-note.com/production/uploads/images/355021765/rectangle_large_type_2_8634a60eeae449bdee02000eff837f5d.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-30T23:20:40+00:00",
+   "title_ja": "電気代を機にデスク炬燵を出して大掃除した話",
+   "summary_ja": "セラミックファンヒーターの電気代に驚き、使っていなかったデスク炬燵を設置。それをきっかけに年末の大掃除に取り組んだ実体験をつづっている。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "セラミックファンヒーター",
+    "デスク炬燵",
+    "炬燵布団"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "96c839e2eb7129b1",
+   "url": "https://note.com/nishino_hisako/n/nb3802c3a9a2d",
+   "title_original": "第11話 銀行も断捨離！ 90歳でもネット銀行？",
+   "source": "note #ミニマリスト",
+   "image": "https://assets.st-note.com/production/uploads/images/344115688/rectangle_large_type_2_a1a64763098d7ae1d01e9f9a90b00c37.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-30T23:19:15+00:00",
+   "title_ja": "ミニマリストを目指して銀行口座も断捨離",
+   "summary_ja": "ミニマリストを目指す主人公「静」が、家具や食器、洋服だけでなく、銀行口座やアプリといった金融まわりまで幅広く断捨離していく様子を描く。",
+   "category": "お金・買い方",
+   "axis": "reduce",
+   "things": [
+    "家具",
+    "食器",
+    "洋服",
+    "アプリ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "09d1ba2e1878c60b",
+   "url": "https://www.roomie.jp/2026/12/1960062",
+   "title_original": "確定申告の準備が8割完了の予感です。キングジム「領収書ファイル」は、2冊使いが大正解だった",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261231_kingjimfile_02.png?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-30T22:30:38+00:00",
+   "title_ja": "キングジムの領収書ファイル2冊使いの活用法",
+   "summary_ja": "毎年憂鬱になりがちな確定申告の準備に向けて、キングジムの領収書ファイルを2冊使いして書類整理の効率を大幅に高めている工夫を紹介している。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "領収書ファイル"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "3d6dbe3e712a4771",
+   "url": "https://thesimplicityhabit.com/may-regret-not-letting-go-of",
+   "title_original": "8 Things You May Regret Not Letting Go of Earlier in Life",
+   "source": "The Simplicity Habit",
+   "image": "https://thesimplicityhabit.com/wp-content/uploads/2026/12/horizontal-blog-post-2026-12-26T195152.774-1024x683.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-30T22:20:06+00:00",
+   "title_ja": "もっと早く手放せばよかったと後悔する8つのこと",
+   "summary_ja": "手放すことは解放感がある一方で難しさもあり、過去に早く処分しておけばよかったと後悔する可能性のある8つの対象について考察しています。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "52d1f1d803dea68c",
+   "url": "https://www.roomie.jp/2026/12/1963812",
+   "title_original": "推しのライブでは迫力そのまま、長時間のフライトではぐっすり。finalの「極小耳栓」が手放せない",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261226_final_01.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-30T22:00:41+00:00",
+   "title_ja": "ライブや飛行機で活躍するfinalの極小耳栓",
+   "summary_ja": "旅行やアウトドア好きのライターが、長時間のフライトやライブで愛用している携帯性に優れた極小耳栓を紹介しています。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "耳栓"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "73397da142fa5974",
+   "url": "https://note.com/sengyoshufu_haha/n/na5b5babd5abe",
+   "title_original": "2026年、買わなくても大丈夫だったもの。なくても意外と暮らせました",
+   "source": "note #持たない暮らし",
+   "image": "https://assets.st-note.com/production/uploads/images/357936423/rectangle_large_type_2_f3630935eb6d6aa8d2271849d9bec43b.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-30T22:00:00+00:00",
+   "title_ja": "なくても意外と暮らせた2026年に買わなかったもの",
+   "summary_ja": "買わなくても生活に支障がなかったものについて振り返った記事。日々の暮らしの中で本当に必要な物を見極めるためのヒントが得られます。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "8bfe168253d3416e",
+   "url": "https://www.realtor.com/advice/home-improvement/how-to-declutter-in-january",
+   "title_original": "Forget Spring Cleaning—Smart Homeowners Declutter in January",
+   "source": "Realtor.com",
+   "image": "https://na.rdcpix.com/52a6fd98301c3a9e8b3fd40ce2f54660w-c384813100srd_w1200_q80.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-30T20:01:12+00:00",
+   "title_ja": "春の掃除より1月に片付けをする賢い家の所有者たち",
+   "summary_ja": "1月の時期に家の片付けや整理を行うことの利点を取り上げた海外のニュース記事。新年を機に持ち物を見直す重要性を伝えています。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "2d3955321317d611",
+   "url": "https://thetv.jp/news/detail/1462909/landing",
+   "title_original": "【漫画】物激増の犯人は、娘と推し活!? 増殖し続ける荷物に、メンタルが削られていく母",
+   "source": "WEBザテレビジョン",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-30T18:21:06+00:00",
+   "title_ja": "増え続ける荷物と推し活に悩む母親を描いた漫画",
+   "summary_ja": "物が増えていくことでメンタルが削られていく様子を描いた漫画の紹介。推し活などで荷物が増えてしまう悩みに共感できます。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "7989669a01c40258",
+   "url": "https://www.wwlp.com/massappeal/new-year-decluttering-solutions",
+   "title_original": "New Year Decluttering Solutions",
+   "source": "WWLP",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-30T18:05:00+00:00",
+   "title_ja": "新年における片付けと整理のための解決策",
+   "summary_ja": "新年を迎えて家の片付けを進めるための具体的なアプローチを紹介した海外の記事。散らかった空間をスッキリさせる方法を解説しています。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "9c78ba527a8a0038",
+   "url": "https://www.marthastewart.com/30-bags-in-30-days-decluttering-challenge-12421138",
+   "title_original": "How to Declutter Your Entire Home With the ‘30 Bags in 30 Days’ Challenge",
+   "source": "Martha Stewart",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-30T16:00:00+00:00",
+   "title_ja": "30日間で30個のバッグを使う片づけチャレンジの方法",
+   "summary_ja": "家全体をすっきりと片づけるための手法として、30日間の期限を設けて毎日一定数の袋に不用品を詰めていく実践的なアプローチを紹介している。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "27324296b2e94bf1",
+   "url": "https://www.roomie.jp/2026/12/1967187",
+   "title_original": "水道もコンセントもいらない。高圧洗浄機はここまで身軽になった",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/w0193.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-30T14:45:45+00:00",
+   "title_ja": "水道もコンセントもいらない身軽な高圧洗浄機を使った感想",
+   "summary_ja": "ペットボトルを接続して使える自吸システムと折りたたみ構造を採用し、大がかりな準備なしで洗車やベランダ掃除を手軽に行える道具を紹介している。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "高圧洗浄機"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "3dd3cd139d97bd07",
+   "url": "https://lifehacker.com/tech/how-to-turn-off-apple-intelligence-on-your-iphone",
+   "title_original": "How to Turn Off Apple Intelligence on Your iPhone",
+   "source": "Lifehacker",
+   "image": "https://lifehacker.com/imagery/articles/01MASM0F7GCCT867GS08ASZKG1/hero-image.png",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-30T14:30:00+00:00",
+   "title_ja": "iPhoneのストレージ容量を簡単に空ける機能オフのやり方",
+   "summary_ja": "端末内で多くの記憶領域を消費する機能をオフに設定することで、手元のスマートフォンの空き容量を素早く確保する手順について解説している。",
+   "category": "道具・ガジェット",
+   "axis": "reduce",
+   "things": [
+    "iPhone"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "c913a83716b6ca7e",
+   "url": "https://www.womansworld.com/life/home/tiktok-star-cat-bensons-4-tricks-to-tame-clutter-for-good-excl",
+   "title_original": "TikTok Star Cat Benson’s 4 Tricks to Tame Clutter for Good (EXCL)",
+   "source": "Woman's World",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-30T14:00:52+00:00",
+   "title_ja": "散らかりを防ぐための4つの片づけのコツ",
+   "summary_ja": "TikTokで話題の人物が実践している、部屋の散らかりを永遠になくすための4つの具体的な片づけテクニックを紹介する。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
   {
    "id": "6d5535f29f13d9cc",
    "url": "https://note.com/dreamy_wren4461/n/n385638aaae16",
@@ -704,6 +931,24 @@
     "歯ブラシ"
    ],
    "importance": 2
+  },
+  {
+   "id": "7e28cb4b15895578",
+   "url": "https://monomax.jp/archives/379877",
+   "title_original": "【往復いらずで一気に深剃り】アルミ削り出し×6枚刃に進化したパナソニック「ラムダッシュ パームインPRO」家電グランプリ2026大賞の理由",
+   "source": "MonoMax",
+   "image": "https://monomax.jp/official/wp-content/uploads/2027/12/panasonic-palm-shaver-scaled.jpeg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-29T23:30:59+00:00",
+   "title_ja": "6枚刃に進化 パナソニックのシェーバー",
+   "summary_ja": "パナソニックの「ラムダッシュ パームインPRO」が家電グランプリ大賞を受賞した理由と特徴を紹介しています。アルミ削り出しと6枚刃による高い深剃り性能を備えたシェーバーです。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "ラムダッシュ パームインPRO"
+   ],
+   "importance": 3
   },
   {
    "id": "dfceac5d7876d974",
@@ -6572,59 +6817,6 @@
    "importance": 2
   },
   {
-   "id": "94cc9a558449372e",
-   "url": "https://note.com/abo_gado/n/ncd791855ed04",
-   "title_original": "今までダメだったこと",
-   "source": "note #断捨離",
-   "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/ab09341707c09e0105b045005098a0a561a09b78.png",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-21T04:38:52+00:00",
-   "title_ja": "物を減らし毎日掃除する生活に変えて家が快適になった話",
-   "summary_ja": "パワーストーンなどの不要なものを買うのをやめ、たくさんの物を持つ状態から手放す生活へとシフトした。毎日の拭き掃除や、妥協せずこだわって物を買う習慣を取り入れたことで、家がお気に入りの空間になった人の体験談。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [
-    "絨毯",
-    "マット"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "ab7196e33baf8b05",
-   "url": "https://note.com/lulu_eigoikuji/n/n6f57d5871c35",
-   "title_original": "ミニマリスト・パリ",
-   "source": "note #ミニマリスト",
-   "image": "https://assets.st-note.com/production/uploads/images/353159732/rectangle_large_type_2_be1be61f3127bdefb5fadfe844834643.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-21T04:14:57+00:00",
-   "title_ja": "フランス人の服の持ち方や日々のシンプルな暮らしぶり",
-   "summary_ja": "多くの服を持たず、古いものを大事に使って自分らしさを表現するフランス人のライフスタイルを紹介。ヴィンテージを取り入れる姿勢や、過剰なラッピングを断るなど日々の生活に根付いた簡素な美学について綴っている。",
-   "category": "服・ファッション",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "d8337323046cd8a3",
-   "url": "https://note.com/nexvo/n/n6e8344f71f2b",
-   "title_original": "テレビを捨てて、1年半が経った",
-   "source": "note #持たない暮らし",
-   "image": "https://assets.st-note.com/production/uploads/images/353115866/rectangle_large_type_2_403731b14a783aaa38dba8a61627d822.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-21T02:40:50+00:00",
-   "title_ja": "テレビを手放して1年半、生活に変化なし",
-   "summary_ja": "テレビ好きだった著者がテレビを捨ててから1年半。映像はスマホやネットで代替し、問題は起きず、むしろ部屋が広くなり生活がすっきりしたと実感している。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "テレビ"
-   ],
-   "importance": 3
-  },
-  {
    "id": "dce0dd97556e6744",
    "url": "https://liniere.jp/column/lifestyle/47832",
    "title_original": "昼田祥子さんが1000着→21着にした服捨ての道のりとは？服好きのファッション編集者が成功したクローゼット整理術",
@@ -7097,197 +7289,6 @@
     "ピーラー"
    ],
    "importance": 2
-  },
-  {
-   "id": "bdec6fa8c60a8d40",
-   "url": "https://www.lifehacker.jp/article/coleman-compact-smoker-sale",
-   "title_original": "カセットコンロいらずで燻製おつまみ。コールマンのコンパクトスモーカーが30％オフ",
-   "source": "ライフハッカー・ジャパン",
-   "image": "https://media.loom-app.com/loom/2026/12/18/3dea48cc-1efe-4763-b1db-7147f2fbb82f/original.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-20T03:45:00+00:00",
-   "title_ja": "カールマンのコンパクトスモーカーで燻製、30％オフ",
-   "summary_ja": "Colemanのコンパクトスモーカーは2段網とフラット底で家庭のガス台でも使用でき、チーズや味玉などを短時間で燻製できる。価格は参考7,700円から30％オフの5,360円で販売中。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "コンパクトスモーカー"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "c15b04aec5408508",
-   "url": "https://mi-mollet.com/articles/-/62563",
-   "title_original": "46歳スタイリスト縄田恵里さんが「断捨離」して残したもの・手放したもの。10年前に購入したコートも！",
-   "source": "mi-mollet（ミモレ）",
-   "image": "https://mi-mollet.ismcdn.jp/mwimgs/4/6/-/img_46d2a5e9f3ecf9038bcaf150552ed266971403.jpg?rd=202612171112",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-20T03:00:00+00:00",
-   "title_ja": "スタイリスト・縄田恵里さんが断捨離で残したものと手放したもの",
-   "summary_ja": "46歳のスタイリスト・縄田恵里さんが実践した断捨離の結果、残したものと手放したものを公開。10年前に購入したコートを含む具体的なアイテムが語られる。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "コート"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "3e4076bbab303769",
-   "url": "https://news.yahoo.co.jp/articles/22e5d11d4e7651435d03bd7df4b94f39e151e3ca",
-   "title_original": "「片付けられない人の家に必ずある」500軒以上の現場でプロが何度も出会った“2つのモノ”（with online）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000002-withonline-000-1-view.jpg?exp=10800",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-20T02:11:11+00:00",
-   "title_ja": "片付けられない家に必ずある2つのモノとは",
-   "summary_ja": "プロの片付け業者が500件以上の現場で共通して見つけた、整理できない人の家に必ずある2つのモノを取り上げ、なぜそれらが散らかりの原因になるのかを解説する。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "e4356ef448f4da94",
-   "url": "https://topics.smt.docomo.ne.jp/article/ftnews/trend/ftnews-2e1f8dd870de828e2641e43dc9abef1279451c02",
-   "title_original": "かさばる“マフラー”どう収納する？【ダイソー・THREEPPY】のグッズで叶う『収納アイデア』4選",
-   "source": "ｄメニューニュース",
-   "image": "https://img.topics.smt.news.goo.ne.jp/picture/ftnews/m_ftnews-2e1f8dd870de828e2641e43dc9abef1279451c02.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-20T01:00:00+00:00",
-   "title_ja": "かさばるマフラーをすっきり収める収納アイデア4選",
-   "summary_ja": "かさばりがちなマフラーをダイソーやスリーピーのグッズを使ってきれいに片付ける収納アイデアを紹介している記事です。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [
-    "マフラー",
-    "収納グッズ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "ce5d4b5f8c0b12f3",
-   "url": "https://minimalist-fudeko.com/books-sold-goals-achieved",
-   "title_original": "置きっぱなしの絵本と雑誌が10万円に／3年前の抱負が叶った～読者のお便り",
-   "source": "筆子ジャーナル",
-   "image": "https://minimalist-fudeko.com/wp-content/uploads/2026/12/selling-old-books.jpg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-20T00:10:36+00:00",
-   "title_ja": "絵本と雑誌を古書店に売却した読者のお便り紹介",
-   "summary_ja": "読者が自宅に残っていた絵本や雑誌を古書店に売却し、臨時収入を得たエピソードを紹介している。モノを手放して抱負を叶えた実例。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "絵本",
-    "雑誌"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "21c97c8d4d19ecad",
-   "url": "https://www.roomie.jp/2026/12/1950057",
-   "title_original": "キッチンの引き出し大掃除レポ！ プロも愛用する「ニトリのすべり止めシート」を今年もリピート",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/20261208nitorisheet11.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-19T23:30:00+00:00",
-   "title_ja": "キッチンの引き出し大掃除で使っている収納アイテム",
-   "summary_ja": "ライフオーガナイザーがキッチンの引き出しの大掃除で使用し、リピートしているというニトリのすべり止めシートを紹介しています。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [
-    "ニトリのすべり止めシート"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "77dc665c59c4600e",
-   "url": "https://www.chiba-tv.com/plus/detail/2026122338933",
-   "title_original": "迷わず捨ててOKです！整理収納アドバイザーが「大掃除で見つけたら手放すモノ」3つ",
-   "source": "千葉テレビ放送株式会社",
-   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1507151842781775817/origin_1.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T22:43:24+00:00",
-   "title_ja": "整理収納アドバイザーが教える大掃除で手放すべき3つのモノ",
-   "summary_ja": "整理収納アドバイザーが、大掃除の際に見つけたら迷わず手放してよいとする3つのアイテムについて解説している。具体的な手放し方の基準や、部屋をすっきりと整理するためのヒントがわかる内容となっている。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "97c0a011ba7b74c3",
-   "url": "https://www.realsimple.com/aspirational-clutter-12353807",
-   "title_original": "Struggling With ‘Aspirational Clutter’? Try This Simple Test to Decide What to Keep",
-   "source": "Real Simple",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-19T19:25:00+00:00",
-   "title_ja": "“欲しいだけの散らかり”に悩む人へシンプルな判断テスト",
-   "summary_ja": "持ち物の中で本当に必要なものだけを残すための、シンプルな判断テストの手順とポイントを解説している。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "3b7855350e055588",
-   "url": "https://www.newsbreak.com/decluttering-mom-311255187/5080302508480-mother-s-helper-shows-everything-she-did-in-one-5-hour-shift-three-baskets-of-laundry-every-bed-made-amazon-boxes-opened-and-a-pantry-organized-and-says-those-are-her-favorite-days",
-   "title_original": "Mother’s Helper Shows Everything She Did In One 5 Hour Shift, Three Baskets Of Laundry, Every Bed Made, Amazon Boxes Opened And A Pantry Organized, And Says Those Are Her Favorite Days",
-   "source": "NewsBreak: Local News & Alerts",
-   "image": "https://img.particlenews.com/img/id/3MzlWo_1IG1GMyq00",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-19T18:03:21+00:00",
-   "title_ja": "5時間シフトで洗濯3バスケット・ベッド整頓・パントリー整理",
-   "summary_ja": "母親のヘルパーが5時間のシフトで洗濯3バスケット、ベッドメイク、Amazonの箱整理、パントリーの片付けを行い、整理整頓の実例を紹介している。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [],
-   "importance": 2
-  },
-  {
-   "id": "f143056313917d67",
-   "url": "https://www.newsbreak.com/decluttering-mom-311255187/5080122475205-single-mom-sells-her-designer-bags-cuts-up-every-credit-card-and-pays-off-her-debt-in-about-3-and-a-half-years-then-moves-to-a-forest-island-to-live-on-one-income",
-   "title_original": "Single Mom Sells Her Designer Bags, Cuts Up Every Credit Card And Pays Off Her Debt In About 3 And A Half Years, Then Moves To A Forest Island To Live On One Income",
-   "source": "NewsBreak: Local News & Alerts",
-   "image": "https://img.particlenews.com/img/id/0C1HOz_1IFqqN6o00",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-19T16:03:25+00:00",
-   "title_ja": "ブランドバッグとクレカを手放し約3年半で借金を完済したシングルマザー",
-   "summary_ja": "シングルマザーが手持ちのブランドバッグを売却し、クレジットカードを処分して約3年半で借金を完済した実例。その後は森の島へ移住し、1つの収入源でシンプルに暮らすライフスタイルを実現している。",
-   "category": "暮らしの実例",
-   "axis": "reduce",
-   "things": [
-    "ブランドバッグ",
-    "クレジットカード"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "bd479320ed391481",
-   "url": "https://www.southernliving.com/decluttering-mistakes-12293110",
-   "title_original": "7 Decluttering Mistakes Professional Organizers Want You To Stop Making At Home",
-   "source": "Southern Living",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-19T15:10:00+00:00",
-   "title_ja": "プロの整理収納アドバイザーが教える自宅の片づけで避けたい7つの失敗",
-   "summary_ja": "プロの整理収納アドバイザーが、家を片づける際にやってしまいがちな7つの間違いを指摘する記事。失敗談や誤った片づけ方法を知ることで、より効率的に部屋を整え、不要な物を減らすヒントを得ることができる。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
   }
  ]
 }
