@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T08:16:18.363183+09:00",
+ "updated_at": "2026-12-30T14:32:11.264015+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,41 +27,45 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2026-12-30T08:16:50.491224+09:00",
+  "generated_at": "2026-12-30T14:33:37.596966+09:00",
   "days": 3,
   "period": "12月29日〜12月30日",
   "count": 45,
   "reduce_count": 26,
   "own_count": 19,
-  "overview": "年末年始に向けた片付けや、家の中の不要な物を手放す断捨離のコツに関する話題が多数見られます。また、限られたスペースでの暮らしを快適にするための持ち物や時短アイテムの活用法も紹介されています。",
-  "reduce": "一日で終わらせずに段階的に進める片付けのコツや、自分が管理できる適正量を知ることでリバウンドを防ぐ方法が語られています。",
-  "own": "限られたキッチンスペースや収納の隙間を活かす実用的なアイテムや、家事の手間を減らす便利な家電の活用法が紹介されています。",
+  "overview": "年末年始に向けた持ち物の見直しや心の整え方、身の回りのものを減らす工夫や手持ちのアイテムを活用する暮らしの実例が多方面から語られています。",
+  "reduce": "完璧を目指さず段階的に片付けを進めるコツや、管理できる物の限界量を知ることで心を軽くする減らし方が提案されています。",
+  "own": "限られたスペースで役立つコンパクトな道具や、充電の手間を減らすガジェット、手持ち服を着回す工夫などが紹介されています。",
   "points": [
    {
-    "title": "段階的な片付け手法",
-    "body": "一日で全てを終わらせようとせず、段階的に整理を進めることで負担を減らし着実に片付けを成功させるコツが提案されています。"
+    "title": "年末の心の整え方",
+    "body": "新年を前にした時期に、新しい目標を詰め込むのではなく、あえて減らす目標を立てたり頭の中の悩みややりたいことを紙に書き出して思考を整理するアプローチが提案されています。"
    },
    {
-    "title": "服の手放しと選び方",
-    "body": "クローゼットの服を厳選し、手持ちのアイテムで着回す工夫や、年齢や環境の変化に合わせて不要な服を手放す基準が語られています。"
+    "title": "段階的な片付けのコツ",
+    "body": "一度に完成させようとせず、日数をかけたり管理できる物の限界量を把握したりすることで、リバウンドを防ぎながら無理なく不要な物を手放す整理術が紹介されています。"
    },
    {
-    "title": "時短家電と収納の工夫",
-    "body": "ロボット掃除機や食洗機などの時短家電の活用に加え、山崎実業のアイテムを使って狭い隙間を収納に変える方法が紹介されています。"
+    "title": "家電や小物の活用術",
+    "body": "時短家電やコードレスで長く使えるワイヤレスイヤホン、マルチに使える便利アイテムを導入することで、日常の充電や家事の手間、無駄な資源の消費を減らす工夫が語られています。"
+   },
+   {
+    "title": "手持ち服の着回し",
+    "body": "新しい衣類を次々と買い足すのではなく、今あるワードローブや手持ちの冬服を活用して、シンプルなコーディネートを楽しむアイデアや経験談が語られています。"
    }
   ],
   "keywords": [
-   "片付け",
    "断捨離",
-   "収納",
+   "ミニマリスト",
+   "整理収納",
    "服",
-   "手放す"
+   "片付け"
   ]
  },
  "things": [
   {
    "name": "服",
-   "count": 20
+   "count": 19
   },
   {
    "name": "スマホ",
@@ -81,6 +85,10 @@
   },
   {
    "name": "コート",
+   "count": 3
+  },
+  {
+   "name": "ソファ",
    "count": 3
   },
   {
@@ -112,6 +120,10 @@
    "count": 2
   },
   {
+   "name": "キッチン",
+   "count": 2
+  },
+  {
    "name": "キーボード",
    "count": 2
   },
@@ -120,11 +132,15 @@
    "count": 2
   },
   {
-   "name": "スマートフォン",
+   "name": "サイクロン焚火台",
    "count": 2
   },
   {
-   "name": "ソファ",
+   "name": "シャワー",
+   "count": 2
+  },
+  {
+   "name": "スマートフォン",
    "count": 2
   },
   {
@@ -161,6 +177,10 @@
   },
   {
    "name": "フライパン",
+   "count": 2
+  },
+  {
+   "name": "ベッド",
    "count": 2
   },
   {
@@ -201,22 +221,6 @@
   },
   {
    "name": "洋服",
-   "count": 2
-  },
-  {
-   "name": "紫シャンプー",
-   "count": 2
-  },
-  {
-   "name": "絵本",
-   "count": 2
-  },
-  {
-   "name": "腕時計",
-   "count": 2
-  },
-  {
-   "name": "靴下",
    "count": 2
   }
  ],
@@ -300,7 +304,6 @@
   "ぴーこ｜ゆるっとミニマルな日常",
   "むぎの頑張らない暮らし",
   "やましたひでこ断捨離",
-  "りくと｜ミニマリスト",
   "ウォーカープラス",
   "ウレぴあ総研",
   "スポーツ報知",
@@ -314,7 +317,6 @@
   "千葉テレビ放送株式会社",
   "女性セブンプラス",
   "山陽新聞",
-  "福井新聞社",
   "私だけミニマリスト｜南さやか",
   "筆子ジャーナル",
   "西スポWEB OTTO!",
@@ -322,6 +324,229 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "a472abbc24707432",
+   "url": "https://note.com/anavite/n/n95daec6a842d",
+   "title_original": "「整理」を極めるほど、あなたの人生は静かに散らかっていく逆説",
+   "source": "note #断捨離",
+   "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/7e2e8613b55aaca18ab89eec3965a1942031cddb.png",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-30T05:27:48+00:00",
+   "title_ja": "片付けに囚われる生活から抜け出すための考え方",
+   "summary_ja": "週末ごとにリビングをきれいに整えては、ふと溜息をついてしまう矛盾について考察した記事。完璧に整理すること自体が、かえって心を疲れさせてしまう生活の落とし穴を見つめ直します。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "05caa9312b249900",
+   "url": "https://note.com/gemmai_note/n/n75ac69fd882e",
+   "title_original": "年末年始がしんどいHSPさんへ。来年は「頑張る目標」ではなく、「減らす目標」を立ててみませんか",
+   "source": "note #ミニマリスト",
+   "image": "https://assets.st-note.com/production/uploads/images/358336785/rectangle_large_type_2_8141cc76c9a283a3eb7fe28dff1ae4cc.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-30T05:22:08+00:00",
+   "title_ja": "HSP気質の人が年末年始をラクに過ごす減らす目標",
+   "summary_ja": "慌ただしくなる年末年始の時期に、新しい目標を詰め込むのではなく、あえて「減らす目標」を立てて心を軽くするアプローチを提案しています。刺激が多い環境で無理をしないための暮らしの整え方です。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "ed5fad4706c89591",
+   "url": "https://news.livedoor.com/topics/detail/33187303",
+   "title_original": "ミニマリストが実感した退職後の変化「何かを諦めたり減らしたりして8分目で抑える」 (2026年12月30日掲載)",
+   "source": "ライブドアニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-30T04:00:00+00:00",
+   "title_ja": "退職後のミニマリスト生活で実感した暮らしの変化",
+   "summary_ja": "会社を辞めたあとの生活で、あえて何かを諦めたり量を減らしたりして八分目に抑える暮らしを選んだ人の実体験。物や行動を控えめにすることで得られる心のゆとりや生活の変化について語られています。",
+   "category": "暮らしの実例",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "d5fe93a292d58f14",
+   "url": "https://thesimplicityhabit.com/make-your-home-feel-more-inviting-winter",
+   "title_original": "7 Simple Ways to Make Your Home Feel More Inviting in the Winter",
+   "source": "The Simplicity Habit",
+   "image": "https://thesimplicityhabit.com/wp-content/uploads/2026/12/horizontal-blog-post-2026-12-29T170049.424-1024x683.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-30T03:04:14+00:00",
+   "title_ja": "冬の自宅を温かく心地よい空間に変える7つの方法",
+   "summary_ja": "日照時間が短くなり寒さが増す冬の季節に向けて、自宅で過ごす時間をより居心地よく快適にするためのシンプルな工夫や考え方を紹介している。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "a4c4e03d28b791ee",
+   "url": "https://www.thespruce.com/minimalists-top-decluttering-tips-12351950",
+   "title_original": "8 Minimalist-Approved Decluttering Tips Pros Say You Need to Know ASAP",
+   "source": "The Spruce",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-30T02:41:00+00:00",
+   "title_ja": "プロが教える、ミニマリストに学ぶ効率的な片づけのコツ",
+   "summary_ja": "部屋の中にある不要な物をすっきりと手放すために、プロの専門家が実践している効果的な整理整頓のヒントや考え方をまとめた内容。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "79ca5aa87fbe07ec",
+   "url": "https://note.com/saya_07/n/ne32e8999d93d",
+   "title_original": "AIに、トイレットペーパーを手で半分にちぎれと言われた日。",
+   "source": "note #持たない暮らし",
+   "image": "https://assets.st-note.com/production/uploads/images/358251368/rectangle_large_type_2_a1e04625c6aabe6ebd1279a11987cf0d.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-30T02:28:51+00:00",
+   "title_ja": "AIエージェントに防災の備えを聞いてみた話",
+   "summary_ja": "非常用持ち出し袋にトイレットペーパーを入れておくべきかAIエージェントに相談した際のやり取りや、防災に関する気づきをつづっている。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [
+    "トイレットペーパー",
+    "非常用持ち出し袋"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "8be5b05632d14620",
+   "url": "https://www.roomie.jp/2026/12/1966745",
+   "title_original": "焚き火はもっと楽しめる。煙や薪の消費を抑えながら、美しい炎を眺められるなんて",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/ggubus3.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-30T01:45:22+00:00",
+   "title_ja": "薪の消費と煙を抑えるサイクロン焚火台",
+   "summary_ja": "独自の燃焼システムにより、薪の消費量や煙を抑えつつ美しい炎が楽しめるサイクロン焚火台についての紹介記事。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "サイクロン焚火台"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "b0407ff1d9c1354a",
+   "url": "https://www.roomie.jp/2026/12/1966736",
+   "title_original": "お土産を買いすぎても慌てない。重さを測れるスーツケースっていいな",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/jpulasi3.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-30T00:45:27+00:00",
+   "title_ja": "重量計測機能付きのスーツケース",
+   "summary_ja": "旅行の帰り道にお土産の重量オーバーを心配せずに済む、重量計測機能を搭載したスマートトラベルキャリーケース。",
+   "category": "旅・持ち歩き",
+   "axis": "own",
+   "things": [
+    "キャリーケース"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "df48d4cb90e9f8ca",
+   "url": "https://www.roomie.jp/2026/12/1964889",
+   "title_original": "冬のピクニックって、意外と快適。軽くて場所を取らないコールマンのミニテーブルが、外でも家でもちょうどよかった",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/RM_coleman-table_S_1227.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-30T00:15:00+00:00",
+   "title_ja": "軽くて場所を取らないコールマンのミニテーブル",
+   "summary_ja": "冬のピクニックや自宅でも活躍する、軽くて場所を取らないコールマンのミニテーブルの使用感についての紹介。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "ミニテーブル"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "b94945c47adb68ff",
+   "url": "https://minimalist-fudeko.com/year-end-mental-declutter",
+   "title_original": "年末は頭の中も大掃除。気になることを全部紙に書き出す",
+   "source": "筆子ジャーナル",
+   "image": "https://minimalist-fudeko.com/wp-content/uploads/2024/08/writing-journal.jpg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-30T00:10:05+00:00",
+   "title_ja": "年末に頭の中を整理する紙書き出し術",
+   "summary_ja": "筆子ジャーナルは年末に、頭の中の悩みややりたいことを全て紙に書き出すことで思考を整理し、次の行動計画を立てやすくする方法を提案している。紙に書くことで不安が軽減され、新しいことに取り掛かる助けになると述べている。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "31af3c77124b91de",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/30/modern-tech-old-toyota-station-wagon-time-machine",
+   "title_original": "Wind-up windows, a CD player and a broken door: my 25-year-old station wagon brings joy from another era | Emma Wilkins",
+   "source": "The Guardian（暮らし）",
+   "image": "https://i.guim.co.uk/img/media/bbb644b7fbd6bb658cb18a980e38dc3c9ea9eea3/109_0_3656_2926/master/3656.jpg?width=140&quality=85&auto=format&fit=max&s=d4a91815e4bc79dedbe7f8653d127e00",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-30T00:00:06+00:00",
+   "title_ja": "25年乗りのステーションワゴンで過去へタイムトラベル",
+   "summary_ja": "Emma Wilkinsは、10年前に中古で手に入れた25年ものトヨタ・カローラ・ステーションワゴンを、過去へ戻るタイムマシンのように感じ、家族と乗るたびに昔の時代を体感できる喜びを語っている。",
+   "category": "その他",
+   "axis": "own",
+   "things": [
+    "トヨタ・カローラ・ステーションワゴン"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "2c8056dcb32a3a22",
+   "url": "https://people.com/lands-end-winter-fashion-deals-amazon-december-2026-12266388",
+   "title_original": "Winter Mornings Are Hectic Enough! These Lands’ End Finds Are Easy to Match with Whatever’s Already in Your Closet",
+   "source": "People.com",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-30T00:00:00+00:00",
+   "title_ja": "冬の朝に合わせやすいLands’ Endアイテム特集",
+   "summary_ja": "People.comは、冬の忙しい朝でも既存のワードローブと簡単にコーディネートできるLands’ Endの衣類や小物を紹介し、手間なくおしゃれを楽しむ方法を提案している。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "Lands’ End"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "15583cf45a2e408b",
+   "url": "https://news.yahoo.co.jp/expert/articles/16d2e7da5a67fe66ef7493ff03138af4b2c85778/comments",
+   "title_original": "【1分で準備できる】歯ブラシを曲げて、届きにくいあの場所を掃除！【特別な用意は不要】",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/seirishunoadobaizawa/02794304/title-1798429233211.jpeg?exp=10800",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-29T23:35:24+00:00",
+   "title_ja": "歯ブラシを曲げて届きにくい場所を1分で掃除",
+   "summary_ja": "Yahoo!ニュースは、特別な道具を用意せず歯ブラシを曲げるだけで、狭い場所や隙間の掃除が1分でできる簡単テクニックを紹介し、日常の掃除をシンプルにする方法を提示している。",
+   "category": "部屋・収納",
+   "axis": "reduce",
+   "things": [
+    "歯ブラシ"
+   ],
+   "importance": 2
+  },
   {
    "id": "dfceac5d7876d974",
    "url": "https://bemorewithless.com/how-to-spend-less-money/?adt_ei=%7B%7B+subscriber.email_address+%7D%7D",
@@ -431,6 +656,22 @@
    "importance": 3
   },
   {
+   "id": "4a930ea338838758",
+   "url": "https://www.sanyonews.jp/article/1962653?kw=.ylis",
+   "title_original": "timelesz・猪俣周杜、捨てられないもの告白「いつか使うかなって」 オーディション当時の思い出の品も紹介",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/1/c/9/9/1c996ba7d9c976ba78c7c774ad8bec4a_1.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-29T18:06:26+00:00",
+   "title_ja": "捨てられないものとオーディションの思い出",
+   "summary_ja": "アイドルグループのメンバーが「いつか使うかな」と取っておいてしまう捨てられないものや、オーディション当時の思い出の品について語った。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 2
+  },
+  {
    "id": "3f26c2e764b3466f",
    "url": "https://tinyhousetalk.com/blue-tiny-house-on-wheels-lutz-florida-bed-under-platform",
    "title_original": "A Blue Tiny House on Wheels in Lutz, Florida With a Bed Tucked Under a Raised Platform",
@@ -449,6 +690,27 @@
     "洗濯機/乾燥機"
    ],
    "importance": 4
+  },
+  {
+   "id": "e23447c28e963b80",
+   "url": "https://tinyhousetalk.com/20-foot-custom-tiny-house-stained-glass-bay-window-new-mexico",
+   "title_original": "20-Foot Custom Tiny House on Wheels With Stained Glass and a Bay Window",
+   "source": "Tiny House Talk",
+   "image": "https://tinyhousetalk.com/wp-content/uploads/2026/12/new-mexico-custom-stained-glass-thow-01.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-29T17:02:34+00:00",
+   "title_ja": "手作りタイニーハウスの工夫と内部の造り",
+   "summary_ja": "高窓やクラウド塗装の天井、ベッドになるソファを備えた手作りタイニーハウスの紹介。カスタムキッチンやシャワー付き浴室も完備されています。",
+   "category": "暮らしの実例",
+   "axis": "own",
+   "things": [
+    "ソファ",
+    "ベッド",
+    "キッチン",
+    "シャワー"
+   ],
+   "importance": 3
   },
   {
    "id": "a1bcedcce5de2804",
@@ -6451,22 +6713,6 @@
    "importance": 4
   },
   {
-   "id": "8d817237406c0a69",
-   "url": "https://note.com/milk_seirisuru/n/nf3cc9ba098e0",
-   "title_original": "私たちはモノに支配されるために生まれてきたのだろうか",
-   "source": "note #持たない暮らし",
-   "image": "https://assets.st-note.com/production/uploads/images/352827161/rectangle_large_type_2_6ebd4784b22a104c5866fe49ca20fba5.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-20T11:53:51+00:00",
-   "title_ja": "モノを減らして大切な時間を取り戻す生き方",
-   "summary_ja": "大量のモノを集めることよりも思い出を作る方が大切だと気づき、モノを減らして片付けの時間を減らすことで大切な人との時間を取り戻そうとする考え方について。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
-  },
-  {
    "id": "88a9cb7b78cefe28",
    "url": "https://nishispo.nishinippon.co.jp/article/1067683",
    "title_original": "「洋服だけ置いてるお家がある」あのちゃん、クローゼット断捨離が話題「ちょっとしたショップやね」「どんだけ服あるの〜」",
@@ -6481,24 +6727,6 @@
    "axis": "reduce",
    "things": [
     "洋服"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "3441160ae96a55d7",
-   "url": "https://note.com/humble_toad6093/n/n14c89dc56c12",
-   "title_original": "受信トレイ38,000通をAI秘書に整理してもらった話｜会社員のメール断捨離記録",
-   "source": "note #断捨離",
-   "image": "https://assets.st-note.com/production/uploads/images/352816880/rectangle_large_type_2_1d13f8937c044297ff67220cfdcfdb5b.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-20T11:33:22+00:00",
-   "title_ja": "3万8千通溜まったメールをAIツールで整理した会社員の記録",
-   "summary_ja": "開くのが怖くなるほど受信トレイに溜まってしまった38,000通のメールを、AI秘書を活用して整理・断捨離した会社員の体験談。デジタル上の不要なデータや未読メールを片づける取り組みが綴られている。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "メール"
    ],
    "importance": 3
   },
@@ -6518,24 +6746,6 @@
    "things": [
     "ダイソーのダイアリー",
     "手帳"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "0560d7f199af9ce5",
-   "url": "https://note.com/8mada/n/n3153af7089b6",
-   "title_original": "しわす",
-   "source": "note #ミニマリスト",
-   "image": "https://assets.st-note.com/production/uploads/images/352799600/rectangle_large_type_2_0e507e845714c8999676ebd643c6c892.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-20T11:08:33+00:00",
-   "title_ja": "服はあるのに着る服がないと毎年冬に悩む人の話",
-   "summary_ja": "寒くなってくる時期になると、服はたくさん持っているはずなのに着たい服が見つからないという悩みを抱える人の記録。持ち服の管理や本当に必要な服について見直すきっかけを綴っている。",
-   "category": "服・ファッション",
-   "axis": "reduce",
-   "things": [
-    "服"
    ],
    "importance": 2
   },
@@ -7074,216 +7284,6 @@
    "title_ja": "年末のまとめ買いを防ぎ日用品のムダをなくす3つのルール",
    "summary_ja": "年末のまとめ買いによる日用品の買いすぎやムダを防ぐための3つのルールを紹介している。余計な在庫を持たないための考え方が学べる内容。",
    "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "07a0ad1e3fbf41ea",
-   "url": "https://www.fukuishimbun.co.jp/articles/gallery/2766401?ph=1",
-   "title_original": "「ゴミの日は明日です！」松本伊代、夫・ヒロミの“断捨離スイッチ”発動で息子たちに緊急LINE",
-   "source": "福井新聞社",
-   "image": "https://fki.ismcdn.jp/mwimgs/0/7/-/img_07865ebfc5898dea7662271c9eb3535770914.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T11:38:36+00:00",
-   "title_ja": "ヒロミの断捨離スイッチ発動で家族に送られた緊急LINE",
-   "summary_ja": "タレントのヒロミが断捨離を始めたことで、家族に向けてゴミ出しの注意を促す緊急LINEが送られたというエピソードを伝えている。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 2
-  },
-  {
-   "id": "2608c52180b33bd2",
-   "url": "https://www.roomie.jp/2026/12/1956580",
-   "title_original": "冷たい、手が荒れる、床が濡れる…。オキシクリーンの隠れた逸品で、冬の水仕事のストレスを解消できた！",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261215_oxibag_00-scaled.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-19T11:30:34+00:00",
-   "title_ja": "冬の水仕事を楽にしたオキシクリーンの活用法",
-   "summary_ja": "東京在住の川瀬アヤさんは、冬の洗濯や水仕事で手が荒れたり床が濡れる不快感に悩んでいた。オキシクリーンを使うと汚れが落ちやすく、手の負担と床の水はねが減り、作業時間も短縮できたと報告している。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "オキシクリーン"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "184b9e7a6b1e7360",
-   "url": "https://www.youtube.com/watch?v=DZ0G-SSzNtE",
-   "title_original": "【後編】尾崎豊のメモ1枚も捨てられなかった…34年ぶりに戻ってきた遺品と、妻が語る夫への愛＜ゲスト：尾崎繁美さん＞",
-   "source": "やましたひでこ断捨離",
-   "image": "https://i1.ytimg.com/vi/DZ0G-SSzNtE/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-12-19T11:00:35+00:00",
-   "title_ja": "34年ぶりの遺品を手放せず断捨離に挑む",
-   "summary_ja": "やましたひでこ氏の動画では、尾崎豊のメモ1枚を34年ぶりに見つけたが、手放すことができずに悩む様子が語られる。感情的な価値と断捨離の実践のギャップを通じて、物を手放す心理と向き合うヒントを提供している。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "メモ"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "31c6ef319fcf2c44",
-   "url": "https://www.roomie.jp/2026/12/1952707",
-   "title_original": "寝る前の寒さが気になっていた私。cadoの「ふとん乾燥機」を10分使ったら、ぽかぽかで眠りにつけたんだ",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261209_cado_26.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-19T11:00:34+00:00",
-   "title_ja": "寝る前にふとん乾燥機10分で暖かく眠れた",
-   "summary_ja": "編集者の小池田さんは、寝る前の寒さ対策にcadoのふとん乾燥機を10分使用。すぐに暖かくなり、シンプルな睡眠環境を実感した。日常の手間を減らすためのアイテムとして、他の寝具との組み合わせや使用感も紹介している。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "ふとん乾燥機"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "cd5967fefd7692cc",
-   "url": "https://www.youtube.com/shorts/aZ-aWlFe23s",
-   "title_original": "【ミニマリスト】不要なDMが届かなくなる方法",
-   "source": "ミニマリスト Nozomi",
-   "image": "https://i2.ytimg.com/vi/aZ-aWlFe23s/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-12-19T11:00:31+00:00",
-   "title_ja": "不要なDMが届かなくなる方法を紹介",
-   "summary_ja": "ミニマリスト歴12年のNozomiさんが、不要なDMが届かないように設定変更やアプリの活用法を具体的に解説。デジタル情報を減らす手順が分かりやすい。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "e651f990d063a5a5",
-   "url": "https://www.youtube.com/shorts/PcG6v4PpfnI",
-   "title_original": "100年後のミニマリストが持たないモノ3選 #shorts",
-   "source": "りくと｜ミニマリスト",
-   "image": "https://i1.ytimg.com/vi/PcG6v4PpfnI/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-12-19T11:00:23+00:00",
-   "title_ja": "100年後のミニマリストが持たない3つのもの",
-   "summary_ja": "動画では、将来のミニマリストが「持たない」ことを選ぶ3つのアイテムを例示し、所有を控える考え方とそのメリットを簡潔に紹介する。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 2
-  },
-  {
-   "id": "9a79235f3037b46e",
-   "url": "https://www.youtube.com/watch?v=F7RuSf2RfSY",
-   "title_original": "【年末の超捨て活】1年ぶりに家中の持ち物を見返した結果...【ミニマリスト】",
-   "source": "ミニマリストじゅん",
-   "image": "https://i3.ytimg.com/vi/F7RuSf2RfSY/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-12-19T11:00:05+00:00",
-   "title_ja": "年末の超捨て活で家中を見直した結果",
-   "summary_ja": "ミニマリストじゅんが年末に全持ち物を見直し、不要品を大量に処分した過程を語る。3年でモノを9割減らした具体的な捨て方や失敗談も紹介。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "07c2682eeec56e4c",
-   "url": "https://www.youtube.com/watch?v=dOZHdRxGLvQ",
-   "title_original": "抜け毛が減った！40代ミニマリストが湯シャンを6ヶ月続けた結果をすべて公開します",
-   "source": "私だけミニマリスト｜南さやか",
-   "image": "https://i1.ytimg.com/vi/dOZHdRxGLvQ/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-12-19T11:00:00+00:00",
-   "title_ja": "40代ミニマリストが湯シャンを半年続けた体験談",
-   "summary_ja": "毎日のシャンプーをやめて半年間湯シャンを続けた結果について、頭皮の状態や抜け毛、白髪への変化をリアルに語っています。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [
-    "シャンプー",
-    "紫シャンプー"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "db9aa94c6bd56536",
-   "url": "https://www.lifehacker.jp/article/machi-ya-cosmodownhanten-start-993001",
-   "title_original": "宇宙服素材ではんてんが進化。冷気を超断熱するから、暖房弱めでもあったかい",
-   "source": "ライフハッカー・ジャパン",
-   "image": "https://media.loom-app.com/loom/2026/12/18/367456df-37e9-4908-8675-aa540e81fa87/original.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-19T10:45:00+00:00",
-   "title_ja": "宇宙服素材を使った薄くて暖かい高機能はんてん",
-   "summary_ja": "エアロゲルや蓄熱シート、ダウンを重ねた多層構造により、冷気を遮断しながら体の熱を逃がさない薄型のはんてんです。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "はんてん",
-    "ダウン"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "a5048ae38a077bb5",
-   "url": "https://www.roomie.jp/2026/12/1949360",
-   "title_original": "手帳をかわいくデコりたいけど、絵は苦手な私。「シール以上・手描き未満」のこれが大正解だった！",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261206_kutsuwa_cruro_1-scaled.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-19T10:00:00+00:00",
-   "title_ja": "手帳のデコレーションに愛用している文房具のレビュー",
-   "summary_ja": "限られたスペースを整える整理収納やデスク周りの工夫が得意な筆者が、暮らしを快適にするお気に入りの生活雑貨や文房具の使用感を紹介しています。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "文房具",
-    "生活雑貨",
-    "シール"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "8b8a5e11870105c8",
-   "url": "https://www.roomie.jp/2026/12/1954343",
-   "title_original": "書くだけで頭の中がスッキリ整理される。ラコニックの「見開きToDoノート」に変えたら、やり残しがなくなった",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/20261214.png?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-19T09:30:59+00:00",
-   "title_ja": "タスク管理を見開きToDoノートに変えて頭を整理した話",
-   "summary_ja": "タスク管理のやり方に悩んでいた筆者が、ラコニックの見開きToDoノートを導入して頭の中をごちゃごちゃさせずに整理できるようになった体験談です。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "ToDoノート"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "0f9828025128b784",
-   "url": "https://nosidebar.com/christmas-memories-without-buying-anything",
-   "title_original": "7 Christmas Memories You Can Make Without Buying Anything",
-   "source": "No Sidebar",
-   "image": "https://nosidebar.com/wp-content/uploads/simple-christmas-memories-scaled.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-19T09:00:00+00:00",
-   "title_ja": "お金をかけずにクリスマスの思い出を作る方法",
-   "summary_ja": "クリスマスにお金をかけなくても、映画鑑賞やイルミネーション見物などで素晴らしい思い出を作れるという考え方を提案する記事。",
-   "category": "心・習慣",
    "axis": "reduce",
    "things": [],
    "importance": 3
