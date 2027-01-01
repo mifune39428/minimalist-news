@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T08:17:51.143980+09:00",
+ "updated_at": "2027-01-01T14:54:43.126579+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,39 +27,41 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2027-01-01T08:19:04.657723+09:00",
+  "generated_at": "2027-01-01T14:57:05.132949+09:00",
   "days": 3,
-  "period": "12月30日〜1月1日",
+  "period": "12月31日〜1月1日",
   "count": 45,
-  "reduce_count": 30,
-  "own_count": 15,
-  "overview": "新年の始まりに向けた断捨離や家事の見直し、買い物を控える習慣化の話題が多く、不要な物を手放して生活をシンプルにする具体的な手順や体験談が語られています。",
-  "reduce": "新年を迎えるにあたって不要な家具や衣類、アプリなどの手放し方や、買わないチャレンジによる無駄遣いを防ぐ習慣化の工夫が語られています。",
-  "own": "調理器具や掃除の負担を減らす多機能なガジェットや、身軽に使えるコンパクトな生活道具を取り入れ、日々の暮らしを効率化する実例が紹介されています。",
+  "reduce_count": 28,
+  "own_count": 17,
+  "overview": "新年に向けた片付けや不要品の整理、時間や家事の習慣を見直す手法、日常生活を快適にするミニマルな持ち物が幅広く語られています。",
+  "reduce": "新年に向けた具体的な片付け術や手放すべきアイテムの選別、スマホアプリや浪費を減らす実践的な工夫が多く紹介されています。",
+  "own": "デスク周りやキッチン、服やガジェットなど、機能性が高く日常を快適にする厳選された持ち物の愛用談が語られています。",
   "points": [
    {
-    "title": "買わない習慣化",
-    "body": "30日間の買わないチャレンジや物欲を抑えるアプリ削除を通じて、無駄な支出や時間の消費を防ぐ生活の工夫が語られています。"
+    "title": "新年の片付けと手放し術",
+    "body": "新年に向けた整理術として、不要なものを手放すコツや、家全体や押入れの片付けを負担なく進める具体的な手順が複数の記事で紹介されています。"
    },
    {
-    "title": "新年の断捨離",
-    "body": "新年をすっきり迎えるために家具や衣類、賞状などの不要品を手放す具体的な手順や、1月に整理すべきアイテムが紹介されています。"
+    "title": "デジタルや家事の習慣見直し",
+    "body": "スマホアプリの削除や時間制限、家事や買い物の悪習慣をやめることで、時間の無駄遣いを防ぎ生活をシンプルにする工夫が語られています。"
    },
    {
-    "title": "家事の効率化",
-    "body": "自動調理ポットやマルチパン、ネットホルダーなどを導入して調理や排水口掃除の手間を減らし、日々の生活をシンプルにする工夫が共有されています。"
+    "title": "効率を高める厳選された道具",
+    "body": "デスク周りを整える充電器や、調理器具を減らすマルチパン、家事をラクにする清掃グッズなど、機能的な持ち物が紹介されています。"
    }
   ],
   "keywords": [
    "断捨離",
-   "ミニマリスト",
-   "ワードローブ"
+   "片付け",
+   "手放す",
+   "文具",
+   "収納"
   ]
  },
  "things": [
   {
    "name": "服",
-   "count": 17
+   "count": 18
   },
   {
    "name": "スマホ",
@@ -78,11 +80,11 @@
    "count": 4
   },
   {
-   "name": "ソファ",
+   "name": "iPhone",
    "count": 3
   },
   {
-   "name": "バッグ",
+   "name": "ソファ",
    "count": 3
   },
   {
@@ -98,7 +100,7 @@
    "count": 3
   },
   {
-   "name": "洗剤",
+   "name": "手帳",
    "count": 3
   },
   {
@@ -111,14 +113,6 @@
   },
   {
    "name": "iPad",
-   "count": 2
-  },
-  {
-   "name": "iPhone",
-   "count": 2
-  },
-  {
-   "name": "カード",
    "count": 2
   },
   {
@@ -174,15 +168,15 @@
    "count": 2
   },
   {
+   "name": "バッグ",
+   "count": 2
+  },
+  {
    "name": "バン",
    "count": 2
   },
   {
    "name": "フライパン",
-   "count": 2
-  },
-  {
-   "name": "ポーチ",
    "count": 2
   },
   {
@@ -206,7 +200,7 @@
    "count": 2
   },
   {
-   "name": "手帳",
+   "name": "日記帳",
    "count": 2
   },
   {
@@ -214,7 +208,15 @@
    "count": 2
   },
   {
+   "name": "洗剤",
+   "count": 2
+  },
+  {
    "name": "腕時計",
+   "count": 2
+  },
+  {
+   "name": "薪ストーブ",
    "count": 2
   }
  ],
@@ -247,7 +249,7 @@
   "Ideal Home",
   "Infoseek",
   "JIJICO",
-  "KSNB",
+  "KVII",
   "Lifehacker",
   "Los Angeles Times",
   "MANTAN WEB",
@@ -266,10 +268,12 @@
   "Real Simple",
   "Realtor.com",
   "SAPeople",
+  "Seth's Blog",
   "Shropshire Star",
   "Simple Lionheart Life",
   "Simply + Fiercely",
   "Southern Living",
+  "Substack",
   "Sunset Magazine",
   "T3",
   "The Blast",
@@ -325,6 +329,134 @@
  "count": 400,
  "items": [
   {
+   "id": "92ebe135d3842f29",
+   "url": "https://note.com/lival_minimalist/n/n058bc1baa0a6",
+   "title_original": "④汚実家生まれ汚部屋育ちがミニマリストになるまで〜高校生編〜",
+   "source": "note #ミニマリスト",
+   "image": "https://assets.st-note.com/img/1798780412-YcW7l2dwtHqEzn4BU8RvgGbs.png",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-01T05:31:05+00:00",
+   "title_ja": "汚部屋育ちの高校時代、周りの持ち物事情",
+   "summary_ja": "汚実家で育った著者が、周囲の同級生たちが服やヘッドホン、財布などにこだわり始めていた高校生時代を振り返るエピソード。モノが増えやすい10代の環境や周囲の様子が語られている。",
+   "category": "服・ファッション",
+   "axis": "reduce",
+   "things": [
+    "服",
+    "ヘッドホン",
+    "財布"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "dac068291db94d59",
+   "url": "https://thetv.jp/news/detail/1465231/19462855",
+   "title_original": "画像・写真 【漫画】何が入っているか奥が見えない押入れ収納。忙しいママは無理せず10分の片付けから手を付ける(10/14)",
+   "source": "WEBザテレビジョン",
+   "image": "https://thetv.jp/i/nw/1465231/19462855.jpg?w=1284",
+   "media": "news",
+   "region": "国内",
+   "published": "2027-01-01T04:41:15+00:00",
+   "title_ja": "奥が見えない押入れ、10分から始める片付け術",
+   "summary_ja": "奥が見えにくい押入れ収納に悩む忙しい人に向けて、無理をせずまずは10分の片付けから手を付けることを提案する漫画の紹介記事。少しずつ進めることで負担なく収納スペースを整える方法を伝える。",
+   "category": "部屋・収納",
+   "axis": "reduce",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "8b70065d5f80c5e1",
+   "url": "https://www.roomie.jp/2027/01/1964732",
+   "title_original": "3カ月履いてたくさん歩く日ほど優秀さを実感。足の不調を救った「ノータスのベアフットシューズ」【私の2026ベストバイ】",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/270101_Natace_top.png?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-01T03:00:44+00:00",
+   "title_ja": "足の不調を救ったベアフットシューズの愛用談",
+   "summary_ja": "たくさん歩く日でも足の不調を感じにくくなった、ノータスのベアフットシューズを3カ月間愛用しているフリーライターの話。海辺の町での日常着やアウトドアウェアとあわせ、機能性の高さを実感している。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "ベアフットシューズ",
+    "アウトドアウェア"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "c6b300b5ae955491",
+   "url": "https://note.com/minimal_life5929/n/n98f1b7eba741",
+   "title_original": "【ミニマリストと福袋】",
+   "source": "note #持たない暮らし",
+   "image": "https://assets.st-note.com/production/uploads/images/359662672/rectangle_large_type_2_b7bcb729145d89516d41a73416c24ae5.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-01T02:59:13+00:00",
+   "title_ja": "ミニマリストがあえてお菓子の福袋を買った理由",
+   "summary_ja": "物は増やさないと決めている中でも、お菓子の福袋を買って家族で楽しむことにした記録。お得感に流されず、本当に食べたいものか、使い切れるかを考えて消費することが大切だと気づかせてくれる。",
+   "category": "お金・買い方",
+   "axis": "reduce",
+   "things": [
+    "お菓子の福袋"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "f2e120096617c7c5",
+   "url": "https://news.livedoor.com/topics/detail/33198839",
+   "title_original": "視界に何も入れず集中力UP。仕事机はパソコンとライトだけの「ガラーン」仕事部屋 (2027年1月1日掲載)",
+   "source": "ライブドアニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2027-01-01T01:05:00+00:00",
+   "title_ja": "視界に何も入れない仕事机の環境",
+   "summary_ja": "視界に余計なものを入れず集中力を高めるため、仕事机の上をパソコンとライトだけにしている事例。",
+   "category": "部屋・収納",
+   "axis": "own",
+   "things": [
+    "パソコン",
+    "ライト"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "7bc3a765a25de48c",
+   "url": "https://abc7amarillo.com/news/local/less-stuff-less-stress-amarillo-organizer-shares-tips-for-a-fresh-start-into-new-year",
+   "title_original": "Less stuff, less stress: Amarillo organizer shares tips for a fresh start into New Year",
+   "source": "KVII",
+   "image": "https://abc7amarillo.com/resources/media2/16x9/703/1320/0x3/90/e3fa3c79-a303-4f21-bc9a-a7f905fa0e09-wev1.png",
+   "media": "news",
+   "region": "海外",
+   "published": "2027-01-01T00:37:19+00:00",
+   "title_ja": "新年に向けた整理術、物を減らすコツ",
+   "summary_ja": "アマリロの整理アドバイザーが新年のスタートに、不要なものを手放す具体的な方法や心構えを紹介し、ストレス軽減を提案した",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "089daffd350abd88",
+   "url": "https://www.roomie.jp/2027/01/1959341",
+   "title_original": "新しい手帳や日記、今度こそ続けたい。書くのも開くのも楽しくなる「文具3つ」見つけました",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/20261223.png?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-31T23:00:33+00:00",
+   "title_ja": "続けやすい文具3選、手帳・日記編",
+   "summary_ja": "著者が書くのも開くのも楽しいと感じた、ミニ日記帳や手帳など3つの文具を価格と特徴と共に紹介し、継続のコツを示した",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "ダイゴー イージージャーナル 3things",
+    "手帳",
+    "日記帳"
+   ],
+   "importance": 3
+  },
+  {
    "id": "7615dd0461e1bc7e",
    "url": "https://note.com/nishino_hisako/n/ncef69ed085a3",
    "title_original": "第12話 静、AIの手下は増えるが、月額料金は減らしたい！",
@@ -343,6 +475,24 @@
    "importance": 4
   },
   {
+   "id": "70ce487e6300f91e",
+   "url": "https://www.roomie.jp/2027/01/1966808",
+   "title_original": "ゴードンミラーの「プワプワ整備用マット」に全身サイズが登場。車中泊で初日の出を観に行って、車に常備したくなりました",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/rm261230_13.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-31T22:30:54+00:00",
+   "title_ja": "車中泊で活躍、全身サイズの整備用マット",
+   "summary_ja": "著者が車中泊で初日の出を観測する際、膝や背中の負担を軽減する全身サイズのゴードンミラー製プワプワ整備用マットを常備するようになった",
+   "category": "旅・持ち歩き",
+   "axis": "own",
+   "things": [
+    "ゴードンミラー プワプワ整備用マット"
+   ],
+   "importance": 3
+  },
+  {
    "id": "b2f6cd39ce31bc35",
    "url": "https://simplelionheartlife.com/what-to-do-with-stuff-youre-decluttering",
    "title_original": "Declutter Your Home: What to Do with the Stuff You’re Decluttering",
@@ -353,6 +503,22 @@
    "published": "2026-12-31T22:30:48+00:00",
    "title_ja": "不要品の処分方法と手放し後の対処法",
    "summary_ja": "断捨離で出た大量の不要品を、リサイクルや寄付、処分業者利用など具体的な方法で処分する手順と注意点を解説します。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "b23ee17caba7c2f5",
+   "url": "https://bemorewithless.com/ways-to-simplify-your-life/?adt_ei=%7B%7B+subscriber.email_address+%7D%7D",
+   "title_original": "27 Ways To Simplify Your Life in 2027",
+   "source": "Be More with Less",
+   "image": "https://bemorewithless.com/wp-content/uploads/2025/12/ways-to-simplify-your-life-image.png",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-31T22:07:36+00:00",
+   "title_ja": "2027年に生活をシンプルにする27の方法",
+   "summary_ja": "27の具体的なシンプル化策を紹介し、物の管理時間を減らすことで余裕と喜びを生み出す方法を提案する。日常の整理や買い物の見直しなど実践的なアイデアが満載です。",
    "category": "手放す・捨て方",
    "axis": "reduce",
    "things": [],
@@ -474,6 +640,38 @@
     "ベッド"
    ],
    "importance": 4
+  },
+  {
+   "id": "d303bf7580405164",
+   "url": "https://nosidebar.com/best-of-no-sidebar-our-top-5-posts-from-2026",
+   "title_original": "Best of No Sidebar: Our Top 5 Posts from 2026",
+   "source": "No Sidebar",
+   "image": "https://nosidebar.com/wp-content/uploads/lala-azizli-ympNH5yz_P4-unsplash1-1-scaled.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-31T15:00:00+00:00",
+   "title_ja": "2026年ベスト5：シンプルな暮らしを促す記事まとめ",
+   "summary_ja": "No Sidebarが2026年に掲載した、シンプルで意図的な生活を提案する人気記事5選を振り返り、実践的なヒントや考え方を紹介するまとめ記事です。",
+   "category": "暮らしの実例",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "1e48c7630bd460af",
+   "url": "https://www.housebeautiful.com/lifestyle/organizing-tips/a74629792/declutter-tips-before-new-year",
+   "title_original": "10 Things Pro Organizers Say You Should Declutter Before the New Year for a Calmer Home",
+   "source": "House Beautiful",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/dc3deb48-e1ed-4151-906c-3e02940d8e88.jpeg?crop=1xw:0.75xh;0xw,0.178xh&resize=1200:*",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-31T14:08:02+00:00",
+   "title_ja": "新年を迎える前に片付けのプロが手放すべきと語る10の物",
+   "summary_ja": "家をすっきりと落ち着いた空間にするために、新年の前に手放しておくべきアイテムを片付けの専門家がアドバイスしている。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
   },
   {
    "id": "e44b67744a1d190b",
@@ -710,6 +908,22 @@
     "自動調理ポット ラージ"
    ],
    "importance": 3
+  },
+  {
+   "id": "58426b12352eba7a",
+   "url": "https://substack.com/@kingakatharina/note/c-427029660",
+   "title_original": "Kinga Katharina (@kingakatharina)",
+   "source": "Substack",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2026-12-31T10:58:03+00:00",
+   "title_ja": "キンガ・カタリーナのミニマルな暮らしと持ち物",
+   "summary_ja": "日常の暮らしや自身の持ち物について発信している、キンガ・カタリーナの活動や記事を紹介している。",
+   "category": "暮らしの実例",
+   "axis": "own",
+   "things": [],
+   "importance": 2
   },
   {
    "id": "87a70902db24fe73",
@@ -1299,6 +1513,24 @@
    "axis": "own",
    "things": [
     "ポーチ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "af0c7055dca243b3",
+   "url": "https://seths.blog/2026/12/age-of-slop-age-of-possibility",
+   "title_original": "Age of slop (age of possibility)",
+   "source": "Seth's Blog",
+   "image": "https://seths.blog/wp-content/uploads/2018/06/seth_godin_ogimages_v02_1806133-1.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2026-12-30T10:03:00+00:00",
+   "title_ja": "日常を埋め尽くすメディアとスマートフォンの影響",
+   "summary_ja": "スマートフォンやメディアが私たちの現実の認識や日々の過ごし方に与える影響について考察している。持ち物との付き合い方を見直す視点。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [
+    "iPhone"
    ],
    "importance": 3
   },
@@ -6612,24 +6844,6 @@
    "importance": 3
   },
   {
-   "id": "c7bb384619ef7fea",
-   "url": "https://note.com/umemaru55/n/nb51a77cd34f6",
-   "title_original": "専用洗剤を買うのをやめたら、掃除も洗濯もラクになった話。",
-   "source": "note #持たない暮らし",
-   "image": "https://assets.st-note.com/production/uploads/images/350603239/rectangle_large_type_2_5f35f4806736dfea7cd616cdf8213d4c.jpeg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-22T11:26:44+00:00",
-   "title_ja": "専用洗剤を買うのをやめて掃除や洗濯をラクにした人の話",
-   "summary_ja": "専用の洗剤を買うことをやめたことで、掃除や洗濯の手間を減らして日常の暮らしをラクに整えたという体験談です。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [
-    "洗剤"
-   ],
-   "importance": 4
-  },
-  {
    "id": "5c9f29aec00eb739",
    "url": "http://lightnews.blog137.fc2.com/blog-entry-12244.html",
    "title_original": "断捨離支援サービス「For Sale」サービス開始！～ ハートのつぶやき（公式）より",
@@ -6831,24 +7045,6 @@
    "axis": "reduce",
    "things": [],
    "importance": 2
-  },
-  {
-   "id": "5691a6b22ebc30f9",
-   "url": "https://note.com/kaitori_amotaro/n/nf680aa2668ee",
-   "title_original": "カナダグースのダウンを売るならいつ？買取が安くなる理由と、売れた記録で見る売りどき",
-   "source": "note #断捨離",
-   "image": "https://assets.st-note.com/production/uploads/images/347332705/rectangle_large_type_2_53c4aee938623f33f79feaf4758fe9dd.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-22T00:10:49+00:00",
-   "title_ja": "カナダグースダウンの高く売る時期とポイント",
-   "summary_ja": "査定額が下がるのは季節・偽物・汚れの3要因。冬が始まる頃に手入れして出すと高く売れやすく、出品はメルカリか買取で手間と手取りを比較するとよい。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "カナダグースのダウンジャケット"
-   ],
-   "importance": 3
   },
   {
    "id": "8939ca2bfcceeb4b",
@@ -7088,199 +7284,6 @@
    "axis": "reduce",
    "things": [],
    "importance": 4
-  },
-  {
-   "id": "2762c260e8ac636e",
-   "url": "https://www.ksnblocal4.com/2026/12/21/decluttering-can-be-emotional-heres-how-take-it-slow",
-   "title_original": "Decluttering can be emotional. Here’s how to take it slow",
-   "source": "KSNB",
-   "image": "https://gray-ksnb-prod.gtv-cdn.com/resizer/v2/DVXPWITANJF6ZLRNYY4FJETL2I.png?auth=a3980a40ad4ea5db497718f78d7bb5b3eac545f4eb3a1944280148c78ea6b480&width=1200&height=600&smart=true",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-21T13:29:00+00:00",
-   "title_ja": "感情的な片づけで無理をせずゆっくり進める方法",
-   "summary_ja": "片づけは感情を伴う作業であるため、無理をせずにゆっくりと時間をかけて進めていくアプローチについての解説です。焦らず自分のペースで不要な物と向き合い、手放していくための心構えを伝えています。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "24ab76a567669ecf",
-   "url": "https://www.lifehacker.jp/article/2612-lht-flexispot-casters",
-   "title_original": "地味だけど大きな違い。デスクチェアの足を履き替えてみたら、驚くほど静かになった",
-   "source": "ライフハッカー・ジャパン",
-   "image": "https://media.loom-app.com/loom/2026/04/20/726c9939-5718-4ce3-9e0f-402e19de5eda/original.png?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-21T13:15:00+00:00",
-   "title_ja": "デスクチェアの足を替えて静音性と快適性を高めた話",
-   "summary_ja": "FLEXISPOTのデスクチェア用キャスターに交換したところ、床を保護しながら静かでスムーズな移動ができるようになった使用レビューです。日々の作業環境を快適にするための道具選びの工夫を紹介しています。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "デスクチェア",
-    "キャスター"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "2fc01e118dbefc89",
-   "url": "https://monomax.jp/archives/377308",
-   "title_original": "【厚さ10cmに畳めて最大30kg収納】NY発ローリングトートバッグ「ハルケン」に新色ブルー＆ブラウンが登場！全10色となった注目仕様",
-   "source": "MonoMax",
-   "image": "https://monomax.jp/official/wp-content/uploads/2026/12/hulken-wheeled-tote-bags-scaled.jpg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-21T13:00:29+00:00",
-   "title_ja": "折りたたみ可能なNY発ローリングトート「ハルケン」新色登場",
-   "summary_ja": "厚さ10cmに折りたため、最大30kgまで収納できるローリングトートバッグ「ハルケン」にブルーとブラウンの新色が加わり、全10色となった。軽量で持ち運びに便利。",
-   "category": "旅・持ち歩き",
-   "axis": "own",
-   "things": [
-    "ハルケンローリングトート"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "712e3e96a82e6644",
-   "url": "https://www.theminimalists.com/p567",
-   "title_original": "Podcast Ep. 567 | No New Things",
-   "source": "The Minimalists",
-   "image": "https://www.theminimalists.com/wp-content/uploads/2024/03/The-Minimalists-Podcast-on-Apple-Podcasts.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-21T13:00:00+00:00",
-   "title_ja": "新しい物を買わない選択についてのポッドキャスト",
-   "summary_ja": "すでに自分が持っている物を活用することが最も安上がりであるという考え方をテーマにしたポッドキャストのエピソードです。新しい物を増やさずに今の暮らしを整えるための思考法について語られています。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "0d586258a86d66c7",
-   "url": "https://www.roomie.jp/2026/12/1959668",
-   "title_original": "スマホだけで出かけたいのに、カードだけは手放せない。背面に「最大3枚」収納できるケースが気になる",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261221_hanawa_main.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-21T12:00:48+00:00",
-   "title_ja": "スマホだけで外出、カード3枚収納ケースを検証",
-   "summary_ja": "京都在住の夫婦がスマホだけで支払いを済ませるため、背面に最大3枚のカードが入るケースを試す。財布を減らす実践例。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "スマホケース",
-    "カード"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "615f1553e20a5f33",
-   "url": "https://www.youtube.com/watch?v=Ddbor4L6flA",
-   "title_original": "Stop Buying New Things",
-   "source": "The Minimalists",
-   "image": "https://i1.ytimg.com/vi/Ddbor4L6flA/hqdefault.jpg",
-   "media": "youtube",
-   "region": "海外",
-   "published": "2026-12-21T12:00:23+00:00",
-   "title_ja": "新しいものを買わない実践法を語るミニマリスト対談",
-   "summary_ja": "The Minimalistsがエリック・アサスを迎え、不要な購入を止める方法や“just in case”アイテムの取捨選択、再購入の失敗談を紹介。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "c91fe9c7802fc55c",
-   "url": "https://shopping.yahoo.com/home-garden/home-decor/articles/mila-kunis-ashton-kutcher-living-120000340.html",
-   "title_original": "Mila Kunis and Ashton Kutcher’s Living Room Proves Every Minimalist Space Needs One Absurdly Oversized Anchor",
-   "source": "Yahoo",
-   "image": "https://s.yimg.com/lo/mysterio/api/19fe727a51ed320b84faae409b80ea54c37df415641f94f3c564357ed9722076/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhomes_gardens_107%2F89d77dc5384341ea714ae95fc880a35a.jpg",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-21T12:00:00+00:00",
-   "title_ja": "ミラ・クニス夫妻のリビング、ミニマル空間に巨大アンカーが1点",
-   "summary_ja": "ミラ・クニスとアシュトン・カッチャーのリビングは、ミニマリストの空間に唯一のアクセントとして、圧倒的なサイズのアンカーオブジェが置かれている様子が紹介された。",
-   "category": "部屋・収納",
-   "axis": "own",
-   "things": [
-    "アンカー"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "8dee2f8697f72c7b",
-   "url": "https://www.thespruce.com/things-to-stop-doing-before-decluttering-12379026",
-   "title_original": "5 Ways You Might Be Making Decluttering Harder Before You Even Start, According to Pro Organizers",
-   "source": "The Spruce",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-21T11:51:00+00:00",
-   "title_ja": "片付けのプロが教える作業を難しくする5つの原因",
-   "summary_ja": "プロの整理収納家が指摘する、片付けを始める前に陥りがちな障害やその対策について解説している。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "e1ed5b3d172cceb5",
-   "url": "https://news.livedoor.com/article/detail/33118421",
-   "title_original": "ライフさん、「衣替えはしません！」手持ちの服を毎回見直すシニアのすっきりクローゼット術",
-   "source": "ライブドアニュース",
-   "image": "",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-21T11:30:00+00:00",
-   "title_ja": "衣替えをせずに手持ちの服を見直すクローゼット術",
-   "summary_ja": "季節ごとの衣替えを行わず、日々の生活の中で手持ちの服をこまめに見直してすっきりと暮らすシニアの工夫。",
-   "category": "服・ファッション",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "a7ff8b292a931f4e",
-   "url": "https://www.roomie.jp/2026/12/1958288",
-   "title_original": "話題のファミマ×TRIPSTERコラボ「ワッフル長袖Tシャツ」をさっそく試してみた！肌触り、シルエットも間違いない1着だ",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/20261218_ogmax-21.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-21T11:00:15+00:00",
-   "title_ja": "ファミマとTRIPSTERのコラボ長袖Tシャツ",
-   "summary_ja": "インドア派のライターが試した、話題のファミリーマートとTRIPSTERによるコラボレーションのワッフル長袖Tシャツを紹介しています。肌触りやシルエットを吟味して選んだ、身軽に出かけるための愛用品です。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "ワッフル長袖Tシャツ",
-    "バッグ",
-    "ポーチ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "69000b039c982141",
-   "url": "https://www.roomie.jp/2026/12/1955936",
-   "title_original": "知恵の輪みたいなこれ、キッチンに置いて大正解。菜箸やトングをサッと置けて、作業台も汚れにくくなった",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/20261214_toolstand_top.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-21T10:00:08+00:00",
-   "title_ja": "キッチンの作業台を汚さない菜箸やトングの置き場所",
-   "summary_ja": "賃貸マンションで暮らすライターが、調理中の菜箸やトングの置き場所に迷う悩みを解決したキッチンツールを紹介しています。作業台を汚さずにサッと置ける仕組みを取り入れ、家事をラクにしています。",
-   "category": "キッチン・食",
-   "axis": "own",
-   "things": [
-    "菜箸",
-    "トング"
-   ],
-   "importance": 3
   }
  ]
 }
