@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T14:22:25.972274+09:00",
+ "updated_at": "2027-01-02T22:16:42.189796+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,44 +27,54 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2027-01-02T14:23:36.481901+09:00",
+  "generated_at": "2027-01-02T22:21:33.849871+09:00",
   "days": 3,
   "period": "1月1日〜1月2日",
   "count": 45,
-  "reduce_count": 25,
-  "own_count": 20,
-  "overview": "新年を迎えて部屋や心、デジタル機器を整理する片付け術や、持たない暮らしを実践する工夫が語られています。",
-  "reduce": "新年を機に古い寝具や装飾品を手放す片付け術や、新品を買わずに使い切る習慣を見直す動きが目立ちます。",
-  "own": "限られた空間を快適にする機能的なキッチングッズや収納パネル、デスク周りの厳選したアイテムが紹介されています。",
+  "reduce_count": 27,
+  "own_count": 18,
+  "overview": "年末年始のタイミングに合わせ、部屋や心を整えるための断捨離の体験談や、持ち物の見直しに関する記事が多数見られます。",
+  "reduce": "年末年始の片付けや1日1つの手放しルール、不要な装飾品や古い寝具の処分を通じて、部屋と心にスペースを作る工夫が語られています。",
+  "own": "少数精鋭のワードローブや、山崎実業の収納グッズ、タイニーハウスや薄型ケースなど、厳選した道具や空間の活用法が紹介されています。",
   "points": [
    {
-    "title": "新年の片付けと手放し術",
-    "body": "実家の押し入れやクリスマスの装飾品など、新年に向けて古い寝具や不要なアイテムをすっきりと手放す方法や、10分から始める片付け術が複数の専門家から提案されています。"
+    "title": "年末年始の断捨離",
+    "body": "予定の変更やホリデーシーズンの終わりに合わせて、部屋や実家の古い寝具、装飾品を手放し、新しい年をすっきりと迎える体験談が多く語られています。"
    },
    {
-    "title": "使い切る意識と買わない工夫",
-    "body": "新しい物をすぐに買って入れ替えるのではなく、手持ちのアイテムを代用して最後まで使い切る大切さや、新品を買わない挑戦を通じて精神的コストを減らす考え方が語られています。"
+    "title": "新年の習慣と余白作り",
+    "body": "新しい目標を立てる前にまずやめることを決めたり、連休明けの初日の目標を1つに絞ることで、生活にゆとりや心身の余白を作る工夫が紹介されています。"
    },
    {
-    "title": "限られた空間の厳選収納",
-    "body": "キッチンの汚れを隠すシリコンマットや、冷蔵庫横のプリント類をスライドして隠せる収納パネルなど、生活感を抑えて快適にスペースを活用するアイデアが紹介されています。"
+    "title": "山崎実業の収納グッズ",
+    "body": "冷蔵庫周りのプリント類を隠して整理したり、デスク整理グッズを活用して見た目をすっきりとさせる工夫が体験談として取り上げられています。"
+   },
+   {
+    "title": "服や物の手放し基準",
+    "body": "破れていなくても下着の捨て時を考えたり、わずかな不満で新しい物に買い替えるのではなく手持ちのアイテムを使い切る意識を持つことが語られています。"
    }
   ],
   "keywords": [
-   "減らし方",
+   "断捨離",
+   "ミニマリスト",
    "手放す",
+   "片付け",
    "収納",
-   "片付け"
+   "山崎実業"
   ]
  },
  "things": [
   {
    "name": "服",
-   "count": 17
+   "count": 18
   },
   {
    "name": "スマホ",
-   "count": 9
+   "count": 8
+  },
+  {
+   "name": "手帳",
+   "count": 5
   },
   {
    "name": "本",
@@ -83,6 +93,10 @@
    "count": 4
   },
   {
+   "name": "ベッド",
+   "count": 4
+  },
+  {
    "name": "家電",
    "count": 4
   },
@@ -91,23 +105,15 @@
    "count": 3
   },
   {
-   "name": "ノートPC",
-   "count": 3
-  },
-  {
-   "name": "ベッド",
-   "count": 3
-  },
-  {
-   "name": "家具",
-   "count": 3
-  },
-  {
-   "name": "手帳",
+   "name": "タイニーハウス",
    "count": 3
   },
   {
    "name": "炊飯器",
+   "count": 3
+  },
+  {
+   "name": "食洗機",
    "count": 3
   },
   {
@@ -135,23 +141,11 @@
    "count": 2
   },
   {
-   "name": "サイクロン焚火台",
-   "count": 2
-  },
-  {
    "name": "シャワー",
    "count": 2
   },
   {
    "name": "スマートフォン",
-   "count": 2
-  },
-  {
-   "name": "タイニーハウス",
-   "count": 2
-  },
-  {
-   "name": "タブレット",
    "count": 2
   },
   {
@@ -168,6 +162,10 @@
   },
   {
    "name": "ノート",
+   "count": 2
+  },
+  {
+   "name": "ノートPC",
    "count": 2
   },
   {
@@ -199,6 +197,10 @@
    "count": 2
   },
   {
+   "name": "家具",
+   "count": 2
+  },
+  {
    "name": "小型冷蔵庫",
    "count": 2
   },
@@ -217,6 +219,10 @@
   {
    "name": "薪ストーブ",
    "count": 2
+  },
+  {
+   "name": "財布",
+   "count": 2
   }
  ],
  "sources": [
@@ -231,13 +237,11 @@
   "Balance Through Simplicity",
   "Be More with Less",
   "Better Homes & Gardens",
-  "Brit + Co",
   "Cosmopolitan",
   "Daily Tribune",
   "Facebook",
   "Fashion Times UK",
   "Fast Company（働き方）",
-  "FinanceBuzz",
   "Good Housekeeping",
   "Greater Good Magazine",
   "Harper's BAZAAR",
@@ -254,7 +258,6 @@
   "Los Angeles Times",
   "MadeForMums",
   "Martha Stewart",
-  "Matt D'Avella",
   "Money Crashers",
   "MonoMax",
   "NewVision.co.ug",
@@ -277,13 +280,16 @@
   "T3",
   "TRILL",
   "The Blast",
+  "The Citizen",
   "The Economic Times",
   "The Guardian（暮らし）",
   "The Minimal Mom",
   "The Minimalists",
   "The Simplicity Habit",
   "The Spruce",
+  "The Star",
   "The Times of India",
+  "The Washington Post",
   "Tiny House Talk",
   "Tokuno | Minimalist",
   "Us Weekly",
@@ -309,6 +315,7 @@
   "ぴーこ｜ゆるっとミニマルな日常",
   "むぎの頑張らない暮らし",
   "やましたひでこ断捨離",
+  "りくと｜ミニマリスト",
   "ウォーカープラス",
   "ウレぴあ総研",
   "スポーツ報知",
@@ -326,6 +333,321 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "d719f644e2cbf182",
+   "url": "https://note.com/kurumi_self/n/n6fc5fdeebb5b",
+   "title_original": "断捨離で、部屋も心もスッキリ。新しい一年に向けて",
+   "source": "note #断捨離",
+   "image": "https://assets.st-note.com/production/uploads/images/360617872/rectangle_large_type_2_abbe92ac9b29b3f56fc7d181985dc0e5.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-02T13:13:31+00:00",
+   "title_ja": "年末の予期せぬ時間で断捨離を行い部屋と心を整えた体験談",
+   "summary_ja": "年末に予定が変わり思いがけず部屋の断捨離に取り組んだ人の体験談です。もともと使わなくなったものや古いものを定期的に整理するのが好きで、年末の時間を活用して手放すことで、新しい一年に向けて部屋と心の両方をすっきりと整えています。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "d32073f524e7fed7",
+   "url": "https://www.lifehacker.jp/article/2612-amazon-ezscanbizfolder",
+   "title_original": "カバンに入れて持ち運べて、名刺のデータ化もスムーズに進む「スキャンしやすい名刺ホルダー」",
+   "source": "ライフハッカー・ジャパン",
+   "image": "https://media.loom-app.com/loom/2026/12/30/2a5a5603-8e01-431e-b765-f151028067b9/original.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-02T13:00:00+00:00",
+   "title_ja": "ファイルのままスキャンできるキングジムの名刺ホルダー",
+   "summary_ja": "キングジムの「スキャンしやすい名刺ホルダー」を紹介した記事です。反射を抑えたポケットと黒い台紙を採用しており、名刺を入れたままデータ化できるのが特徴です。持ち運びやすく、対面での打ち合わせが多い人の書類整理に役立ちます。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "名刺ホルダー"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "b5a03bc0d60f8e95",
+   "url": "https://www.washingtonpost.com/home/2027/01/02/6-most-popular-decluttering-methods",
+   "title_original": "Which decluttering method is right for you? We sorted 6 approaches.",
+   "source": "The Washington Post",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2027-01-02T12:34:15+00:00",
+   "title_ja": "自分に合う片付け方がわかる6つの整理アプローチの解説",
+   "summary_ja": "自分に適した片付けの方法を見つけるために、6種類のアプローチを分類・整理して紹介する記事です。手放し方や整理整頓の進め方に悩みがある人に向けて、それぞれの特徴を比較しながら自分に合ったやり方を選ぶヒントを提供しています。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "6d4b3be7534ba576",
+   "url": "https://note.com/legal_okapi7965/n/n68e6850ba2bb",
+   "title_original": "連休明けに仕事へ行きたくない人は、初日の目標を一つに絞ることから",
+   "source": "note #ミニマリスト",
+   "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/2b2ce4d1991a9f338038c9ee56d02f1e8df02c99.png",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-02T12:30:42+00:00",
+   "title_ja": "連休明けの不安を和らげるため初日の目標を1つに絞る工夫",
+   "summary_ja": "連休明けの憂鬱な気持ちを軽減するため、復帰初日の目標を1つだけに絞る習慣を紹介する記事です。メール確認や机の片付けなど小さなタスクから始めることで心理的ハードルを下げ、無理なく仕事を再開するための考え方を提案しています。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [
+    "机"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "967db02554b68f81",
+   "url": "https://www.realsimple.com/items-people-forget-to-declutter-in-january-12371071",
+   "title_original": "4 Things Pro Organizers Always Declutter in January (That Most of Us Forget)",
+   "source": "Real Simple",
+   "image": "",
+   "media": "news",
+   "region": "海外",
+   "published": "2027-01-02T12:30:00+00:00",
+   "title_ja": "プロの整理収納アドバイザーが1月に手放す、忘れがちな4つのモノ",
+   "summary_ja": "プロの整理収納アドバイザーが、1月に手放すことが多い「多くの人が忘れがちな4つのモノ」について解説する記事。年明けのタイミングで不要なものを片づけ、住まいや暮らしを整えるためのアドバイスが紹介されています。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "813eb4ab7ece02bc",
+   "url": "https://tinyhousetalk.com/vagabond-haven-sofia-tiny-house-panorama-windows",
+   "title_original": "Sofia by Vagabond Haven: A 172-Square-Foot Tiny House With Panorama Windows",
+   "source": "Tiny House Talk",
+   "image": "https://tinyhousetalk.com/wp-content/uploads/2027/01/vagabond-haven-sofia-tiny-house-01.jpg",
+   "media": "blog",
+   "region": "海外",
+   "published": "2027-01-02T12:00:20+00:00",
+   "title_ja": "パノラマ窓を備えた16平米の移動式タイニーハウス「Sofia」",
+   "summary_ja": "Vagabond Havenが手掛けた、床面積16平方メートルの移動式タイニーハウス「Sofia」の紹介。2人用のかさ上げされたベッドの周囲にパノラマ窓が配置されており、コンパクトながら開放感のある住空間を実現しています。",
+   "category": "暮らしの実例",
+   "axis": "own",
+   "things": [
+    "タイニーハウス",
+    "ベッド"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "17c744f876a68b53",
+   "url": "https://www.roomie.jp/2027/01/1953514",
+   "title_original": "1月1日からはじめなくても大丈夫！ロルバーンの新作「日付のないダイアリー」で無理しない日記が実現するよ",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261210_Rollbahn_Rollbahn-Freediary_4.jpeg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-02T12:00:09+00:00",
+   "title_ja": "日付なしで無理なく続けられるロルバーンの新作ダイアリー",
+   "summary_ja": "毎日書かなければいけないというハードルを下げてくれる、ロルバーンの新作「日付のないダイアリー」の使用レビュー。1月1日から始めなくても自分のペースで記録でき、毎日の暮らしを無理なく快適に整えるアイテムとして紹介されています。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "ロルバーンのダイアリー",
+    "手帳"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "2beb766a4b863bd0",
+   "url": "https://www.roomie.jp/2027/01/1964454",
+   "title_original": "山崎実業の「デスク整理グッズ」に冷蔵庫のプリントを引っ越ししたら、新年を気持ちよく迎えられた",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2027/01/261227_yamajitsusteel_06-scaled-1.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-02T11:30:36+00:00",
+   "title_ja": "冷蔵庫のプリントを山崎実業のデスク整理グッズですっきり収納",
+   "summary_ja": "子どもの学校のプリントなどで雑然としがちな冷蔵庫周りを整えるため、山崎実業のデスク整理グッズを活用した体験談。プリントの掲示場所を移動させることで、手間を減らしつつ見た目もすっきりとした空間作りを実現しています。",
+   "category": "部屋・収納",
+   "axis": "own",
+   "things": [
+    "山崎実業のデスク整理グッズ",
+    "プリント"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "ffc2d135f27e5933",
+   "url": "https://thetv.jp/news/detail/1462925",
+   "title_original": "【漫画】「管理は上手だったよね？」片付け下手で自信を喪失した妻に、理系夫が放った想定外すぎる一言！",
+   "source": "WEBザテレビジョン",
+   "image": "https://thetv.jp/i/nw/1462925/19361795.jpg?w=1284",
+   "media": "news",
+   "region": "国内",
+   "published": "2027-01-02T11:05:00+00:00",
+   "title_ja": "片付け下手で自信をなくした妻に理系夫が言葉をかけた漫画",
+   "summary_ja": "片付けが上手くできずに自信を喪失してしまった妻に対し、理系思考の夫が想定外の言葉をかけるエピソードを描いた漫画作品。片づけやモノの管理に対する夫婦の向き合い方や捉え方の違いを描いている。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "bd99c7c662628d66",
+   "url": "https://www.youtube.com/watch?v=S94mUV-dvZs",
+   "title_original": "1年分の服はこれで全て。ミニマリストの2027年ワードローブ全10着",
+   "source": "りくと｜ミニマリスト",
+   "image": "https://i4.ytimg.com/vi/S94mUV-dvZs/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2027-01-02T11:02:52+00:00",
+   "title_ja": "1年分の衣服を全10着で回すミニマリストのワードローブ紹介",
+   "summary_ja": "ミニマリストが保有する1年分の洋服を合計10着に厳選して公開する動画。少ない枚数で1年間を回すための服選びや、所有しているワードローブのラインナップを紹介している。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "服"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "bc745dfc160a2277",
+   "url": "https://www.youtube.com/watch?v=w6KtbnvMrlA",
+   "title_original": "40万円のお金と1ヶ月分の時間が増えた！時間とお金を奪う悪習慣12選【ミニマリスト】",
+   "source": "私だけミニマリスト｜南さやか",
+   "image": "https://i4.ytimg.com/vi/w6KtbnvMrlA/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2027-01-02T11:00:23+00:00",
+   "title_ja": "時間とお金を節約するためにやめた悪習慣12選を紹介する動画",
+   "summary_ja": "無駄なお金や時間を奪う12の悪習慣をやめることで、40万円と1ヶ月分の時間を生み出した経験を紹介する動画。多機能洗剤のマジックソープを活用するなど、自分にとって本当に必要なものを選ぶミニマルな暮らし方の工夫を解説する。",
+   "category": "お金・買い方",
+   "axis": "reduce",
+   "things": [
+    "マジックソープ"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "c188edb6999afee8",
+   "url": "https://www.youtube.com/watch?v=U7yS5H_iCVw",
+   "title_original": "vlog | 実家でのんびり過ごす年末 | 東京散策,晩酌,ピアノ練習 | 一人暮らしの26歳ミニマリスト【Vol.69】",
+   "source": "ミニマリストじゅん",
+   "image": "https://i2.ytimg.com/vi/U7yS5H_iCVw/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2027-01-02T11:00:11+00:00",
+   "title_ja": "モノを9割減らした26歳ミニマリストの実家で過ごす年末Vlog",
+   "summary_ja": "3年前にモノを9割減らした26歳の一人暮らしミニマリストが、実家で東京散策や晩酌、ピアノ練習などをしてのんびり過ごす年末の様子を収めたVlog。日常の中で余白を作る暮らしの実践を紹介している。",
+   "category": "暮らしの実例",
+   "axis": "reduce",
+   "things": [
+    "ピアノ"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "aebf68fbf3f122c3",
+   "url": "https://note.com/bepatient/n/n1a081277bcaf",
+   "title_original": "ミニマリストになってみよう",
+   "source": "note #持たない暮らし",
+   "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/f18805f03687659815b20f595b42fe4e5372c23d.png",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-02T10:33:16+00:00",
+   "title_ja": "ミニマリストになってみよう",
+   "summary_ja": "10年以上ミニマリストとして生活し、ミニマリズムの魅力を簡潔にまとめた記事です。実践してから人生が向上したと語り、具体的な効果や考え方を紹介しています。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "afe8a367dd55efbb",
+   "url": "https://www.roomie.jp/2027/01/1963925",
+   "title_original": "毎月のように旅する僕のベストバイ。折りたたみスマホに替えても、Ankerの「この1本」は手放せなかった",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261226_anker_01-1.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-02T10:30:46+00:00",
+   "title_ja": "旅好きが手放せないAnkerの必携アイテム",
+   "summary_ja": "毎月旅行や出張をするフリーライターが、携帯性と多機能性に優れたAnkerのアイテムを紹介。折りたたみスマホに変えても手放せないと語っています。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "Ankerの充電器",
+    "折りたたみスマホ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "824969857de171ec",
+   "url": "https://www.roomie.jp/2027/01/1959765",
+   "title_original": "今年こそ続けたい「手帳・日記・資格勉強の盲点」を埋めてくれたのは、コクヨの隠れた逸品でした",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261221_kokuyo_campus-tray-ninatteichiranndekiru-pen-case_1-scaled.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-02T10:00:27+00:00",
+   "title_ja": "コクヨの隠れた逸品で手帳・日記・勉強を続けられた",
+   "summary_ja": "狭いスペースでも整理しやすいコクヨの文具を紹介。手帳や日記、資格勉強の継続をサポートする便利なアイテムで、使い勝手や機能を実際にレビューしています。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "コクヨの文具",
+    "手帳"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "fc26d5526d04e4fa",
+   "url": "https://www.thestar.com.my/lifestyle/living/2027/01/02/get-rid-of-unused-items-in-your-home---its-a-radical-life-change",
+   "title_original": "Get rid of unused items in your home – it’s a radical life change",
+   "source": "The Star",
+   "image": "https://apicms.thestar.com.my/uploads/images/2027/01/02/4289644.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2027-01-02T10:00:00+00:00",
+   "title_ja": "未使用のものを手放す—激変ライフスタイル",
+   "summary_ja": "家にある使っていないものをすべて処分することで、根本的な生活の変化を目指す方法が紹介されている。具体的な手順は示されていないが、物を減らすことが人生を大きく変えると主張している。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "a7405a73a3ff3ad3",
+   "url": "https://www.citizen.co.za/berea-mail/news-headlines/2027/01/02/post-holidays-decluttering-helps-to-usher-in-the-new-year",
+   "title_original": "Post-holidays decluttering helps to usher in the new year",
+   "source": "The Citizen",
+   "image": "https://images.caxton.co.za/wp-content/uploads/sites/49/2025/10/pexels-rdne-8580763-scaled.jpg",
+   "media": "news",
+   "region": "海外",
+   "published": "2027-01-02T07:57:40+00:00",
+   "title_ja": "年末年始の片づけで新しい年を迎える",
+   "summary_ja": "ホリデーシーズンの終わりに不要な物を片づけることで、すっきりと新しい年を迎えられるという話題。身の回りの空間を整えることのメリットや、気持ちを切り替えるための整理整頓の重要性を伝えている。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "866a5f369c309e36",
+   "url": "https://news.yahoo.co.jp/articles/ed24a1f248d9427eff2a736a94bc9b9b5ef791b2/images/000",
+   "title_original": "“超ミニバッグ”だけで出かける女性のコンパクトな荷物 驚きの中身に「ドラえもんのポケットみたい」「ハイレベルすぎ」 (ねとらぼ)",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3imuexQTNCSU--cc2qnDoJ-D22WLnVjfxxvDgT7d7I1YhhIuK-4yyaY7NnE2yDlKvrGf9oTMCPZmXe70Atcr8xQoY61wJjJ2syTM5Z-ugK9un1RgqAUZBsNeLkEEJp3ANLhps2fuSRTn_XZkJPrT0yg==",
+   "media": "news",
+   "region": "国内",
+   "published": "2027-01-02T06:00:00+00:00",
+   "title_ja": "超ミニバッグで出かける女性の持ち物",
+   "summary_ja": "非常に小さなバッグ一つだけで外出する女性の荷物の少なさが話題に。必要最小限のアイテムだけを厳選して持ち歩くスタイルが、周囲から驚きと称賛を集めている。",
+   "category": "服・ファッション",
+   "axis": "own",
+   "things": [
+    "ミニバッグ"
+   ],
+   "importance": 3
+  },
   {
    "id": "cd6ca6ec53a0e4e0",
    "url": "https://note.com/tomo19731120/n/na7ceb6c430e3",
@@ -642,6 +964,22 @@
    "importance": 2
   },
   {
+   "id": "a8a006be1210b9cc",
+   "url": "https://www.youtube.com/shorts/XfmS8HtPqiY",
+   "title_original": "What if you had an owner’s manual for yourself?",
+   "source": "The Minimalists",
+   "image": "https://i1.ytimg.com/vi/XfmS8HtPqiY/hqdefault.jpg",
+   "media": "youtube",
+   "region": "海外",
+   "published": "2027-01-01T16:46:00+00:00",
+   "title_ja": "自分自身の取扱説明書について考えた話",
+   "summary_ja": "自分自身の取扱説明書を持つことの意味について、ミニマリストの視点から探求している動画。日々の暮らしや心の整え方に役立つ考え方が語られている。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
    "id": "c343818074256f02",
    "url": "https://www.housebeautiful.com/lifestyle/organizing-tips/a74698753/january-decluttering-challenge",
    "title_original": "The “One Thing a Day” Rule Is the Easy January Decluttering Method Organizers Swear By",
@@ -871,6 +1209,26 @@
     "無印良品のハンドウォーマー"
    ],
    "importance": 2
+  },
+  {
+   "id": "8c07c47702b8dd31",
+   "url": "https://monomax.jp/archives/380488",
+   "title_original": "【2027年の買い替え、まず何を選ぶ？】温水式乾太くん・省エネエアコン・工事不要食洗機…プロ6名が推す逸品6選『家電グランプリ』",
+   "source": "MonoMax",
+   "image": "https://monomax.jp/official/wp-content/uploads/2027/12/slim-countertop-dishwasher.jpeg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-01T11:00:52+00:00",
+   "title_ja": "プロが選ぶ2027年のおすすめ家電6選",
+   "summary_ja": "温水式乾太くんや省エネエアコン、工事不要食洗機など、プロが推薦する暮らしを便利にする家電製品を紹介している。買い替えの参考になる逸品が揃っている。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "乾太くん",
+    "エアコン",
+    "食洗機"
+   ],
+   "importance": 3
   },
   {
    "id": "dc6437c648977f64",
@@ -6618,22 +6976,6 @@
    "importance": 2
   },
   {
-   "id": "8af63f3aa8fdf3b5",
-   "url": "https://note.com/fancy_otter2724/n/n26de4efab384",
-   "title_original": "減らすことより、必要なものを選び続ける",
-   "source": "note #持たない暮らし",
-   "image": "https://assets.st-note.com/production/uploads/images/354610033/rectangle_large_type_2_546821fca49cac0bda807a049956740a.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-23T21:12:17+00:00",
-   "title_ja": "ストイックな手放しから選び取る暮らしへ変わった話",
-   "summary_ja": "以前はとにかく物を減らすことにこだわっていたが、単に数を少なくするのではなく、本当に必要なものを選び続けることの大切さに気づいた。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
    "id": "b7bd5bee185422b4",
    "url": "https://thesimplicityhabit.com/10-easy-simple-living-tips-that-will-transform-your-life",
    "title_original": "10 Easy Simple Living Tips That Will Transform Your Life",
@@ -6801,22 +7143,6 @@
    "importance": 3
   },
   {
-   "id": "9a083527c47a30f1",
-   "url": "https://note.com/yashiropub88/n/na47e76428be3",
-   "title_original": "【その部屋、重すぎませんか？】800年前のミニマリスト・鴨長明の『方丈記』をマンガでわかりやすく解説",
-   "source": "note #ミニマリスト",
-   "image": "https://assets.st-note.com/img/1797047740-HeAlRTICoZrx92fF865SJOYm.png",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-23T13:11:30+00:00",
-   "title_ja": "鴨長明の『方丈記』をマンガで解説　持たない生き方",
-   "summary_ja": "800年前の鴨長明が説く『持たない・比べない・しがみつかない』生き方をマンガで分かりやすく解説。方丈記の教えが現代のミニマリズムに活かせる。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
-  },
-  {
    "id": "26a77244b1a56da9",
    "url": "https://www.newvision.co.ug/category/entertainment/build-a-wooden-cabin-and-enjoy-minimalist-liv-NV_155925_122026",
    "title_original": "Ent. & Lifestyle: Build a wooden cabin and enjoy minimalist",
@@ -6971,323 +7297,6 @@
    "axis": "own",
    "things": [],
    "importance": 5
-  },
-  {
-   "id": "ddd024403d7c3476",
-   "url": "https://balancethroughsimplicity.com/minimalist-goals-to-simplify-your-life-this-year",
-   "title_original": "10 Minimalist Goals to Simplify Your Life This Year",
-   "source": "Balance Through Simplicity",
-   "image": "https://balancethroughsimplicity.com/wp-content/uploads/2022/12/2-5-683x1024.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-23T08:23:00+00:00",
-   "title_ja": "暮らしをシンプルにする10のミニマリストの目標",
-   "summary_ja": "現代の生活の過剰なモノや雑然とした状態を手放し、意味と価値を見出すための10のミニマリストの目標を紹介している。日々の暮らしを見直し、心を整えるための考え方が学べる内容。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "50a3b96722caefb1",
-   "url": "https://news.infoseek.co.jp/article/fudge_415466",
-   "title_original": "シンプリストの「自分をいたわる、夜の習慣に必要なもの」3選。小型プロジェクター、お香、キャンドルホルダー 【あの人の愛用品】",
-   "source": "Infoseek",
-   "image": "https://media.image.infoseek.co.jp/isnews/photos/fudge/fudge_415466_0.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-23T06:30:24+00:00",
-   "title_ja": "シンプリストが夜の習慣に使う3つの愛用品",
-   "summary_ja": "シンプリストが自分をいたわる夜の習慣に取り入れている、小型プロジェクター、お香、キャンドルホルダーの3つのアイテムを紹介しています。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "小型プロジェクター",
-    "お香",
-    "キャンドルホルダー"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "cd5ccec9afa8d7e4",
-   "url": "https://www.roomie.jp/2026/12/1960763",
-   "title_original": "火吹き棒の出番がなかった。3次燃焼の焚火台ってこんなに快適なのか",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/ggubus2.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-23T04:45:44+00:00",
-   "title_ja": "火吹き棒がいらない3次燃焼の焚火台",
-   "summary_ja": "片付けが楽になり灰も少ないサイクロン焚火台を使って、焚き火の面倒な手間を減らして炎を眺める時間そのものを楽しんだ実例。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "サイクロン焚火台",
-    "火吹き棒"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "cc2adacbb9f43903",
-   "url": "https://www.roomie.jp/2026/12/1960734",
-   "title_original": "メガネの上にもう1本。それでも重さが気にならない瞬間調光サングラス",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/afos21lp2.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-23T02:45:16+00:00",
-   "title_ja": "メガネの上から装着できる瞬間調光サングラス",
-   "summary_ja": "メガネの上から掛けられ、明るさに応じて調光するサングラスの紹介。掛け替えの手間や重さの悩みを解消するアイテムです。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "サングラス",
-    "メガネ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "e7643f448acf1c31",
-   "url": "https://www.roomie.jp/2026/12/1960603",
-   "title_original": "ノートPCもスマホも定位置に。仕事道具がスッキリまとまる折りたたみスタンド",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/v327a2.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-23T00:45:41+00:00",
-   "title_ja": "ノートPCとスマホをすっきりまとめる折りたたみスタンド",
-   "summary_ja": "狭い作業スペースでもノートPCやスマホ、周辺機器の定位置を確保できる、折りたたみ式のドッキングステーション一体型スタンドを紹介しています。複数の機器をコンパクトにまとめたいときに役立つ道具です。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "ノートPC",
-    "スマホ",
-    "タブレット",
-    "ドッキングステーション一体型スタンド"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "44ed3847ca28af71",
-   "url": "https://minimalist-fudeko.com/declutter-grown-childs-room",
-   "title_original": "巣立った子どもの部屋が物置に。また使える部屋に戻す片づけ方",
-   "source": "筆子ジャーナル",
-   "image": "https://minimalist-fudeko.com/wp-content/uploads/2026/11/ex-kids-room.jpg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-23T00:10:45+00:00",
-   "title_ja": "子どもが独立した後の物置部屋を片づける方法",
-   "summary_ja": "子どもが独立して物置になってしまった部屋を、再び使える空間に戻すための片づけ方について解説しています。とりあえず詰め込んで増えてしまったモノの整理や、部屋を取り戻すための考え方が分かります。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "f2923139a08ee5bb",
-   "url": "https://www.youtube.com/watch?v=2OgJRfSeE2Q",
-   "title_original": "I'm tired.",
-   "source": "Matt D'Avella",
-   "image": "https://i3.ytimg.com/vi/2OgJRfSeE2Q/hqdefault.jpg",
-   "media": "youtube",
-   "region": "海外",
-   "published": "2026-12-22T22:30:08+00:00",
-   "title_ja": "疲労を感じたミニマリストの動画",
-   "summary_ja": "ミニマリストとして発信するクリエイターが、日々の疲れや現在の心境について語っている動画。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "1e635f59328345f9",
-   "url": "https://www.bhg.com/fix-home-organizing-red-flags-12009627",
-   "title_original": "8 Organizing Red Flags You Might Be Overlooking (and How to Fix Them)",
-   "source": "Better Homes & Gardens",
-   "image": "",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-22T22:05:00+00:00",
-   "title_ja": "見落としがちな片づけのサイン8選とその改善策",
-   "summary_ja": "暮らしの中で見落としがちな片づけのサインと、それらを解決するための具体的な方法について紹介している記事。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "9cc6dfc66f6e9087",
-   "url": "https://www.roomie.jp/2026/12/1957510",
-   "title_original": "お弁当のおかずがちょっと足りない日は、これを1本。ふりかけ感覚で食べられる「カレー」が便利だった",
-   "source": "ROOMIE",
-   "image": "https://www.roomie.jp/wp-content/uploads/2026/12/261217_miyajimasoy_carry_01.jpg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-22T22:00:24+00:00",
-   "title_ja": "コンパクトな暮らしで愛用する便利なカレーふりかけ",
-   "summary_ja": "限られたキッチンスペースで暮らすライターが、お弁当のおかずに便利なふりかけ感覚で食べられるカレーを紹介している。",
-   "category": "キッチン・食",
-   "axis": "own",
-   "things": [
-    "カレー"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "4d128589c84019eb",
-   "url": "https://www.brit.co/home-decor-trends-2027",
-   "title_original": "The 2027 Home Decor Trends To Watch For (And What To Ditch)",
-   "source": "Brit + Co",
-   "image": "https://www.brit.co/media-library/living-room-design.png?id=54885165&width=1200&height=600&coordinates=0%2C292%2C0%2C38",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-22T20:48:10+00:00",
-   "title_ja": "2027年のインテリアトレンドと手放すべきもの",
-   "summary_ja": "今後のインテリアトレンドの予測と、それに合わせて手放すべきアイテムについて解説している海外の記事。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "583fbdf8be12e63b",
-   "url": "https://tinyhousetalk.com/tru-form-tiny-house-for-sale-seekonk-massachusetts",
-   "title_original": "Furnished 18-Foot Tru Form Tiny House with a Waterfall Kitchen in Massachusetts",
-   "source": "Tiny House Talk",
-   "image": "https://tinyhousetalk.com/wp-content/uploads/2026/12/Tru-Form-Tiny-House-Seekonk-MA-1.jpg",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-22T20:25:16+00:00",
-   "title_ja": "家具付き18フィートのタイニーハウス。木目の内装とキッチンを備えた住まい",
-   "summary_ja": "米マサチューセッツ州にある2021年製の18フィート移動式タイニーハウスの紹介。木目の内装や滝のようなカウンターキッチン、バスルーム、ロフトを備え、家具付きの状態で売り出されている。限られた空間でシンプルに暮らすためのアイデアが詰まっている。",
-   "category": "暮らしの実例",
-   "axis": "own",
-   "things": [
-    "家具",
-    "カウンターキッチン",
-    "バスルーム",
-    "ロフト"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "62844cfe9c2d420d",
-   "url": "https://www.youtube.com/shorts/Et44hTwd6ok",
-   "title_original": "We wouldn’t tell our kids this, BUT we do it to ourselves!",
-   "source": "The Minimal Mom",
-   "image": "https://i2.ytimg.com/vi/Et44hTwd6ok/hqdefault.jpg",
-   "media": "youtube",
-   "region": "海外",
-   "published": "2026-12-22T19:05:25+00:00",
-   "title_ja": "子供には言わないのに自分にやってしまうこと。片づけにおける親の思考癖",
-   "summary_ja": "ミニマリストの母親が、子供には言わないのに自分自身に対してつい行ってしまう片づけや物の所有に関する思考の癖について語る動画。不要な物を溜め込んだり手放せなかったりする心理を見直し、暮らしを整えるヒントを提供する。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "b9e4d5db56b54c17",
-   "url": "https://www.sanyonews.jp/article/2030366?kw=.rnvf",
-   "title_original": "整理収納アドバイザーの渡辺美奈代、正月前の冷蔵庫整理で“100均ダイソー”へ 購入品の一部を紹介「あれこれ買って」",
-   "source": "山陽新聞",
-   "image": "https://static.sanyonews.jp/image/article/size1/e/b/0/5/eb059dc387bae05b3b5fb7ff5799d6d8_1.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-22T18:11:31+00:00",
-   "title_ja": "正月前の冷蔵庫整理。渡辺美奈代がダイソーで購入した整理用アイテム",
-   "summary_ja": "整理収納アドバイザーの渡辺美奈代が、正月前の冷蔵庫整理に向けて100円ショップのダイソーで購入したアイテムを紹介。整理整頓をしやすくし、限られたスペースを有効活用するための道具選びや収納のポイントがまとめられている。",
-   "category": "部屋・収納",
-   "axis": "own",
-   "things": [
-    "ダイソーの整理用アイテム"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "226d9e15867a6683",
-   "url": "https://financebuzz.com/news/costco-organizing-finds-experts-use",
-   "title_original": "4 Costco Organizing Finds Experts Use to Declutter Their Space",
-   "source": "FinanceBuzz",
-   "image": "https://cdn.financebuzz.com/images/2026/12/21/20301-costco-organizing-finds-experts-use-to-declutter-their-space.png",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-22T16:00:00+00:00",
-   "title_ja": "Costcoの整理グッズ4選でスペースをすっきり",
-   "summary_ja": "Costcoで手に入る4つの収納アイテムを専門家が活用し、部屋の片付けや物の減らし方を実践した事例を紹介しています。各アイテムの特徴と使い方を具体的に解説し、ミニマリスト向けの整理術のヒントを提供しています。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "2e259d1852c1870d",
-   "url": "https://www.housebeautiful.com/lifestyle/organizing-tips/a74592769/decluttering-guilt-psychology",
-   "title_original": "Psychologists Explain Why It’s So Hard to Get Rid of Old Things You Don’t Even Like",
-   "source": "House Beautiful",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/a2a703ce-5ed9-49cb-8d7c-7cc64446574c.jpeg?crop=1xw:0.57xh;0xw,0.107xh&resize=1200:*",
-   "media": "news",
-   "region": "海外",
-   "published": "2026-12-22T15:48:50+00:00",
-   "title_ja": "不要な物を手放せない心理を解説した記事",
-   "summary_ja": "心理学の視点から、好きでもない古い物をなかなか手放すことができない理由について解説しています。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "cdeb79a92f7e9062",
-   "url": "https://news.infoseek.co.jp/article/prtimes_000000281_000009344",
-   "title_original": "年末の大掃除や断捨離で国際協力。不用品がケニアの子どもたちへの教育支援に｜AAR Japan［難民を助ける会］",
-   "source": "Infoseek",
-   "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-22T15:40:00+00:00",
-   "title_ja": "年末の断捨離でケニアの子ども支援へ寄付",
-   "summary_ja": "年末の大掃除や断捨離で出た不要品をケニアの子どもたちの教育支援に活用する取り組みを紹介し、手放すことで国際協力につながる方法を示しています。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "37ff6c3804355cdf",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/23/the-best-money-i-ever-spent-50-cent-whisk",
-   "title_original": "The best money I ever spent: A 50-cent whisk has outperformed every gadget we’ve ever bought our son",
-   "source": "The Guardian（暮らし）",
-   "image": "https://i.guim.co.uk/img/media/d0438cea25bd0e6bdcd6ebe7de40ad7f46558926/552_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=7d748b51b766c651f0e4bf0e99528151",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-22T14:00:06+00:00",
-   "title_ja": "ガジェットより活躍した50セントの泡立て器",
-   "summary_ja": "ガレージセールで買った50セントの泡立て器が、子どものおもちゃや遊び道具として一番活躍したという話です。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "泡立て器"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "497801990ecb8e87",
-   "url": "https://www.roomie.jp/2026/12/1961164",
-   "title_original": "電子レンジで蒸して、そのまま食卓へ。忙しい日でもヘルシーな蒸し料理を楽しめる2段蒸し器",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/Amazon-1-11.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-22T13:15:42+00:00",
-   "title_ja": "電子レンジで簡単2段蒸し器が忙しい日々をサポート",
-   "summary_ja": "電子レンジに入れるだけで上下別の食材を同時に蒸せる2段蒸し器を紹介し、調理時間を短縮しヘルシー料理を手軽に実現できると説明する。",
-   "category": "キッチン・食",
-   "axis": "own",
-   "things": [
-    "2段蒸し器",
-    "電子レンジ"
-   ],
-   "importance": 2
   }
  ]
 }
