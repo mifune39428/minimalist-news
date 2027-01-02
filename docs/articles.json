@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T08:24:29.213209+09:00",
+ "updated_at": "2027-01-02T14:22:25.972274+09:00",
  "categories": [
   "手放す・捨て方",
   "部屋・収納",
@@ -27,39 +27,40 @@
   "海外"
  ],
  "digest": {
-  "generated_at": "2027-01-02T08:25:29.831765+09:00",
+  "generated_at": "2027-01-02T14:23:36.481901+09:00",
   "days": 3,
-  "period": "12月31日〜1月2日",
+  "period": "1月1日〜1月2日",
   "count": 45,
-  "reduce_count": 28,
-  "own_count": 17,
-  "overview": "新年の始まりにあわせ、部屋や家具、習慣やデジタル時間を減らして余白を作る片付け術や手放し方についての話題が中心に語られています。",
-  "reduce": "新年に向けて家具や不要品、家事習慣やデジタル時間を少しずつ手放し、部屋と心に余白を作る具体的な片付け術の提案が多く見られます。",
-  "own": "冷蔵庫横や玄関、仕事机など限られた空間をすっきりと整える収納アイテムの活用法や、長く使える機能的な道具や衣類の選び方が紹介されています。",
+  "reduce_count": 25,
+  "own_count": 20,
+  "overview": "新年を迎えて部屋や心、デジタル機器を整理する片付け術や、持たない暮らしを実践する工夫が語られています。",
+  "reduce": "新年を機に古い寝具や装飾品を手放す片付け術や、新品を買わずに使い切る習慣を見直す動きが目立ちます。",
+  "own": "限られた空間を快適にする機能的なキッチングッズや収納パネル、デスク周りの厳選したアイテムが紹介されています。",
   "points": [
    {
     "title": "新年の片付けと手放し術",
-    "body": "新年の始まりや福袋の開封前に、不要な物やホリデーデコレーション、習慣を手放して部屋にスペースを作る方法が複数の専門家や執筆者によって提案されています。"
+    "body": "実家の押し入れやクリスマスの装飾品など、新年に向けて古い寝具や不要なアイテムをすっきりと手放す方法や、10分から始める片付け術が複数の専門家から提案されています。"
    },
    {
-    "title": "山崎実業の便利収納活用",
-    "body": "冷蔵庫のプリント類を隠すスチールパネルや、熊手を高い位置へ安全に飾るホルダー、ティーポットなど、山崎実業のアイテムを活用して暮らしを快適に整える実例が紹介されています。"
+    "title": "使い切る意識と買わない工夫",
+    "body": "新しい物をすぐに買って入れ替えるのではなく、手持ちのアイテムを代用して最後まで使い切る大切さや、新品を買わない挑戦を通じて精神的コストを減らす考え方が語られています。"
    },
    {
-    "title": "車中泊やアウトドアの暮らし",
-    "body": "ミニマリストしぶが都内に4畳半を借りた暮らしや軽バンでの冬支度、車中泊での整備用マットの活用、キャンピングトレーラーといったコンパクトな居住空間の話題が語られています。"
+    "title": "限られた空間の厳選収納",
+    "body": "キッチンの汚れを隠すシリコンマットや、冷蔵庫横のプリント類をスライドして隠せる収納パネルなど、生活感を抑えて快適にスペースを活用するアイデアが紹介されています。"
    }
   ],
   "keywords": [
    "減らし方",
-   "山崎実業",
-   "新年の始まり"
+   "手放す",
+   "収納",
+   "片付け"
   ]
  },
  "things": [
   {
    "name": "服",
-   "count": 18
+   "count": 17
   },
   {
    "name": "スマホ",
@@ -78,11 +79,19 @@
    "count": 4
   },
   {
+   "name": "ソファ",
+   "count": 4
+  },
+  {
+   "name": "家電",
+   "count": 4
+  },
+  {
    "name": "iPhone",
    "count": 3
   },
   {
-   "name": "ソファ",
+   "name": "ノートPC",
    "count": 3
   },
   {
@@ -91,10 +100,6 @@
   },
   {
    "name": "家具",
-   "count": 3
-  },
-  {
-   "name": "家電",
    "count": 3
   },
   {
@@ -166,10 +171,6 @@
    "count": 2
   },
   {
-   "name": "ノートPC",
-   "count": 2
-  },
-  {
    "name": "バッグ",
    "count": 2
   },
@@ -223,6 +224,7 @@
   "ABC News - Breaking News, Latest News and Videos",
   "ABEMA",
   "AGARA 紀伊民報",
+  "AOL.ca",
   "AOL.com",
   "ASCII.jp",
   "All About（オールアバウト）",
@@ -295,7 +297,6 @@
   "Yahoo!ニュース",
   "au Webポータル",
   "autoevolution",
-  "https://lightnews.blog.fc2.com/",
   "mai minimalism",
   "mamagirl [ママガール]",
   "mi-mollet（ミモレ）",
@@ -317,7 +318,6 @@
   "ミニマリストじゅん",
   "ライフハッカー・ジャパン",
   "ライブドアニュース",
-  "リンネル.jp",
   "千葉テレビ放送株式会社",
   "女性セブンプラス",
   "山陽新聞",
@@ -326,6 +326,184 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "cd6ca6ec53a0e4e0",
+   "url": "https://note.com/tomo19731120/n/na7ceb6c430e3",
+   "title_original": "実家の押し入れから、またまた古い綿ふとんが。ふとん屋は昔からSDGsやってました（笑）",
+   "source": "note #断捨離",
+   "image": "https://assets.st-note.com/production/uploads/images/360348955/rectangle_large_type_2_b36fd9b661285bf7c6fe69ab16ca231b.jpg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-02T05:14:56+00:00",
+   "title_ja": "実家の片付けで見つかった古い綿ふとんを手放す話",
+   "summary_ja": "実家の押し入れを整理した際、来客用として使われていた古い綿ふとんが大量に出てきた。生活様式の変化やベッドの普及に伴い、使わなくなった寝具の処分や見直しについて振り返っている。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [
+    "綿ふとん"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "badab8ad668057d1",
+   "url": "https://www.roomie.jp/2027/01/1968072",
+   "title_original": "コンセントにつながなくていいんです。淹れる時間まで楽しめる58mmエスプレッソマシン",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2027/01/hibrew1.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-02T04:45:17+00:00",
+   "title_ja": "キッチンで使えるコードレスのエスプレッソマシン",
+   "summary_ja": "限られたキッチンスペースでもカフェのようなコーヒーを楽しめる、バッテリー内蔵のコードレス仕様のエスプレッソマシン。コンセントの位置を気にせず自宅で本格的な一杯を淹れることができる。",
+   "category": "キッチン・食",
+   "axis": "own",
+   "things": [
+    "エスプレッソマシン"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "07b54c5e8543751f",
+   "url": "https://www.roomie.jp/2027/01/1968116",
+   "title_original": "キッチンの落ちない汚れは、隠すことにした。シリコンマット1枚で料理も掃除もラクになった【私の2026ベストバイ】",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2026/10/2609_siliconemat_2-1.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-02T03:00:29+00:00",
+   "title_ja": "シリコンマット1枚でキッチンの掃除をラクにした話",
+   "summary_ja": "キッチンの落ちない汚れに悩み、アイテムを買い足すのではなくシリコンマットを使って汚れを隠す工夫をした。料理や掃除の手間を減らし、家事をスムーズにするための便利な愛用品として紹介している。",
+   "category": "キッチン・食",
+   "axis": "own",
+   "things": [
+    "シリコンマット"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "2031715cfb84a2d6",
+   "url": "https://www.lifehacker.jp/article/2612-body-condition-self-check",
+   "title_original": "自分のカラダを観察するって面白い！1分でできる「舌」「汗」「お腹」チェック",
+   "source": "ライフハッカー・ジャパン",
+   "image": "https://media.loom-app.com/loom/2026/12/24/4a7df754-29a5-41f7-9a99-cf1268dae157/original.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-02T03:00:00+00:00",
+   "title_ja": "1分でできる心身のセルフチェック方法",
+   "summary_ja": "歯磨き中や寝る前に行う「舌」「汗」「お腹」の観察を通じて、忙しい日々の中でも自分の心身の状態を無理なく整える小さな習慣を紹介している。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "bb976f68a64f60b4",
+   "url": "https://www.roomie.jp/2027/01/1968042",
+   "title_original": "PC入りのリュックも床に置かなくていい。外仕事の小さなストレスが減りそう",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2027/01/cubehook1.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-02T02:45:17+00:00",
+   "title_ja": "外仕事でのリュックの置き場所問題と解決策",
+   "summary_ja": "カフェなどでノートPCやカメラを入れた重いリュックを床に直置きしたくない場面で、小さなストレスを減らすためのアイテムを取り上げている。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "リュック",
+    "ノートPC",
+    "カメラ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "b43abfb2af3c9af2",
+   "url": "https://bemorewithless.com/january-2-2027/?adt_ei=%7B%7B+subscriber.email_address+%7D%7D",
+   "title_original": "101 ways to feel healthier in 5 minutes + Nordic home rules",
+   "source": "Be More with Less",
+   "image": "https://bemorewithless.com/wp-content/uploads/2026/12/ways-to-feel-healthier-featured-image.png",
+   "media": "blog",
+   "region": "海外",
+   "published": "2027-01-02T01:25:16+00:00",
+   "title_ja": "新年の暮らしをスローダウンする北欧のルール",
+   "summary_ja": "新年のはじまりにあたり、短い時間で心身を健やかに保つ方法や、暮らしのペースを落として穏やかに過ごすための北欧の習慣について触れている。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "713da443f10fb961",
+   "url": "https://note.com/wise_gerbil3765/n/n5533fdb6000f",
+   "title_original": "セカンドリユース大国にいるメリットを活かして新品を買うのを卒業しよう",
+   "source": "note #持たない暮らし",
+   "image": "https://assets.st-note.com/production/uploads/images/360226758/rectangle_large_type_2_ffb338d8751a3727fc6c2e09a6fe0dd2.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-02T01:19:32+00:00",
+   "title_ja": "新品を買うのをやめて気力の浪費を減らす考え方",
+   "summary_ja": "新品を維持しようとする「汚したくない」「元を取らなければ」という精神的コストに着目。リユース文化を活かして新品を買う習慣を卒業し、気力の浪費を手放す考え方を紹介しています。",
+   "category": "心・習慣",
+   "axis": "reduce",
+   "things": [
+    "服",
+    "家電"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "3f03e424a4d18ccf",
+   "url": "https://news.livedoor.com/article/detail/33204371",
+   "title_original": "「猫たちへの愛情」が理由。ミニマリストが仕事場に置いた、こだわりの二人掛けソファ",
+   "source": "ライブドアニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2027-01-02T01:05:00+00:00",
+   "title_ja": "ミニマリストが仕事場に置いたこだわりのソファ",
+   "summary_ja": "猫たちへの愛情を理由に、ミニマリストが自身の仕事場に二人掛けのソファを置いた事例。限られた空間やこだわりの中に、愛猫への配慮を取り入れた持ち物の選び方を紹介しています。",
+   "category": "部屋・収納",
+   "axis": "own",
+   "things": [
+    "ソファ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "cfd871239fa6a5a2",
+   "url": "https://www.roomie.jp/2027/01/1968032",
+   "title_original": "マイナンバーカードの居場所を変えてみたくなる。薄型チタンケースがいい感じ",
+   "source": "ROOMIE",
+   "image": "https://media.loom-app.com/roomie/dist/images/2027/01/coretitan1.jpg?w=1200",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-02T00:45:03+00:00",
+   "title_ja": "マイナンバーカードを収納する薄型チタンケース",
+   "summary_ja": "持ち歩く機会が増えたマイナンバーカードの収納場所として、薄型チタンケースを導入した事例。素材や持ち運ぶカード類のケースにこだわりたい人向けのアイテムを紹介しています。",
+   "category": "道具・ガジェット",
+   "axis": "own",
+   "things": [
+    "マイナンバーカード",
+    "チタンケース"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "94f9f7f6cd49f5e8",
+   "url": "https://minimalist-fudeko.com/seven-things-i-didnt-buy-in-2026",
+   "title_original": "欲しくなったけど買わなかった7つのもの。2026年の買わない挑戦",
+   "source": "筆子ジャーナル",
+   "image": "https://minimalist-fudeko.com/wp-content/uploads/2026/12/super-market.jpg",
+   "media": "blog",
+   "region": "国内",
+   "published": "2027-01-02T00:10:52+00:00",
+   "title_ja": "「買わない挑戦」を継続して買わなかった7つのもの",
+   "summary_ja": "買い物を控えるルールを定めて暮らす「買わない挑戦」を長年続ける筆者が、今回は買わずに見送った7つのものを紹介。物欲との向き合い方や、日々の買い物を減らす工夫がわかります。",
+   "category": "お金・買い方",
+   "axis": "reduce",
+   "things": [],
+   "importance": 4
+  },
   {
    "id": "f26af2e0121740ea",
    "url": "https://note.com/migalu_minimal/n/n669d1761d6ed",
@@ -397,6 +575,22 @@
    "things": [
     "ホリデーデコレーション"
    ],
+   "importance": 3
+  },
+  {
+   "id": "88e690cc0ba94f6a",
+   "url": "https://www.aol.ca/articles/10-holiday-decor-items-declutter-194212000.html",
+   "title_original": "10 Holiday Decor Items to Declutter, According to Experts",
+   "source": "AOL.ca",
+   "image": "https://hermes.media.static.aol.com/media/2027/01/01/7db7cb5f-6bd6-3271-8f82-fbfc6b90c3b0/25ac51e2-487a-4c73-acf2-65289c5c3836.jpeg",
+   "media": "news",
+   "region": "海外",
+   "published": "2027-01-01T19:42:12+00:00",
+   "title_ja": "専門家が教える手放すべき休日の装飾品",
+   "summary_ja": "専門家のアドバイスに基づき、ホリデーシーズンの装飾品の中で片づけるべき10のアイテムを紹介しています。",
+   "category": "手放す・捨て方",
+   "axis": "reduce",
+   "things": [],
    "importance": 3
   },
   {
@@ -6623,24 +6817,6 @@
    "importance": 4
   },
   {
-   "id": "f28e87ce3e38a509",
-   "url": "https://note.com/myscanner/n/nbe21b4347a95",
-   "title_original": "届いた年賀状、毎年どうしていますか？捨てられない人のための\"残し方\"",
-   "source": "note #断捨離",
-   "image": "https://assets.st-note.com/production/uploads/images/354489741/rectangle_large_type_2_3afbc5de859ee5de7ef8790047be6c31.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-23T13:04:34+00:00",
-   "title_ja": "年賀状の残し方と手放し方の提案",
-   "summary_ja": "年賀状を捨てられずに箱にしまい続けると重くなる問題を取り上げ、残す方法と手放す基準を提案。感情と整理のバランスを考える。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [
-    "年賀状"
-   ],
-   "importance": 3
-  },
-  {
    "id": "26a77244b1a56da9",
    "url": "https://www.newvision.co.ug/category/entertainment/build-a-wooden-cabin-and-enjoy-minimalist-liv-NV_155925_122026",
    "title_original": "Ent. & Lifestyle: Build a wooden cabin and enjoy minimalist",
@@ -7112,182 +7288,6 @@
     "電子レンジ"
    ],
    "importance": 2
-  },
-  {
-   "id": "8f7eba8a1cc1ed19",
-   "url": "https://www.lifehacker.jp/article/2612-lht-nas-review",
-   "title_original": "「どこに保存するか」で悩まない。NASを導入したら、写真も動画もためらわず残せるようになった",
-   "source": "ライフハッカー・ジャパン",
-   "image": "https://media.loom-app.com/loom/2026/12/09/96fb0d1f-c758-4993-9f9b-b17a4d4c554f/original.png?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-22T13:15:00+00:00",
-   "title_ja": "NAS導入で写真・動画の保存を簡素化、コストも削減",
-   "summary_ja": "著者はTerraMasterの4TB NAS『F4-425 Pro』を導入し、クラウドと連携させることでデータ管理が自動化され、Dropboxのプラン変更で年間12,000円のコスト削減を実感したと報告する。",
-   "category": "道具・ガジェット",
-   "axis": "reduce",
-   "things": [
-    "TerraMaster F4-425 Pro",
-    "NAS",
-    "Dropbox"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "61ea461bbf134d3e",
-   "url": "https://bemorewithless.com/how-to-calm-anxiety/?adt_ei=%7B%7B+subscriber.email_address+%7D%7D",
-   "title_original": "How to Calm Down Anxiety: 8 Tricks That Work When Nothing Else Does",
-   "source": "Be More with Less",
-   "image": "https://bemorewithless.com/wp-content/uploads/2026/12/calm-anxiety-featured-image.png",
-   "media": "blog",
-   "region": "海外",
-   "published": "2026-12-22T12:59:13+00:00",
-   "title_ja": "不安を感じた時に心を落ち着かせる8つの方法",
-   "summary_ja": "神経系を落ち着かせて不安に対処するためのシンプルな方法を紹介している。日常生活のストレスを軽減し、心を整えるためのヒントが書かれている。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "607fbf306109f435",
-   "url": "https://liniere.jp/column/lifestyle/47849",
-   "title_original": "手持ち服21着だけで着回す【ワードローブ5つのルール】とは？ファッションエディター昼田祥子さんに聞く",
-   "source": "リンネル.jp",
-   "image": "https://liniere.jp/wp/wp-content/uploads/2024/03/closet_3_6-discover-16x9-228d57.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-22T12:09:05+00:00",
-   "title_ja": "手持ち服21着で着回すワードローブのルール",
-   "summary_ja": "ファッションエディターが実践する、手持ちの服を21着に絞って着回すための5つのルールを紹介しています。少ない服で暮らすための具体的なワードローブの考え方が分かります。",
-   "category": "服・ファッション",
-   "axis": "own",
-   "things": [
-    "服"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "89acaa0d27c73572",
-   "url": "https://www.roomie.jp/2026/12/1954468",
-   "title_original": "しまい込むと使わなくなる「おぼん」、こうやって収納すればよかったのか！",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/20261211_yamajitsu_tray_holder_01.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-22T12:00:33+00:00",
-   "title_ja": "しまい込みがちなおぼんを上手に収納して使いやすくする方法",
-   "summary_ja": "しまい込んで使わなくなりがちなおぼんについて、無理なく整えられる仕組みを作って収納し、日常的に使いやすく工夫した事例です。",
-   "category": "部屋・収納",
-   "axis": "reduce",
-   "things": [
-    "おぼん",
-    "お皿"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "5c9f29aec00eb739",
-   "url": "http://lightnews.blog137.fc2.com/blog-entry-12244.html",
-   "title_original": "断捨離支援サービス「For Sale」サービス開始！～ ハートのつぶやき（公式）より",
-   "source": "https://lightnews.blog.fc2.com/",
-   "image": "https://blog-imgs-187.fc2.com/l/i/g/lightnews/HaIdEChakAAU1xZ.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-22T11:13:00+00:00",
-   "title_ja": "「For Sale」断捨離支援サービス開始",
-   "summary_ja": "公式から発表された新サービス「For Sale」は、不要品の売却や処分をサポートし、手放しを促す仕組みを提供することで、断捨離を始めたい人のハードルを下げることを目指す。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "69c014124f6fa9ef",
-   "url": "https://www.youtube.com/shorts/fnB3U8Z3aYY",
-   "title_original": "【ミニマリスト】家事時間を測ってみた結果",
-   "source": "ミニマリスト Nozomi",
-   "image": "https://i3.ytimg.com/vi/fnB3U8Z3aYY/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-12-22T11:00:23+00:00",
-   "title_ja": "子どもと暮らすミニマリストの1日の家事時間",
-   "summary_ja": "乳幼児を育てるミニマリストが、食事作りの工夫によって1日の家事時間を約38分に抑えている暮らしを紹介しています。服3着、持ち物40個で生活しています。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [
-    "服",
-    "おかずの宅配サービス"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "fea4d218d952e1a5",
-   "url": "https://www.youtube.com/shorts/2Vn7on9vp4c",
-   "title_original": "40代ミニマリストが湯シャンを6ヶ月続けた結果をすべて公開 #ミニマリスト#湯シャン",
-   "source": "私だけミニマリスト｜南さやか",
-   "image": "https://i3.ytimg.com/vi/2Vn7on9vp4c/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-12-22T11:00:16+00:00",
-   "title_ja": "40代ミニマリストが湯シャンを半年続けた結果",
-   "summary_ja": "アメリカ在住の40代ミニマリストが、湯シャンを6ヶ月間継続した際の変化やリアルな感想について公開しています。",
-   "category": "心・習慣",
-   "axis": "reduce",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "616ce3bf53a5a8aa",
-   "url": "https://www.youtube.com/shorts/58osCqgeFNw",
-   "title_original": "断捨離が憂いているモノ #断捨離 #やましたひでこ #片づけ",
-   "source": "やましたひでこ断捨離",
-   "image": "https://i2.ytimg.com/vi/58osCqgeFNw/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-12-22T11:00:04+00:00",
-   "title_ja": "やましたひでこの断捨離動画「憂いているモノ」紹介",
-   "summary_ja": "動画では、断捨離が苦手な人向けに手放しのコツやオンラインサロンの案内が紹介され、実践へのハードルを下げる内容となっている。視聴者は自分の生活に合わせた断捨離のステップを学び、実際に不要品を手放すきっかけを得られる。",
-   "category": "手放す・捨て方",
-   "axis": "reduce",
-   "things": [],
-   "importance": 2
-  },
-  {
-   "id": "99e94bf247ce8688",
-   "url": "https://www.roomie.jp/2026/12/1960945",
-   "title_original": "水だけで網戸掃除が簡単に済んだ！窓の向こうの景色も鮮明に見えるくらいピカピカになるモップを発見",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261222_amidosouji.png?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-22T11:00:01+00:00",
-   "title_ja": "水だけで網戸がピカピカになるモップを紹介",
-   "summary_ja": "ブログでは「あみ戸スカット」という水だけで網戸をきれいにできるモップを見つけ、拭き跡がはっきりしないほど汚れが落ちると紹介しています。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "あみ戸スカット"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "8d3e065352d9f66f",
-   "url": "https://www.roomie.jp/2026/12/1960791",
-   "title_original": "結局、鍵の管理は腰に下げるほうがいいかもって思えたチタン製の進化系カラビナ",
-   "source": "ROOMIE",
-   "image": "https://media.loom-app.com/roomie/dist/images/2026/12/ch263.jpg?w=1200",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-22T10:45:43+00:00",
-   "title_ja": "鍵管理に便利なチタン製キークリップCH26を試す",
-   "summary_ja": "チタン製キークリップ「CH26」をベルトやリュックに取り付けると、鍵を腰につけて持ち歩けるのでポケットがかさばらず、探しやすくなると紹介しています。",
-   "category": "道具・ガジェット",
-   "axis": "own",
-   "things": [
-    "CH26"
-   ],
-   "importance": 3
   }
  ]
 }
